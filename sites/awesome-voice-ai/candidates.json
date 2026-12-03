@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T06:32:15.092Z",
+  "generatedAt": "2026-12-03T10:30:00.112Z",
   "appId": "awesome-voice-ai",
   "items": [
     {
       "id": "web:5773d7fb7df7c564",
       "type": "web_url",
       "canonicalUrl": "https://suno.com",
-      "title": "Suno | AI Music Generator",
+      "title": "awesome-voice-ai",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -494,6 +494,15 @@
           "surroundingText": "Suno | AI Music Generator",
           "targetUrl": "https://suno.com",
           "discoveredAt": "2026-12-02T09:20:00.102Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://suno.com/",
+          "sectionPath": [],
+          "anchorText": "awesome-voice-ai",
+          "surroundingText": "awesome-voice-ai",
+          "targetUrl": "https://suno.com",
+          "discoveredAt": "2026-12-03T09:20:00.110Z"
         },
         {
           "sourceType": "curated_readme",
@@ -1044,6 +1053,16 @@
           "surroundingText": "Suno",
           "targetUrl": "https://suno.com",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno",
+          "surroundingText": "Suno",
+          "targetUrl": "https://suno.com",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [
@@ -1061,44 +1080,47 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:20:00.102Z",
+      "updatedAt": "2026-12-03T09:20:00.110Z",
       "aiReview": {
-        "summary": "Official AI music generator for prompt-to-full-song creation, remix, stems, voice cloning, and a browser DAW, with a free tier and paid commercial-rights plans. Prefer this surface over unofficial clones or news roundups.",
+        "summary": "Official Suno web app for prompt-to-song generation, remix, voice singing, stems, and a browser DAW; free tier exists, commercial rights and best models require paid plans.",
         "relevanceScore": 0.95,
         "qualityScore": 0.88,
-        "riskScore": 0.22,
+        "riskScore": 0.25,
         "suggestedTags": [
           "ai-music",
           "tts-adjacent",
           "voice-cloning",
-          "audio-generation",
-          "web-app"
+          "web-app",
+          "freemium"
         ],
         "evidence": [
-          "canonicalUrl https://suno.com with official-web excerpt covering Create, Pricing, v6, Studio, Voices, stems, remix, custom models.",
-          "Pricing: Free $0 (50 credits/day, no commercial rights); Pro ~$8–10/mo; Premier and Platinum add Studio, more credits, commercial rights.",
-          "Rubric prefers official Suno surfaces for music generation."
+          "canonicalUrl https://suno.com matches official-web bucket and rubric preference for Suno surfaces.",
+          "Excerpt lists Free $0, Pro ~$8–10/mo, Premier ~$24–30/mo, Platinum ~$100–120/mo with credit/download limits.",
+          "Features named: v6, Studio, Voices, stem separation, remix, custom models, music library.",
+          "riskFlags empty; confidenceScore 1 from curated official seed."
         ],
         "uncertainty": [
-          "Developer API availability and terms not in the provided excerpt.",
-          "Current app-store ratings and legal disputes not independently verified here."
+          "Public API availability and terms are not in the homepage excerpt.",
+          "Exact commercial-license wording and training-data policy are not fully quoted.",
+          "App-store ratings in the excerpt are marketing copy and not independently verified here."
         ],
         "recommendedAction": "recommend_approve",
-        "reviewedAt": "2026-12-03T13:30:26.341Z",
+        "reviewedAt": "2026-12-03T13:46:05.063Z",
         "modelId": "xai-oauth/grok-4.6:low",
         "promptVersion": "1",
         "suggestedCategory": "Apps",
-        "tagline": "Prompt-to-song generation with remix, stems, and studio tool",
-        "description": "Generate full songs from prompts, remix tracks, clone vocals, separate stems, and edit in a browser DAW. Free daily credits; paid plans add commercial rights.",
+        "tagline": "Prompt-to-song AI with remix, voices, and a web DAW",
+        "description": "Generate full songs from prompts, remix tracks, clone your voice for singing, split stems, and edit in a browser DAW. Free daily credits; paid plans add commerc",
         "pros": [
-          "Official product site documents prompt-based full-song generation, remix, stem separation, custom models, and Studio DAW features.",
-          "Free plan includes daily song credits; Pro and higher add downloads, commercial use, custom models, and voice recording.",
-          "v6 model, Voices, and granular style controls are listed as first-party capabilities."
+          "Official site documents v6 generation, remix, custom models, stem separation, and Suno Studio.",
+          "Free plan includes daily song credits; paid Pro/Premier/Platinum add downloads and commercial rights.",
+          "Voices feature records a short clip so generated songs can use that voice.",
+          "Public remix counts in the hundreds of thousands indicate an active catalog."
         ],
         "cons": [
-          "Free tier lacks commercial rights, monthly downloads, and stem separation.",
-          "Homepage excerpt does not document a public developer API or SDK.",
-          "Voice cloning and custom models raise typical misuse and rights-review needs."
+          "Free tier has no commercial rights, no monthly downloads, and no stem separation.",
+          "This surface is a consumer web/app product, not a documented developer API or SDK.",
+          "Voice cloning and custom models raise typical likeness and training-data concerns not detailed on the homepage."
         ],
         "pricingModel": "freemium",
         "bestFor": [
@@ -1108,10 +1130,10 @@
           "production"
         ],
         "usage": {
-          "input": 16179,
-          "output": 496,
+          "input": 16384,
+          "output": 671,
           "cacheRead": 6016,
-          "totalTokens": 22691,
+          "totalTokens": 23071,
           "provider": "xai-oauth",
           "model": "grok-4.6"
         }
@@ -1127,7 +1149,7 @@
       "id": "web:7a34c540c33653b4",
       "type": "web_url",
       "canonicalUrl": "https://help.suno.com",
-      "title": "See the full FAQ",
+      "title": "Suno Help Center",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -2147,6 +2169,16 @@
           "surroundingText": "Suno Help Center",
           "targetUrl": "https://help.suno.com",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno Help Center",
+          "surroundingText": "Suno Help Center",
+          "targetUrl": "https://help.suno.com",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -2161,7 +2193,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:20:00.102Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Official knowledge base covering music generation, accounts, mobile, rights, Studio, and community FAQs. Usable as the canonical support/docs surface rather than a model or API.",
         "relevanceScore": 0.82,
@@ -2218,7 +2250,7 @@
       "id": "web:2c3f0035ae09a8ae",
       "type": "web_url",
       "canonicalUrl": "https://suno.com/blog",
-      "title": "Blog",
+      "title": "Suno Blog",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -3157,6 +3189,16 @@
           "surroundingText": "Suno Blog",
           "targetUrl": "https://suno.com/blog",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno Blog",
+          "surroundingText": "Suno Blog",
+          "targetUrl": "https://suno.com/blog",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -3171,7 +3213,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:20:00.102Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Official Suno company blog with product updates, model launches, Studio/DAW tips, partnerships, and creator spotlights. Useful as a primary news/docs surface, not an API or tool itself.",
         "relevanceScore": 0.82,
@@ -3781,6 +3823,16 @@
           "surroundingText": "Suno on YouTube",
           "targetUrl": "https://www.youtube.com/@SunoMusic",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno on YouTube",
+          "surroundingText": "Suno on YouTube",
+          "targetUrl": "https://www.youtube.com/@SunoMusic",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -3794,7 +3846,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "YouTube handle @SunoMusic is a social channel, not an API, SDK, or product surface. Officiality versus similarly named music channels is unverified, so it is a weak fit for a tools directory.",
         "relevanceScore": 0.22,
@@ -4401,6 +4453,16 @@
           "surroundingText": "Suno Prompt Builder at usesuno.com",
           "targetUrl": "https://usesuno.com/tools",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno Prompt Builder at usesuno.com",
+          "surroundingText": "Suno Prompt Builder at usesuno.com",
+          "targetUrl": "https://usesuno.com/tools",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -4414,7 +4476,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Third-party catalog of 16 free in-browser helpers for Suno Style prompts, lyrics, and public-link downloads—not an official Suno API or model. Useful for creators; downloaders depend on public Suno URLs and a fetch service.",
         "relevanceScore": 0.72,
@@ -5028,6 +5090,16 @@
           "surroundingText": "Suno AI Wiki",
           "targetUrl": "https://sunoaiwiki.com",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno AI Wiki",
+          "surroundingText": "Suno AI Wiki",
+          "targetUrl": "https://sunoaiwiki.com",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -5041,7 +5113,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Third-party unofficial Suno guide site with prompt/meta-tag tips plus a lyric censorship-bypass tool and unrelated outbound links; not an official API or maintained voice stack.",
         "relevanceScore": 0.35,
@@ -5653,6 +5725,16 @@
           "surroundingText": "Learn Prompting: Suno Guide",
           "targetUrl": "https://learnprompting.org/blog/guide-suno",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Learn Prompting: Suno Guide",
+          "surroundingText": "Learn Prompting: Suno Guide",
+          "targetUrl": "https://learnprompting.org/blog/guide-suno",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -5666,7 +5748,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Third-party Learn Prompting how-to on using Suno (prompts, custom lyrics, metatags, pricing/use cases). Useful as a beginner tutorial, not an official product, API, or maintained voice stack.",
         "relevanceScore": 0.55,
@@ -6276,6 +6358,16 @@
           "surroundingText": "\"The Science Behind Perfect SUNO Prompts\"",
           "targetUrl": "https://acetaggen.com/blog/science-behind-perfect-suno-prompts",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "\"The Science Behind Perfect SUNO Prompts\"",
+          "surroundingText": "\"The Science Behind Perfect SUNO Prompts\"",
+          "targetUrl": "https://acetaggen.com/blog/science-behind-perfect-suno-prompts",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -6289,7 +6381,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Blog guide on Suno Style vs Lyrics fields, tag order, and 5–8-tag limits, with examples; it is marketing for AceTagGen, not an official Suno API or model.",
         "relevanceScore": 0.42,
@@ -6899,6 +6991,16 @@
           "surroundingText": "\"Why Most Suno Prompts Fail\"",
           "targetUrl": "https://acetaggen.com/blog/why-most-suno-prompts-fail-and-how-to-stop-guessing",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "\"Why Most Suno Prompts Fail\"",
+          "surroundingText": "\"Why Most Suno Prompts Fail\"",
+          "targetUrl": "https://acetaggen.com/blog/why-most-suno-prompts-fail-and-how-to-stop-guessing",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -6912,7 +7014,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Vendor blog post explaining three Suno Style-prompt failure patterns (overfilled tags, collisions, feeling vs mechanism tags) and pitching AceTagGen. Useful prompting notes, not an official Suno surface or API.",
         "relevanceScore": 0.42,
@@ -7521,6 +7623,16 @@
           "surroundingText": "\"Suno v5 vs v4: Complete Comparison\"",
           "targetUrl": "https://acetaggen.com/blog/suno-v5-vs-v4-complete-comparison",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "\"Suno v5 vs v4: Complete Comparison\"",
+          "surroundingText": "\"Suno v5 vs v4: Complete Comparison\"",
+          "targetUrl": "https://acetaggen.com/blog/suno-v5-vs-v4-complete-comparison",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -7534,7 +7646,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Third-party AceTagGen blog comparing Suno V3.5–V5.5 prompt styles and use cases; useful as a short guide, not an official Suno surface, API, or model.",
         "relevanceScore": 0.42,
@@ -8144,6 +8256,16 @@
           "surroundingText": "\"17 Suno Tricks That Change How You Make Music\"",
           "targetUrl": "https://acetaggen.com/blog/17-suno-tricks-change-how-you-make-music",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "\"17 Suno Tricks That Change How You Make Music\"",
+          "surroundingText": "\"17 Suno Tricks That Change How You Make Music\"",
+          "targetUrl": "https://acetaggen.com/blog/17-suno-tricks-change-how-you-make-music",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -8157,7 +8279,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Third-party AceTagGen blog listing 17 community-tested Suno prompt/syntax tricks (melisma, tags, style sandwich). Useful as a tips article, not an official API, SDK, or maintained voice stack.",
         "relevanceScore": 0.42,
@@ -8768,6 +8890,16 @@
           "surroundingText": "r/SunoAI",
           "targetUrl": "https://www.reddit.com/r/SunoAI",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "r/SunoAI",
+          "surroundingText": "r/SunoAI",
+          "targetUrl": "https://www.reddit.com/r/SunoAI",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -8781,7 +8913,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Unofficial Reddit community for Suno AI music generation; useful for prompts and product chatter, but it is not an API, model, or official product surface.",
         "relevanceScore": 0.45,
@@ -9390,6 +9522,16 @@
           "surroundingText": "Suno AI Reviews on Futurepedia",
           "targetUrl": "https://www.futurepedia.io/tool/suno",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno AI Reviews on Futurepedia",
+          "surroundingText": "Suno AI Reviews on Futurepedia",
+          "targetUrl": "https://www.futurepedia.io/tool/suno",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -9403,7 +9545,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Futurepedia aggregator listing for Suno with marketing copy, two user reviews, and outbound links—not an official product, API, or maintained voice/music stack.",
         "relevanceScore": 0.25,
@@ -10010,6 +10152,16 @@
           "surroundingText": "Suno on Wikipedia",
           "targetUrl": "https://en.wikipedia.org/wiki/Suno_(platform",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Suno on Wikipedia",
+          "surroundingText": "Suno on Wikipedia",
+          "targetUrl": "https://en.wikipedia.org/wiki/Suno_(platform",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -10023,7 +10175,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Wikipedia encyclopedia article about the Suno music-generation company/platform, not an official product, API, or model surface. Weak fit for a tools directory versus suno.com or platform.suno.com.",
         "relevanceScore": 0.22,
@@ -10630,6 +10782,16 @@
           "surroundingText": "**suno-prompt-scorer**",
           "targetUrl": "https://github.com/shaizadok92/suno-prompt-scorer",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "**suno-prompt-scorer**",
+          "surroundingText": "**suno-prompt-scorer**",
+          "targetUrl": "https://github.com/shaizadok92/suno-prompt-scorer",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -10643,7 +10805,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Small MIT TypeScript library that heuristically scores Suno style prompts (length, collisions, specificity, density). Useful as a niche helper, not an official Suno surface or audio model/API.",
         "relevanceScore": 0.42,
@@ -11252,6 +11414,16 @@
           "surroundingText": "AceTagGen Public Scorer API",
           "targetUrl": "https://acetaggen.com/api/suno-score",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "shaizadok92/awesome-suno",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "AceTagGen Public Scorer API",
+          "surroundingText": "AceTagGen Public Scorer API",
+          "targetUrl": "https://acetaggen.com/api/suno-score",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -11265,7 +11437,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Third-party HTTP endpoint listed as a Suno tag/score helper; the documented URL returns HTTP 400 and the site has no usable public docs, so it is a weak directory listing until the API is verified.",
         "relevanceScore": 0.45,
@@ -11874,6 +12046,16 @@
           "surroundingText": "Bark",
           "targetUrl": "https://github.com/suno-ai/bark",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "yzfly/awesome-voice-agents",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Bark",
+          "surroundingText": "Bark",
+          "targetUrl": "https://github.com/suno-ai/bark",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -11887,7 +12069,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Official Suno open-source transformer text-to-audio model with a Python API, CLI, speaker presets, and MIT-licensed checkpoints. Strong fit for TTS/audio directories; last documented updates are from 2023 and it does not support custom voice cloning.",
         "relevanceScore": 0.92,
@@ -12438,6 +12620,15 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "https://elevenlabs.io/",
+          "sectionPath": [],
+          "anchorText": "Free AI Voice Generator &amp; Voice Agents Platform | ElevenLabs",
+          "surroundingText": "Free AI Voice Generator &amp; Voice Agents Platform | ElevenLabs",
+          "targetUrl": "https://elevenlabs.io",
+          "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "yzfly/awesome-voice-agents",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -12985,6 +13176,16 @@
           "surroundingText": "ElevenLabs",
           "targetUrl": "https://elevenlabs.io",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "yzfly/awesome-voice-agents",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "ElevenLabs",
+          "surroundingText": "ElevenLabs",
+          "targetUrl": "https://elevenlabs.io",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [
@@ -13002,46 +13203,45 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:20:00.102Z",
+      "updatedAt": "2026-12-03T09:20:00.110Z",
       "aiReview": {
-        "summary": "Official ElevenLabs site for TTS, voice cloning, music, dubbing, STT, and conversational voice agents, with documented APIs and SDKs. Strong fit for a voice-AI directory as a primary commercial stack rather than a roundup or spam clone pack.",
-        "relevanceScore": 0.98,
-        "qualityScore": 0.92,
-        "riskScore": 0.22,
+        "summary": "Official ElevenLabs site for TTS, voice cloning, music, dubbing, STT, and conversational agents with documented APIs; paid plans with a free/trial tier.",
+        "relevanceScore": 1,
+        "qualityScore": 0.95,
+        "riskScore": 0.15,
         "suggestedTags": [
           "tts",
           "voice-cloning",
           "voice-agents",
           "audio-api",
-          "speech-to-text"
+          "music-generation"
         ],
         "evidence": [
-          "canonicalUrl https://elevenlabs.io is the official domain with products ElevenCreative, ElevenAgents, ElevenAPI.",
-          "Excerpt lists Text to Speech, Music, Speech to Text, Voice Cloning, Dubbing, and API docs at /docs.",
-          "Code samples use @elevenlabs/elevenlabs-js for TTS (eleven_v4) and music composition plans.",
-          "Rubric prefers official ElevenLabs surfaces; candidate has empty riskFlags and curated_readme discovery."
+          "canonicalUrl https://elevenlabs.io is the official homepage.",
+          "Excerpt lists ElevenCreative, ElevenAgents, ElevenAPI, TTS, STT, music, voice cloning, dubbing.",
+          "Excerpt includes @elevenlabs/elevenlabs-js TTS and music API samples and docs.overview link.",
+          "Rubric prefers official ElevenLabs surfaces over spam or news roundups."
         ],
         "uncertainty": [
-          "Exact free-tier quotas and commercial music rights by plan are not fully specified in the excerpt.",
-          "Independently claimed ASR accuracy and TTS rankings are marketing claims, not verified here."
+          "Current exact free-tier limits and Black Friday/promo pricing may have changed.",
+          "Independent quality of v4 vs competitors not verified beyond vendor claims."
         ],
         "recommendedAction": "recommend_approve",
-        "reviewedAt": "2026-12-03T13:30:41.921Z",
+        "reviewedAt": "2026-12-03T13:46:15.649Z",
         "modelId": "xai-oauth/grok-4.6:low",
         "promptVersion": "1",
         "suggestedCategory": "Tools",
-        "tagline": "TTS, cloning, music, and voice agents via API",
-        "description": "Generate speech, music, and SFX, clone voices, and deploy conversational agents across 90+ languages with web apps and APIs.",
+        "tagline": "TTS, cloning, music, and voice agents with APIs",
+        "description": "Generate speech, clone voices, make music, and deploy conversational agents via web apps and APIs in many languages.",
         "pros": [
-          "Official product surface covering TTS, STT, music, SFX, dubbing, voice cloning, and agents.",
-          "Public API and JS client examples for text-to-speech and music generation.",
-          "Enterprise and developer positioning with pricing, docs, and named customer case studies.",
-          "Voice library and creative editor for narration, ads, characters, and localization."
+          "Official product surface covering text-to-speech, speech-to-text, voice cloning, music, SFX, dubbing, and agents.",
+          "Documents ElevenAPI with client SDK examples for TTS and music.",
+          "Lists enterprise and developer use cases plus pricing and docs links.",
+          "Supports 90+ languages for speech and agents per the homepage."
         ],
         "cons": [
-          "Core usage is commercial/subscription; homepage highlights paid promotions.",
-          "Voice cloning and celebrity-adjacent demos raise typical misuse and rights concerns.",
-          "Homepage excerpt is marketing-heavy and does not fully document rate limits or SLA."
+          "Core usage is commercial/subscription rather than fully open-source.",
+          "Voice cloning and agent features carry typical misuse and compliance risk if misapplied."
         ],
         "pricingModel": "freemium",
         "bestFor": [
@@ -13052,10 +13252,10 @@
           "production"
         ],
         "usage": {
-          "input": 16677,
-          "output": 658,
+          "input": 16918,
+          "output": 511,
           "cacheRead": 6016,
-          "totalTokens": 23351,
+          "totalTokens": 23445,
           "provider": "xai-oauth",
           "model": "grok-4.6"
         }
@@ -13063,8 +13263,8 @@
       "reference": {
         "source": "official-web",
         "url": "https://elevenlabs.io",
-        "contentHash": "1ab0f886b4837f303cc7b9bf87da75cff2ff63437b78fce90e2d824823133010",
-        "excerpt": "Title: Free AI Voice Generator & Voice Agents Platform | ElevenLabs\n\nURL Source: https://elevenlabs.io/\n\nMarkdown Content:\n\nFirst month for $1 Get your first month for only $1 Ends December 15\n\n[Subscribe](https://elevenlabs.io/pricing?price.billing_cycle=monthly)\n\n[](https://elevenlabs.io/pricing?price.billing_cycle=monthly)\n\nIntroducing Eleven v4 Meet Eleven v4, our most emotive model yet.\n\n[Discover](https://elevenlabs.io/v4)\n\n[](https://elevenlabs.io/v4)\n\n[Skip to content](https://elevenlabs.io/#content)\n\n*   [](https://elevenlabs.io/)\n*       *   Products \n    *   Solutions \n    *   [Customers](https://elevenlabs.io/customer-stories)\n    *   Resources \n    *   [Enterprise](https://elevenlabs.io/enterprise)\n    *   [Pricing](https://elevenlabs.io/pricing)\n\n[Log in](https://elevenlabs.io/app/sign-in)[Sign up](https://elevenlabs.io/app/sign-up)\n\n[Contact sales](https://elevenlabs.io/contact-sales)[Log in](https://elevenlabs.io/app)\n\n[](https://elevenlabs.io/)\n\n*   [Contact sales](htt"
+        "contentHash": "de3c4d8317e25cdbcb367823b55de4f9b312f1f0fd4cf4c44aceca4b7dadd992",
+        "excerpt": "Title: Free AI Voice Generator & Voice Agents Platform | ElevenLabs\n\nURL Source: https://elevenlabs.io/\n\nMarkdown Content:\n\nFirst month for $1 Get your first month for only $1\n\n[Subscribe](https://elevenlabs.io/pricing)\n\n[](https://elevenlabs.io/pricing)\n\nFirst month for $1 Get your first month for only $1 Ends December 15\n\n[Subscribe](https://elevenlabs.io/pricing)\n\n[](https://elevenlabs.io/pricing)\n\nIntroducing Eleven v4 Meet Eleven v4, our most emotive model yet.\n\n[Discover](https://elevenlabs.io/v4)\n\n[](https://elevenlabs.io/v4)\n\n[Skip to content](https://elevenlabs.io/#content)\n\n*   [](https://elevenlabs.io/)\n*       *   Products \n    *   Solutions \n    *   [Customers](https://elevenlabs.io/customer-stories)\n    *   Resources \n    *   [Enterprise](https://elevenlabs.io/enterprise)\n    *   [Pricing](https://elevenlabs.io/pricing)\n\n[Log in](https://elevenlabs.io/app/sign-in)[Sign up](https://elevenlabs.io/app/sign-up)\n\n[Contact sales](https://elevenlabs.io/contact-sales)[Log in](htt"
       }
     },
     {
@@ -13623,6 +13823,16 @@
           "surroundingText": "OpenAI TTS",
           "targetUrl": "https://platform.openai.com/docs/guides/text-to-speech",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "yzfly/awesome-voice-agents",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "OpenAI TTS",
+          "surroundingText": "OpenAI TTS",
+          "targetUrl": "https://platform.openai.com/docs/guides/text-to-speech",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -13636,7 +13846,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Official OpenAI Audio API TTS docs covering gpt-4o-mini-tts, tts-1/tts-1-hd, built-in voices, streaming, and multi-language SDKs. Strong fit for a voice-agent directory as a maintained commercial speech endpoint.",
         "relevanceScore": 0.95,
@@ -14248,6 +14458,16 @@
           "surroundingText": "Azure Speech Services",
           "targetUrl": "https://azure.microsoft.com/products/ai-services/text-to-speech",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "yzfly/awesome-voice-agents",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Azure Speech Services",
+          "surroundingText": "Azure Speech Services",
+          "targetUrl": "https://azure.microsoft.com/products/ai-services/text-to-speech",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -14261,7 +14481,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Official Microsoft Azure Speech APIs covering TTS, STT, translation, custom voices, and voice-agent surfaces with pay-as-you-go cloud (and container/edge) deployment. Strong fit for a voice-agents directory; listing URL now redirects to Azure Speech in Foundry Tools.",
         "relevanceScore": 0.92,
@@ -14876,6 +15096,16 @@
           "surroundingText": "Deepgram Aura-2",
           "targetUrl": "https://deepgram.com/product/text-to-speech",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "yzfly/awesome-voice-agents",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Deepgram Aura-2",
+          "surroundingText": "Deepgram Aura-2",
+          "targetUrl": "https://deepgram.com/product/text-to-speech",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -14889,7 +15119,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Official Deepgram TTS product page for conversation-oriented streaming speech (Aura-2 / Flux), with APIs, latency claims, and enterprise deployment options suitable for a voice-agent directory.",
         "relevanceScore": 0.92,
@@ -15504,6 +15734,16 @@
           "surroundingText": "Voice AI & Voice Agents Primer",
           "targetUrl": "https://voiceaiandvoiceagents.com",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "yzfly/awesome-voice-agents",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Voice AI & Voice Agents Primer",
+          "surroundingText": "Voice AI & Voice Agents Primer",
+          "targetUrl": "https://voiceaiandvoiceagents.com",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -15517,7 +15757,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Illustrated 2026 primer on conversational voice agents covering architecture, latency, models, and production practices; educational resource, not an API or product.",
         "relevanceScore": 0.82,
@@ -16132,6 +16372,16 @@
           "surroundingText": "Artificial Analysis — Text-to-Speech Leaderboard",
           "targetUrl": "https://artificialanalysis.ai/text-to-speech/leaderboard",
           "discoveredAt": "2026-12-02T09:00:31.604Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "wildminder/awesome-ai-voice",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Artificial Analysis — Text-to-Speech Leaderboard",
+          "surroundingText": "Artificial Analysis — Text-to-Speech Leaderboard",
+          "targetUrl": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+          "discoveredAt": "2026-12-03T09:02:24.970Z"
         }
       ],
       "globalFactRefs": [],
@@ -16145,7 +16395,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "aiReview": {
         "summary": "Independent TTS comparison site ranking provider models by Elo from blind preference tests, with sample counts, voice counts, release dates, and API pricing. Useful as a directory resource, not as a speech API or model.",
         "relevanceScore": 0.86,
@@ -16687,6 +16937,15 @@
           "surroundingText": "Ultra-realistic speech",
           "targetUrl": "https://elevenlabs.io/text-to-speech",
           "discoveredAt": "2026-12-02T09:20:00.102Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://elevenlabs.io/",
+          "sectionPath": [],
+          "anchorText": "Ultra-realistic speech",
+          "surroundingText": "Ultra-realistic speech",
+          "targetUrl": "https://elevenlabs.io/text-to-speech",
+          "discoveredAt": "2026-12-03T09:20:00.110Z"
         }
       ],
       "globalFactRefs": [],
@@ -16701,7 +16960,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:20:00.077Z",
-      "updatedAt": "2026-12-02T09:20:00.102Z",
+      "updatedAt": "2026-12-03T09:20:00.110Z",
       "aiReview": {
         "summary": "Official ElevenLabs text-to-speech product page with a web app, large voice library, multilingual synthesis, voice cloning, and a TTS API. Strong fit for an AI voice tools directory.",
         "relevanceScore": 0.98,
@@ -17240,6 +17499,15 @@
           "surroundingText": "Text to Speech API",
           "targetUrl": "https://elevenlabs.io/text-to-speech-api",
           "discoveredAt": "2026-12-02T09:20:00.102Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://elevenlabs.io/",
+          "sectionPath": [],
+          "anchorText": "Text to Speech API",
+          "surroundingText": "Text to Speech API",
+          "targetUrl": "https://elevenlabs.io/text-to-speech-api",
+          "discoveredAt": "2026-12-03T09:20:00.110Z"
         }
       ],
       "globalFactRefs": [],
@@ -17254,7 +17522,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:20:00.077Z",
-      "updatedAt": "2026-12-02T09:20:00.102Z",
+      "updatedAt": "2026-12-03T09:20:00.110Z",
       "aiReview": {
         "summary": "Official ElevenLabs Text to Speech API docs/marketing page for production TTS, streaming, cloning, and SDKs. Strong fit for an AI voice directory; commercial usage-based API, not open-source.",
         "relevanceScore": 1,
@@ -17795,6 +18063,15 @@
           "surroundingText": "API Reference",
           "targetUrl": "https://elevenlabs.io/docs/api-reference/text-to-speech/convert",
           "discoveredAt": "2026-12-02T09:20:00.102Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://elevenlabs.io/",
+          "sectionPath": [],
+          "anchorText": "API Reference",
+          "surroundingText": "API Reference",
+          "targetUrl": "https://elevenlabs.io/docs/api-reference/text-to-speech/convert",
+          "discoveredAt": "2026-12-03T09:20:00.110Z"
         }
       ],
       "globalFactRefs": [],
@@ -17809,7 +18086,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:20:00.077Z",
-      "updatedAt": "2026-12-02T09:20:00.102Z",
+      "updatedAt": "2026-12-03T09:20:00.110Z",
       "aiReview": {
         "summary": "Official ElevenLabs POST /v1/text-to-speech/{voice_id} docs: convert text to audio with model, format, voice-settings, continuity, and effects parameters plus multi-language SDK examples.",
         "relevanceScore": 0.98,
@@ -34472,6 +34749,19 @@
           "targetUrl": "https://suno.bi/en/pricing",
           "discoveredAt": "2026-12-02T09:00:31.604Z",
           "dealEnds": "2026-12-01"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+          "sourcePath": "README.md",
+          "sectionPath": [
+            "🎬 Video, Audio & Podcasting"
+          ],
+          "anchorText": "SunoMV",
+          "surroundingText": "[SunoMV](https://suno.bi/en/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bf2026) | AI music video generator: turn a Suno or Udio song into a lyric-synced 9:16 music video | 💸 **50% OFF** first month of Pro and Studio (Pro $39.90 → $19.95) · **30% OFF** credit packs · auto-applied | ~~Nov 19, 2026 - Dec 1, 2026~~",
+          "targetUrl": "https://suno.bi/en/pricing",
+          "discoveredAt": "2026-12-03T09:02:24.970Z",
+          "dealEnds": "2026-12-01"
         }
       ],
       "globalFactRefs": [
@@ -34487,12 +34777,12 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-21T09:00:00.121Z",
-      "updatedAt": "2026-12-02T09:00:31.604Z",
+      "updatedAt": "2026-12-03T09:02:24.970Z",
       "reference": {
         "source": "official-web",
         "url": "https://suno.bi/en/pricing",
-        "contentHash": "1503593d4809f9a357997b138ff24fa5d17783e5c20835302885895a1358bb4a",
-        "excerpt": "Title: SunoMV Pricing — Plans, Credits & Subscriptions\n\nURL Source: https://suno.bi/en/pricing\n\nMarkdown Content:\n[](https://suno.bi/#Pricing)\n\nBlack Friday\nBlack Friday −50%Black Friday: 50% off your first month of Pro & Studio · credit packs 30% off\n\n18:14:55[Get the deal](https://suno.bi/#Pricing)\n\nSunoMV[Paste Link](https://suno.bi/?tab=paste)[Create](https://suno.bi/?tab=create)[Upload](https://suno.bi/?tab=upload)[Trending](https://suno.bi/#Trending)[Pricing](https://suno.bi/#Pricing)[Features](https://suno.bi/features)[Blog](https://suno.bi/blog)\n\nToggle language\n\nSign In\n\nSunoMV\n\n# SunoMV pricing\n\nSunoMV turns a song into a lyric video or AI music video. The free plan is $0: 3 songs a day (upload audio or paste a link, up to 15 minutes each) with lyric-sync and storyboard preview; exporting video needs a paid plan. Pro is $39.9/month (5,000 credits every 30 days) and Studio is $129.9/month (20,000 credits every 30 days), 40% off when billed yearly. Subscribers can add credit pa"
+        "contentHash": "e41fb0c372e275c336da226c05076a6a658fb4c300a918d0bbfda9d85727c05c",
+        "excerpt": "Title: SunoMV Pricing — Plans, Credits & Subscriptions\n\nURL Source: https://suno.bi/en/pricing\n\nMarkdown Content:\nSunoMV[Paste Link](https://suno.bi/?tab=paste)[Create](https://suno.bi/?tab=create)[Upload](https://suno.bi/?tab=upload)[Trending](https://suno.bi/#Trending)[Pricing](https://suno.bi/#Pricing)[Features](https://suno.bi/features)[Blog](https://suno.bi/blog)\n\nToggle language\n\nSign In\n\nSunoMV\n\n# SunoMV pricing\n\nSunoMV turns a song into a lyric video or AI music video. The free plan is $0: 3 songs a day (upload audio or paste a link, up to 15 minutes each) with lyric-sync and storyboard preview; exporting video needs a paid plan. Pro is $39.9/month (5,000 credits every 30 days) and Studio is $129.9/month (20,000 credits every 30 days), 40% off when billed yearly. Subscribers can add credit packs from $20 that never expire. Refunds can be requested within 7 days of purchase, prorated by credits used.\n\nLast updated: 2026-10-26\n\n## Turn Your Music into Lyric Videos in Minutes\n\nSki"
       }
     },
     {
