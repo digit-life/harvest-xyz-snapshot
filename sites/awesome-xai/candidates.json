@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:30:00.112Z",
+  "generatedAt": "2026-12-04T11:33:25.665Z",
   "appId": "awesome-xai",
   "items": [
     {
@@ -1118,6 +1118,15 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok API documentation | SpaceXSI Docs",
+          "surroundingText": "Grok API documentation | SpaceXSI Docs",
+          "targetUrl": "https://docs.x.ai",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "milisp/awesome-grok",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -1902,12 +1911,67 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-17T19:38:04.437Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
+      "aiReview": {
+        "summary": "Official developer documentation for the xAI API covering models, quickstart, REST reference, tools, and advanced usage. Canonical entry point for integrating Grok; docs.x.ai redirects to docs.grok.com.",
+        "relevanceScore": 1,
+        "qualityScore": 0.95,
+        "riskScore": 0.05,
+        "suggestedTags": [
+          "grok",
+          "xai",
+          "api",
+          "docs"
+        ],
+        "evidence": [
+          "canonicalUrl https://docs.x.ai with final URL https://docs.grok.com/overview",
+          "source official-web; riskFlags empty; confidenceScore 1",
+          "Excerpt lists Quickstart, Models, Pricing, REST Reference, tools, and Grok Build/Bot sections",
+          "Links to console.x.ai, status.x.ai, and x.ai/legal"
+        ],
+        "uncertainty": [
+          "Full accuracy of every nested doc page beyond the nav excerpt",
+          "Whether API usage pricing (vs free docs) should be modeled separately"
+        ],
+        "recommendedAction": "recommend_approve",
+        "reviewedAt": "2026-12-04T10:30:32.789Z",
+        "modelId": "xai-oauth/grok-4.6:low",
+        "promptVersion": "2",
+        "suggestedCategory": "Resources",
+        "tagline": "Official API docs, models, and integration guides",
+        "description": "Covers quickstart, models, pricing, text/image/video/voice APIs, tools, SDKs, and REST reference for building with the platform.",
+        "pros": [
+          "Hosted on official docs.x.ai / docs.grok.com with console, status, and legal links.",
+          "Navigation includes Get Started, models, pricing, REST reference, and capability guides.",
+          "Documents tools (function calling, search, MCP), files/collections, and advanced API features.",
+          "Provides TypeScript SDK, cookbook, community platform guides, and migration notes."
+        ],
+        "cons": [
+          "Excerpt is a site outline; page-level completeness of each guide is not independently verified here.",
+          "Scraped title uses an odd 'SpaceXSI Docs' brand string that may confuse listings."
+        ],
+        "pricingModel": "free",
+        "bestFor": [
+          "learning",
+          "prototyping",
+          "production",
+          "agentic coding",
+          "small team"
+        ],
+        "usage": {
+          "input": 31477,
+          "output": 662,
+          "cacheRead": 1152,
+          "totalTokens": 33291,
+          "provider": "xai-oauth",
+          "model": "grok-4.6"
+        }
+      },
       "reference": {
         "source": "official-web",
         "url": "https://docs.x.ai",
-        "contentHash": "357ffaf6f7f8b1b6f0d1ef9269456cf666d931bebdf78be846e5004fc41dbc40",
-        "excerpt": "Title: Grok API documentation | SpaceXSI Docs\n\nURL Source: https://docs.x.ai/\n\nFinal URL: https://docs.grok.com/overview\n\nMarkdown Content:\n[](https://docs.grok.com/overview)\n\n[API](https://docs.grok.com/overview)\n\n[Grok Build](https://docs.grok.com/build)\n\n[Grok Bot](https://docs.grok.com/grok-bot/overview)[Grok](https://docs.grok.com/grok/overview)[X Subscription](https://docs.grok.com/x-subscription/overview)\n\nSearch\n\n⌘K\n\n[API Console](https://console.x.ai/?utm_source=docs&utm_medium=referral&utm_campaign=docs-home&utm_content=header-api-console)\n\nProducts\n\n[Grok](https://grok.com/?referrer=docs)[Grok Bot](https://x.ai/bot)[Grok Build](https://x.ai/build?source=docs)\n\nStatus\n\n[Loading...](https://status.x.ai/)\n\nResources\n\n[llms.txt](https://docs.grok.com/llms.txt)[Discord](https://discord.gg/x-ai)[Email support](https://docs.grok.com/cdn-cgi/l/email-protection#b2c1c7c2c2ddc0c6f2ca9cd3db)[Terms and Policies](https://x.ai/legal)\n\nGet Started\n\n*   [Overview](https://docs.grok.com/overv"
+        "contentHash": "525d3a825309bcc6fcc0084ca5bf698daca0a5111964c7b049f0b91987dc3d56",
+        "excerpt": "Title: Grok API documentation | SpaceXSI Docs\n\nURL Source: https://docs.x.ai/\n\nFinal URL: https://docs.grok.com/overview\n\nMarkdown Content:\n[](https://docs.grok.com/overview)\n\n[API](https://docs.grok.com/overview)\n\n[Grok Build](https://docs.grok.com/build)\n\n[Grok Bot](https://docs.grok.com/grok-bot/overview)[Grok](https://docs.grok.com/grok/overview)[X Subscription](https://docs.grok.com/x-subscription/overview)\n\nSearch\n\n⌘K\n\n[API Console](https://console.x.ai/?utm_source=docs&utm_medium=referral&utm_campaign=docs-home&utm_content=header-api-console)\n\nProducts\n\n[Grok](https://grok.com/?referrer=docs)[Grok Bot](https://x.ai/bot)[Grok Build](https://x.ai/build?source=docs)\n\nStatus\n\n[Loading...](https://status.x.ai/)\n\nResources\n\n[llms.txt](https://docs.grok.com/llms.txt)[Discord](https://discord.gg/x-ai)[Email support](https://docs.grok.com/cdn-cgi/l/email-protection#05767075756a7771457d2b646c)[Terms and Policies](https://x.ai/legal)\n\nGet Started\n\n*   [Overview](https://docs.grok.com/overv"
       }
     },
     {
@@ -3026,6 +3090,15 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "https://x.ai/",
+          "sectionPath": [],
+          "anchorText": "awesome-xai",
+          "surroundingText": "awesome-xai",
+          "targetUrl": "https://x.ai",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "backblaze-labs/awesome-video-generation",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -3583,6 +3656,16 @@
           "surroundingText": "xAI Aurora / Grok Imagine",
           "targetUrl": "https://x.ai",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "backblaze-labs/awesome-video-generation",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "xAI Aurora / Grok Imagine",
+          "surroundingText": "xAI Aurora / Grok Imagine",
+          "targetUrl": "https://x.ai",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         },
         {
           "sourceType": "curated_readme",
@@ -4368,7 +4451,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-17T19:38:04.437Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official company and product homepage for the Grok API, docs, console, and consumer apps. High-value seed link for an xAI/Grok directory, but it is a marketing site rather than a GitHub SDK.",
         "relevanceScore": 1,
@@ -5756,6 +5839,15 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "https://console.x.ai",
+          "sectionPath": [],
+          "anchorText": "awesome-xai",
+          "surroundingText": "awesome-xai",
+          "targetUrl": "https://console.x.ai",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "milisp/awesome-grok",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -6537,7 +6629,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-17T19:38:40.370Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official xAI developer console at console.x.ai for API keys, team access, billing, and Grok/voice/image APIs. High platform relevance; login-gated so in-app docs cannot be verified from the public page.",
         "relevanceScore": 1,
@@ -17630,6 +17722,15 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "xai",
+          "sectionPath": [],
+          "anchorText": "xai",
+          "surroundingText": "xai",
+          "targetUrl": "https://huggingface.co/xai",
+          "discoveredAt": "2026-12-04T10:00:08.879Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "milisp/awesome-grok",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -18411,7 +18512,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-17T19:38:40.370Z",
-      "updatedAt": "2026-12-03T10:00:57.669Z",
+      "updatedAt": "2026-12-04T10:00:08.879Z",
       "aiReview": {
         "summary": "The listed Hugging Face URL resolves to the unrelated university org “XAI” (explainable AI research), not xAI/Grok. It should not be listed as an official xAI Hub presence.",
         "relevanceScore": 0.05,
@@ -26655,6 +26756,15 @@
           "surroundingText": "Grok",
           "targetUrl": "https://grok.com",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok",
+          "surroundingText": "Grok",
+          "targetUrl": "https://grok.com",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -26669,7 +26779,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-26T01:20:00.166Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official consumer web app for xAI’s assistant, linked from docs.x.ai; useful as the primary chat surface, not as an API/SDK.",
         "relevanceScore": 0.95,
@@ -28594,6 +28704,15 @@
           "surroundingText": "Grok Bot",
           "targetUrl": "https://docs.x.ai/grok-bot/overview",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok Bot",
+          "surroundingText": "Grok Bot",
+          "targetUrl": "https://docs.x.ai/grok-bot/overview",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -28608,7 +28727,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-26T01:20:00.166Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official xAI docs for persistent cloud AI teammates with computer use, connectors, skills, and team rollout. High-value primary documentation for Grok/xAI developers and operators.",
         "relevanceScore": 0.95,
@@ -29587,6 +29706,15 @@
           "surroundingText": "Grok",
           "targetUrl": "https://docs.x.ai/grok/overview",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok",
+          "surroundingText": "Grok",
+          "targetUrl": "https://docs.x.ai/grok/overview",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -29601,7 +29729,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-26T01:20:00.166Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official xAI consumer documentation for the Grok assistant (web and mobile), covering chat, media, connectors, plans, and links to FAQ, enterprise, and Grok Bot. Useful as a first-party product overview, not an API or SDK reference.",
         "relevanceScore": 0.86,
@@ -35732,6 +35860,15 @@
           "surroundingText": "Grok 4.7 Latest",
           "targetUrl": "https://docs.x.ai/developers/grok-4-7",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok 4.7 Latest",
+          "surroundingText": "Grok 4.7 Latest",
+          "targetUrl": "https://docs.x.ai/developers/grok-4-7",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -35746,7 +35883,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-09-22T01:20:00.082Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official xAI developer page for Grok 4.7 covering model id, API examples, context/pricing, tools, and caching notes. Direct, current platform docs suitable for a Grok/xAI directory.",
         "relevanceScore": 1,
@@ -36418,6 +36555,15 @@
           "surroundingText": "View model",
           "targetUrl": "https://docs.x.ai/developers/models/grok-4.7",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "View model",
+          "surroundingText": "View model",
+          "targetUrl": "https://docs.x.ai/developers/models/grok-4.7",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -36432,7 +36578,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-09-22T01:20:00.082Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official xAI developer model page for grok-4.7 covering modalities, context, capabilities, pricing, rate limits, and regions. Direct, high-value reference for API integration.",
         "relevanceScore": 1,
@@ -37180,6 +37326,15 @@
           "surroundingText": "Try in playground",
           "targetUrl": "https://console.x.ai/team/default/chat?model=grok-4.7&utm_source=docs&utm_medium=referral&utm_campaign=docs-home&utm_content=highlights-grok-47",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Try in playground",
+          "surroundingText": "Try in playground",
+          "targetUrl": "https://console.x.ai/team/default/chat?model=grok-4.7&utm_source=docs&utm_medium=referral&utm_campaign=docs-home&utm_content=highlights-grok-47",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -37194,7 +37349,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-09-27T01:20:00.067Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official xAI console chat playground deep-linked from docs for trying grok-4.7. Useful as a first-party try-it surface, not a GitHub SDK or docs page.",
         "relevanceScore": 0.86,
@@ -38088,6 +38243,16 @@
           "surroundingText": "Docs",
           "targetUrl": "https://x.ai/news/grok-imagine-api",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "backblaze-labs/awesome-video-generation",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Docs",
+          "surroundingText": "Docs",
+          "targetUrl": "https://x.ai/news/grok-imagine-api",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -38101,7 +38266,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Official xAI announcement for the Grok Imagine video generation and editing API, with console and docs links. Useful as a product pointer, but it is a news post rather than developer documentation.",
         "relevanceScore": 0.86,
@@ -38721,6 +38886,16 @@
           "surroundingText": "ngrok",
           "targetUrl": "https://ngrok.com",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "agarrharr/awesome-cli-apps",
+          "sourcePath": "readme.md",
+          "sectionPath": [],
+          "anchorText": "ngrok",
+          "surroundingText": "ngrok",
+          "targetUrl": "https://ngrok.com",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -38734,7 +38909,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "ngrok is a general-purpose traffic gateway and localhost tunnel, not an xAI or Grok API/SDK resource. Reject for this directory despite being a well-documented developer tool.",
         "relevanceScore": 0.05,
@@ -39352,6 +39527,16 @@
           "surroundingText": "Frankieli123/grok-skill",
           "targetUrl": "https://github.com/frankieli123/grok-skill",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "RoggeOhta/awesome-codex-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Frankieli123/grok-skill",
+          "surroundingText": "Frankieli123/grok-skill",
+          "targetUrl": "https://github.com/frankieli123/grok-skill",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -39365,7 +39550,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Third-party Codex/Claude skill that calls an OpenAI-compatible Grok (2api) endpoint for web search; useful for agent workflows but unofficial, Windows-install-centric, and depends on a user-supplied proxy.",
         "relevanceScore": 0.62,
@@ -39987,6 +40172,16 @@
           "surroundingText": "Build Remote Agent",
           "targetUrl": "https://github.com/linespottingorg/grokbuildremote-agents",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "internet-dot/awesome-codex-plugins",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Build Remote Agent",
+          "surroundingText": "Build Remote Agent",
+          "targetUrl": "https://github.com/linespottingorg/grokbuildremote-agents",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -40000,7 +40195,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Third-party MIT desktop agent (gbr-agent) that remotely drives local Grok Build / terminal sessions via a phone app and HTTPS relay. Useful for Grok CLI workflows but unofficial, zero GitHub stars, and it injects input into local sessions.",
         "relevanceScore": 0.72,
@@ -40624,6 +40819,16 @@
           "surroundingText": "**xAI**",
           "targetUrl": "https://getdesign.md/x.ai/design-md",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "VoltAgent/awesome-design-md",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "**xAI**",
+          "surroundingText": "**xAI**",
+          "targetUrl": "https://getdesign.md/x.ai/design-md",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -40637,7 +40842,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Third-party DESIGN.md of xAI’s public visual style, not official Grok/xAI API or SDK documentation. Useful as UI inspiration only; weak fit for a developer platform directory.",
         "relevanceScore": 0.22,
@@ -41256,6 +41461,16 @@
           "surroundingText": "Chatbox",
           "targetUrl": "https://chatboxai.app",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Chatbox",
+          "surroundingText": "Chatbox",
+          "targetUrl": "https://chatboxai.app",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -41269,7 +41484,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Cross-platform multi-provider AI client that can use xAI among many other APIs; useful as an end-user app, not an official Grok/xAI SDK or docs resource.",
         "relevanceScore": 0.38,
@@ -41891,6 +42106,16 @@
           "surroundingText": "Grux",
           "targetUrl": "https://gruxai.com",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Grux",
+          "surroundingText": "Grux",
+          "targetUrl": "https://gruxai.com",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -41904,7 +42129,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Open-source macOS AI agent (MIT, Apple silicon) with local Ollama or BYO keys; useful as a desktop agent but not an xAI/Grok platform resource.",
         "relevanceScore": 0.15,
@@ -42441,6 +42666,15 @@
           "surroundingText": "https://github.com/merterbak/Grok-MCP",
           "targetUrl": "https://github.com/merterbak/grok-mcp",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://github.com/merterbak/Grok-MCP",
+          "sectionPath": [],
+          "anchorText": "https://github.com/merterbak/Grok-MCP",
+          "surroundingText": "https://github.com/merterbak/Grok-MCP",
+          "targetUrl": "https://github.com/merterbak/grok-mcp",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -42455,7 +42689,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-12T00:31:51.822Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Third-party Python MCP server wrapping xAI’s Grok API (search, vision, media, files) for Claude Desktop/Code. Useful for agent setups but unofficial, small-star, and depends on your own API key.",
         "relevanceScore": 0.82,
@@ -43039,6 +43273,16 @@
           "surroundingText": "Grok Bot Wiki",
           "targetUrl": "https://github.com/seleems/grokbotwiki-gemini-extension",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Grok Bot Wiki",
+          "surroundingText": "Grok Bot Wiki",
+          "targetUrl": "https://github.com/seleems/grokbotwiki-gemini-extension",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -43052,7 +43296,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-13T09:00:00.091Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Unofficial Gemini CLI extension that talks to a hosted read-only Grok Bot Wiki MCP for community templates and troubleshooting; useful for Gemini CLI users, not an xAI API/SDK.",
         "relevanceScore": 0.42,
@@ -43633,6 +43877,16 @@
           "surroundingText": "wiki MCP service",
           "targetUrl": "https://www.grokbotwiki.com/mcp",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "wiki MCP service",
+          "surroundingText": "wiki MCP service",
+          "targetUrl": "https://www.grokbotwiki.com/mcp",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -43646,7 +43900,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-13T09:00:00.091Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z",
+      "updatedAt": "2026-12-04T09:00:01.192Z",
       "aiReview": {
         "summary": "Unofficial, free read-only MCP server that lets assistants search a community Grok Bot template directory and guides. Useful for Grok Bot discovery, but it is not an official xAI API/SDK and listings are untested.",
         "relevanceScore": 0.55,
@@ -43990,6 +44244,15 @@
           "surroundingText": "Grok Bot",
           "targetUrl": "https://x.ai/bot",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok Bot",
+          "surroundingText": "Grok Bot",
+          "targetUrl": "https://x.ai/bot",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -44004,7 +44267,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-13T09:20:00.097Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official x.ai page for Grok Bot, an always-on AI teammate product that uses a dedicated computer, Slack/Teams, and meetings. It is a paid end-user product, not an API or SDK, and download links currently point at Cursor infrastructure.",
         "relevanceScore": 0.86,
@@ -44259,6 +44522,15 @@
           "surroundingText": "Grok Build",
           "targetUrl": "https://x.ai/build?source=docs",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok Build",
+          "surroundingText": "Grok Build",
+          "targetUrl": "https://x.ai/build?source=docs",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -44273,7 +44545,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-13T09:20:00.097Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z",
+      "updatedAt": "2026-12-04T09:20:00.091Z",
       "aiReview": {
         "summary": "Official xAI CLI coding agent (install via curl) with plan mode, subagents, skills, MCP, and Grok 4.7. Linked from docs.x.ai; pipe-to-bash install is the main operational caveat.",
         "relevanceScore": 1,
@@ -44366,6 +44638,15 @@
           "surroundingText": "Grok Build",
           "targetUrl": "https://docs.x.ai/build",
           "discoveredAt": "2026-12-03T09:20:00.110Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://docs.x.ai/",
+          "sectionPath": [],
+          "anchorText": "Grok Build",
+          "surroundingText": "Grok Build",
+          "targetUrl": "https://docs.x.ai/build",
+          "discoveredAt": "2026-12-04T09:20:00.091Z"
         }
       ],
       "globalFactRefs": [],
@@ -44380,7 +44661,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-01T13:35:13.496Z",
-      "updatedAt": "2026-12-03T09:20:00.110Z"
+      "updatedAt": "2026-12-04T09:20:00.091Z"
     },
     {
       "id": "github:telboxai/telbox-ai-plugins",
@@ -44398,6 +44679,16 @@
           "surroundingText": "Telbox AI",
           "targetUrl": "https://github.com/telboxai/telbox-ai-plugins",
           "discoveredAt": "2026-12-03T09:02:24.970Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "internet-dot/awesome-codex-plugins",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Telbox AI",
+          "surroundingText": "Telbox AI",
+          "targetUrl": "https://github.com/telboxai/telbox-ai-plugins",
+          "discoveredAt": "2026-12-04T09:00:01.192Z"
         }
       ],
       "globalFactRefs": [],
@@ -44411,7 +44702,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-03T09:02:24.970Z",
-      "updatedAt": "2026-12-03T09:02:24.970Z"
+      "updatedAt": "2026-12-04T09:00:01.192Z"
     }
   ]
 }
