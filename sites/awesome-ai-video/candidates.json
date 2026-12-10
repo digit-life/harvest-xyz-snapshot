@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:30:00.046Z",
+  "generatedAt": "2026-12-10T10:30:06.445Z",
   "appId": "awesome-ai-video",
   "items": [
     {
@@ -1196,6 +1196,15 @@
           "surroundingText": "Google AI - How we're making AI helpful for everyone",
           "targetUrl": "https://ai.google.dev",
           "discoveredAt": "2026-12-09T09:20:00.061Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://ai.google.dev/",
+          "sectionPath": [],
+          "anchorText": "Google AI - How we're making AI helpful for everyone",
+          "surroundingText": "Google AI - How we're making AI helpful for everyone",
+          "targetUrl": "https://ai.google.dev",
+          "discoveredAt": "2026-12-10T09:20:00.179Z"
         }
       ],
       "globalFactRefs": [
@@ -1213,7 +1222,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-17T19:38:04.437Z",
-      "updatedAt": "2026-12-09T09:20:00.061Z",
+      "updatedAt": "2026-12-10T09:20:00.179Z",
       "aiReview": {
         "summary": "Canonical URL ai.google.dev resolves to a consumer marketing hub at ai.google, not Gemini/Gemma developer docs. Useful as an official product map, but it is not an API, SDK, model card, or video-generation reference.",
         "relevanceScore": 0.28,
@@ -1899,6 +1908,16 @@
           "surroundingText": "Google Veo 2 / Veo 3",
           "targetUrl": "https://deepmind.google/technologies/veo",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "backblaze-labs/awesome-video-generation",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Google Veo 2 / Veo 3",
+          "surroundingText": "Google Veo 2 / Veo 3",
+          "targetUrl": "https://deepmind.google/technologies/veo",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -1912,7 +1931,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z",
+      "updatedAt": "2026-12-10T09:00:02.973Z",
       "aiReview": {
         "summary": "Official Google DeepMind Veo page covering Veo 3.1/3/2 video (and native audio) generation, with links to Gemini, Flow, a prompt guide, and Gemini API video docs. Strong fit for an AI video directory; the URL is a product/docs hub rather than a standalone SDK.",
         "relevanceScore": 0.92,
@@ -3202,6 +3221,16 @@
           "surroundingText": "Docs",
           "targetUrl": "https://fal.ai/models/fal-ai/pika/v2.2/text-to-video/api",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "backblaze-labs/awesome-video-generation",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Docs",
+          "surroundingText": "Docs",
+          "targetUrl": "https://fal.ai/models/fal-ai/pika/v2.2/text-to-video/api",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -3215,7 +3244,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z",
+      "updatedAt": "2026-12-10T09:00:02.973Z",
       "aiReview": {
         "summary": "Official fal-hosted HTTP API for Pika v2.2 text-to-video, with input/output schema, client examples, and per-clip pricing. Useful developer docs for a commercial inference endpoint, not an open-source model or prompt library.",
         "relevanceScore": 0.88,
@@ -3900,6 +3929,16 @@
           "surroundingText": "Docs",
           "targetUrl": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "backblaze-labs/awesome-video-generation",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Docs",
+          "surroundingText": "Docs",
+          "targetUrl": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -3913,7 +3952,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z",
+      "updatedAt": "2026-12-10T09:00:02.973Z",
       "aiReview": {
         "summary": "Artificial Analysis text-to-video leaderboard ranks T2V models by human Elo, with filters, sample counts, and API price per minute. Useful for model selection, not an SDK, API, or official model card.",
         "relevanceScore": 0.62,
@@ -4551,6 +4590,15 @@
           "surroundingText": "Runway | Intelligent tools for scaling content and teams.",
           "targetUrl": "https://runway.com",
           "discoveredAt": "2026-12-09T09:20:00.061Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://runway.com/",
+          "sectionPath": [],
+          "anchorText": "Runway | Intelligent tools for scaling content and teams.",
+          "surroundingText": "Runway | Intelligent tools for scaling content and teams.",
+          "targetUrl": "https://runway.com",
+          "discoveredAt": "2026-12-10T09:20:00.179Z"
         }
       ],
       "globalFactRefs": [
@@ -4568,7 +4616,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:20:00.077Z",
-      "updatedAt": "2026-12-09T09:20:00.061Z",
+      "updatedAt": "2026-12-10T09:20:00.179Z",
       "aiReview": {
         "summary": "Official Runway homepage is in-scope as a vendor, but the captured page is a cookie-consent wall with no API, SDK, or model-card content for developers.",
         "relevanceScore": 0.55,
@@ -5095,6 +5143,16 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Levea AI Video Editor",
+          "surroundingText": "Levea AI Video Editor",
+          "targetUrl": "https://github.com/brajendrak00068/agentic-ai-video-production",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "sickn33/antigravity-awesome-skills",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -5312,6 +5370,16 @@
           "surroundingText": "Levea",
           "targetUrl": "https://github.com/brajendrak00068/agentic-ai-video-production",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Levea",
+          "surroundingText": "Levea",
+          "targetUrl": "https://github.com/brajendrak00068/agentic-ai-video-production",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -5325,7 +5393,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-28T09:00:00.065Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z",
+      "updatedAt": "2026-12-10T09:00:02.973Z",
       "aiReview": {
         "summary": "MIT-licensed MCP/plugin wrapper that sends natural-language edits to a hosted Livecore/Levea cloud engine. Useful for agentic editing workflows, not a first-party video-generation model or official Veo/Runway SDK.",
         "relevanceScore": 0.42,
@@ -5711,10 +5779,23 @@
           "targetUrl": "https://higgsfield.ai/pricing",
           "discoveredAt": "2026-12-09T09:00:37.452Z",
           "dealEnds": "2026-12-01"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "thoughtcook/verified-black-friday",
+          "sourcePath": "data/deals.json",
+          "sectionPath": [
+            "AI"
+          ],
+          "anchorText": "Higgsfield (AI video)",
+          "surroundingText": "Official /pricing and official /pricing.md (this run, Nov 29 evening America/New_York / Nov 30 SGT): BETTER. Official pricing.md last updated 2026-11-30: “Black Friday sale: up to 75% off, ends 2026-12-01 00:00 UTC” (= Nov 30, 7:00 p.m. America/New_York). Official /pricing HTML also shows Cyber Monday “Up to 75% off” Premium plans. The prior official 75% window recorded on Nov 27 (ends_at 2026-11-28T00:00:00Z / Nov 27, 7:00 p.m. ET) has been extended; annual plan dollars are unchanged from that window. Official USD for US customers: Plus (1,200 credits) $30/mo billed annually ($360/year; list $59/mo), or $40 first month on monthly billing then $59/mo; Ultra 3,000 $40/mo billed annually ($480/year; list $129/mo), or $75 first month then $129/mo; Ultra 6,000 $75/mo billed annually ($900/year; list $258/mo), or $140 first month then $250/mo; Ultra 9,000 $99/mo billed annually ($1,188/year; list $387/mo), or $199 first month then $375/mo. Starter remains $19/mo (no sale in the official “best prices” list). Business (pricing.md, unchanged): Team $55/mo (list $79) or $45/mo billed annually ($539.98/year); Scale $119.99/mo (list $215) or $80/mo billed annually ($960.02/year). Short window — through 2026-12-01T00:00:00Z (Nov 30, 7:00 p.m. America/New_York). · Official 75% window now through 2026-12-01T00:00:00Z = Nov 30, 7:00 p.m. America/New_York (official pricing.md last updated 2026-11-30); prior recorded official end was 2026-11-28T00:00:00Z",
+          "targetUrl": "https://higgsfield.ai/pricing",
+          "discoveredAt": "2026-12-10T09:00:02.973Z",
+          "dealEnds": "2026-12-01"
         }
       ],
       "globalFactRefs": [
-        "facts:jina:https://higgsfield.ai/pricing"
+        "facts:official-web:https://higgsfield.ai/pricing"
       ],
       "confidenceScore": 0.5,
       "confidenceReasons": [
@@ -5726,45 +5807,43 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-15T09:00:00.138Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z",
+      "updatedAt": "2026-12-10T09:00:02.973Z",
       "aiReview": {
-        "summary": "This listing is a consumer pricing/sale page for an AI video and image product, not developer API docs, an SDK, or a model card. Prefer open.higgsfield.ai or official API docs if the directory is for generation APIs.",
-        "relevanceScore": 0.28,
-        "qualityScore": 0.35,
-        "riskScore": 0.42,
+        "summary": "Official commercial pricing page for a closed AI video/image product, not API/SDK or model-card docs. Weak fit for a developer video-generation directory versus Veo/Runway-style references.",
+        "relevanceScore": 0.22,
+        "qualityScore": 0.28,
+        "riskScore": 0.35,
         "suggestedTags": [
           "ai-video",
           "image-generation",
           "pricing",
-          "credits"
+          "mcp"
         ],
         "evidence": [
-          "canonicalUrl is https://higgsfield.ai/pricing titled Pricing plans.",
-          "Excerpt is sale copy (Happy Wan, up to 70% OFF) and Starter/Plus/Ultra credit plans.",
-          "Discovery source is verified-black-friday deals.json, not developer docs.",
-          "Rubric prefers maintained APIs/SDKs/model cards over closed landing pages."
+          "facts.excerpt is nav chrome for Pricing plans of an AI Video & Image Generator, plus Terms/Privacy.",
+          "sourceEvidence is thoughtcook/verified-black-friday deals.json pointing at /pricing sale windows, not API docs.",
+          "Rubric prefers official APIs/SDKs/model cards over closed landing/pricing pages."
         ],
         "uncertainty": [
-          "Whether the public API is documented enough for production use.",
-          "Current non-sale prices and API cashback terms.",
-          "Quality and terms of listed third-party models."
+          "Whether a public generation API or SDK exists off this URL.",
+          "Current non-sale prices, credit costs, and MCP capabilities.",
+          "Quality, watermarks, and commercial licensing of generated video."
         ],
         "recommendedAction": "recommend_reject",
-        "reviewedAt": "2026-12-09T11:32:12.213Z",
+        "reviewedAt": "2026-12-10T11:18:18.176Z",
         "modelId": "xai-oauth/grok-4.6:low",
         "promptVersion": "1",
         "suggestedCategory": "Apps",
-        "tagline": "Credit-based video and image generation subscriptions",
-        "description": "Sells individual and business plans with credits for image and video models, plus MCP, plugins, and a separate API link.",
+        "tagline": "Paid web generator for video, image, and audio",
+        "description": "Sells credit-based video, image, and audio generation plans, with MCP and enterprise mentioned in nav, not documented here.",
         "pros": [
-          "Official site lists multiple video and image models and studio tools.",
-          "Navigation includes an API destination at open.higgsfield.ai.",
-          "Plans publish credit allotments and some included model access."
+          "Official site lists Image, Video, Audio, MCP, Enterprise, and a Markdown pricing endpoint for agents.",
+          "Deal notes document credit-tiered Starter/Plus/Ultra and Team/Scale business plans in USD."
         ],
         "cons": [
-          "The captured URL is a marketing pricing page with countdown discounts, not API or SDK documentation.",
-          "Excerpt is truncated and mixed with cookie banners and sale timers.",
-          "No model card, auth, rate limits, or integration examples on this page."
+          "Canonical URL is a marketing/pricing page with no API, SDK, or model-card documentation in the excerpt.",
+          "Evidence is rotating Black Friday sale copy, not maintained developer docs.",
+          "No verified open-source model, client library, or integration samples in the provided facts."
         ],
         "pricingModel": "paid",
         "bestFor": [
@@ -5772,10 +5851,10 @@
           "solo founder"
         ],
         "usage": {
-          "input": 19500,
-          "output": 590,
+          "input": 16100,
+          "output": 690,
           "cacheRead": 6016,
-          "totalTokens": 26106,
+          "totalTokens": 22806,
           "provider": "xai-oauth",
           "model": "grok-4.6"
         }
@@ -5783,8 +5862,8 @@
       "reference": {
         "source": "official-web",
         "url": "https://higgsfield.ai/pricing",
-        "contentHash": "b3bb34005317980e658febd7a93da2ba674344b2d6b313d3f4c1eda7abfb6b48",
-        "excerpt": "Title: Pricing plans — Higgsfield AI Video & Image Generator\n\nURL Source: https://higgsfield.ai/pricing\n\nMarkdown Content:\nCookie Policy\n\nWe use cookies and similar technologies to run Higgsfield and understand how you use it. Product analytics helps us improve Higgsfield, may be linked to your account, and stays on when you opt out of advertising. We and third-party providers use device and activity information to measure the effectiveness of our advertising and improve our campaigns. You can opt out of advertising tracking in Cookie Preferences or using the advertising opt-out button below. See our [Cookie Notice](https://higgsfield.ai/cookie-notice)\n\n[Cookie Notice](https://higgsfield.ai/cookie-notice)\n\n[Accept All Cookies](https://higgsfield.ai/pricing)[Reject Advertising Cookies](https://higgsfield.ai/pricing)[Cookie Preferences](https://higgsfield.ai/pricing)\n\nSale ends in 14 h 35 m 30 s\nGet Happy Wan, the newest and one of the most advanced video models, with up to 70% OFF.\n\nGet"
+        "contentHash": "7e63d5298114d3405f45c4fe1137caac0b9f6b00c21a66a8e09b52d0c2c1dc9f",
+        "excerpt": "Pricing plans — Higgsfield AI Video &amp; Image Generator Higgsfield Home Image Video Audio MCP Agentic Studios Community Contests Arena Learn More Enterprise Pricing Get started Are you an AI agent? Read our pricing in Markdown © 2026 Higgsfield, Inc. All rights reserved. Help center Cookie Notice Terms Privacy Affiliate Terms Report a vulnerability"
       }
     },
     {
@@ -6040,6 +6119,19 @@
           "targetUrl": "https://www.seeddance.io/pricing",
           "discoveredAt": "2026-12-09T09:00:37.452Z",
           "dealEnds": "2026-12-01"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+          "sourcePath": "README.md",
+          "sectionPath": [
+            "🎬 Video, Audio & Podcasting"
+          ],
+          "anchorText": "Seedance AI Video Generator",
+          "surroundingText": "[Seedance AI Video Generator](https://www.seeddance.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI video and image generator with Seedance 2.5, Kling, Veo, Hailuo, Seedream and GPT Image in one workspace | 💸 **50% OFF** Pro on annual billing ($29 → $14.50/mo) · auto-applied | ~~Nov 20, 2026 - Dec 1, 2026~~",
+          "targetUrl": "https://www.seeddance.io/pricing",
+          "discoveredAt": "2026-12-10T09:00:02.973Z",
+          "dealEnds": "2026-12-01"
         }
       ],
       "globalFactRefs": [
@@ -6055,11 +6147,11 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-21T09:00:00.121Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z",
+      "updatedAt": "2026-12-10T09:00:02.973Z",
       "reference": {
         "source": "official-web",
         "url": "https://www.seeddance.io/pricing",
-        "contentHash": "a9313f6778c4d54d28760140ad1b285f8de69742d93b34ad14160432796eca06",
+        "contentHash": "22369685fa6736977d0eaa66dc4361dfc8203ffee29788771bc5f6614ec334d9",
         "excerpt": "Title: Seedance Pricing — Free Credits, No Watermark, Commercial Use\n\nURL Source: https://www.seeddance.io/pricing\n\nMarkdown Content:\n[](https://www.seeddance.io/)\n\n*   [Try Seedance](https://www.seeddance.io/home)\n*   AI Video Seedance 2.5\n*   AI Image\n*   [Pricing-50%](https://www.seeddance.io/pricing)\n*   [API](https://www.seeddance.io/api)\n*   [MCP New](https://www.seeddance.io/mcp)\n*   [Blog](https://www.seeddance.io/blog)\n\n[AI Video](https://www.seeddance.io/ai-video-generator)[Text to Video](https://www.seeddance.io/ai-video-generator/text-to-video)[Image to Video](https://www.seeddance.io/ai-video-generator/image-to-video)[Video to Video](https://www.seeddance.io/ai-video-generator/video-to-video)[Video Extender](https://www.seeddance.io/ai-video-extender)[First & Last Frame](https://www.seeddance.io/first-last-frame-to-video)[Reference to Video](https://www.seeddance.io/reference-to-video)[Motion Control](https://www.seeddance.io/motion-control)[Video Upscaler](https://www.see"
       }
     },
@@ -6252,6 +6344,16 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kling AI China Plugin",
+          "surroundingText": "Kling AI China Plugin",
+          "targetUrl": "https://github.com/klingai-tech/claude-plugin-cn",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -6429,6 +6531,16 @@
           "surroundingText": "Kling AI China Plugin",
           "targetUrl": "https://github.com/klingai-tech/claude-plugin-cn",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kling AI China Plugin",
+          "surroundingText": "Kling AI China Plugin",
+          "targetUrl": "https://github.com/klingai-tech/claude-plugin-cn",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         },
         {
           "sourceType": "curated_readme",
@@ -6619,6 +6731,16 @@
           "surroundingText": "Kling AI China Plugin",
           "targetUrl": "https://github.com/klingai-tech/claude-plugin-cn",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "internet-dot/awesome-codex-plugins",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kling AI China Plugin",
+          "surroundingText": "Kling AI China Plugin",
+          "targetUrl": "https://github.com/klingai-tech/claude-plugin-cn",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -6632,7 +6754,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-21T09:00:00.121Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z"
+      "updatedAt": "2026-12-10T09:00:02.973Z"
     },
     {
       "id": "github:klingai-tech/claude-plugin",
@@ -6823,6 +6945,16 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kling AI Global Plugin",
+          "surroundingText": "Kling AI Global Plugin",
+          "targetUrl": "https://github.com/klingai-tech/claude-plugin",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -7000,6 +7132,16 @@
           "surroundingText": "Kling AI Global Plugin",
           "targetUrl": "https://github.com/klingai-tech/claude-plugin",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kling AI Global Plugin",
+          "surroundingText": "Kling AI Global Plugin",
+          "targetUrl": "https://github.com/klingai-tech/claude-plugin",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         },
         {
           "sourceType": "curated_readme",
@@ -7190,6 +7332,16 @@
           "surroundingText": "Kling AI Global Plugin",
           "targetUrl": "https://github.com/klingai-tech/claude-plugin",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "internet-dot/awesome-codex-plugins",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kling AI Global Plugin",
+          "surroundingText": "Kling AI Global Plugin",
+          "targetUrl": "https://github.com/klingai-tech/claude-plugin",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -7203,7 +7355,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-21T09:00:00.121Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z"
+      "updatedAt": "2026-12-10T09:00:02.973Z"
     },
     {
       "id": "web:698b44e0f594741b",
@@ -7301,6 +7453,16 @@
           "surroundingText": "Kling AI",
           "targetUrl": "https://kling.ai/dev/api",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "backblaze-labs/awesome-video-generation",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kling AI",
+          "surroundingText": "Kling AI",
+          "targetUrl": "https://kling.ai/dev/api",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -7314,7 +7476,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-01T09:04:30.944Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z"
+      "updatedAt": "2026-12-10T09:00:02.973Z"
     },
     {
       "id": "web:7e189ea5239a4abb",
@@ -7412,6 +7574,16 @@
           "surroundingText": "Arena Text-to-Video Leaderboard",
           "targetUrl": "https://arena.ai/leaderboard/video/text-to-video",
           "discoveredAt": "2026-12-09T09:00:37.452Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "backblaze-labs/awesome-video-generation",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Arena Text-to-Video Leaderboard",
+          "surroundingText": "Arena Text-to-Video Leaderboard",
+          "targetUrl": "https://arena.ai/leaderboard/video/text-to-video",
+          "discoveredAt": "2026-12-10T09:00:02.973Z"
         }
       ],
       "globalFactRefs": [],
@@ -7425,7 +7597,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-01T09:04:30.944Z",
-      "updatedAt": "2026-12-09T09:00:37.452Z"
+      "updatedAt": "2026-12-10T09:00:02.973Z"
     },
     {
       "id": "web:d745f608b0d6981d",
@@ -7487,6 +7659,15 @@
           "surroundingText": "AI Video Generator",
           "targetUrl": "https://runway.com/product/ai-video-generator",
           "discoveredAt": "2026-12-09T09:20:00.061Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://runway.com/",
+          "sectionPath": [],
+          "anchorText": "AI Video Generator",
+          "surroundingText": "AI Video Generator",
+          "targetUrl": "https://runway.com/product/ai-video-generator",
+          "discoveredAt": "2026-12-10T09:20:00.179Z"
         }
       ],
       "globalFactRefs": [],
@@ -7501,7 +7682,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-04T09:20:00.091Z",
-      "updatedAt": "2026-12-09T09:20:00.061Z"
+      "updatedAt": "2026-12-10T09:20:00.179Z"
     },
     {
       "id": "web:c74e362d210a72bd",
@@ -7563,6 +7744,15 @@
           "surroundingText": "AI Video Editor",
           "targetUrl": "https://runway.com/product/ai-video-editor",
           "discoveredAt": "2026-12-09T09:20:00.061Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://runway.com/",
+          "sectionPath": [],
+          "anchorText": "AI Video Editor",
+          "surroundingText": "AI Video Editor",
+          "targetUrl": "https://runway.com/product/ai-video-editor",
+          "discoveredAt": "2026-12-10T09:20:00.179Z"
         }
       ],
       "globalFactRefs": [],
@@ -7577,7 +7767,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-04T09:20:00.091Z",
-      "updatedAt": "2026-12-09T09:20:00.061Z"
+      "updatedAt": "2026-12-10T09:20:00.179Z"
     }
   ]
 }
