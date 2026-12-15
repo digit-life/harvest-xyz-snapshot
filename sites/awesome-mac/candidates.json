@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:30:00.078Z",
+  "generatedAt": "2026-12-15T10:30:00.158Z",
   "appId": "awesome-mac",
   "items": [
     {
@@ -668,6 +668,26 @@
           "surroundingText": "flutter/flutter-setting-up-on-macos",
           "targetUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "VoltAgent/awesome-agent-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "flutter/flutter-setting-up-on-macos",
+          "surroundingText": "flutter/flutter-setting-up-on-macos",
+          "targetUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "VoltAgent/awesome-agent-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "flutter/flutter-setting-up-on-macos",
+          "surroundingText": "flutter/flutter-setting-up-on-macos",
+          "targetUrl": "https://officialskills.sh/flutter/skills/flutter-setting-up-on-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -681,7 +701,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Agent skill that checklists Flutter macOS toolchain setup (Xcode, CocoaPods, flutter doctor). Not a Mac-native app; listing quality depends on an unverified GitHub skill path.",
         "relevanceScore": 0.35,
@@ -1403,6 +1423,26 @@
           "surroundingText": "connerkward/macos-screen-recorder-system-audio",
           "targetUrl": "https://github.com/connerkward/macos-screen-recorder-system-audio",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "connerkward/macos-screen-recorder-system-audio",
+          "surroundingText": "connerkward/macos-screen-recorder-system-audio",
+          "targetUrl": "https://github.com/connerkward/macos-screen-recorder-system-audio",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "connerkward/macos-screen-recorder-system-audio",
+          "surroundingText": "connerkward/macos-screen-recorder-system-audio",
+          "targetUrl": "https://github.com/connerkward/macos-screen-recorder-system-audio",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [
@@ -1418,7 +1458,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Mac-native Swift CLI that records the main display plus system audio via ScreenCaptureKit without virtual audio drivers. Tiny, well-documented niche tool with very low community traction and a sponsored README; review before listing as a first-class awesome-mac entry.",
         "relevanceScore": 0.78,
@@ -1485,6 +1525,7 @@
       "type": "github_repo",
       "canonicalUrl": "https://github.com/liewcf/codex-notify-macos",
       "title": "liewcf/codex-notify-macos",
+      "description": "A small, copy-pasteable guide to make OpenAI Codex CLI play a completion sound and show a macOS notification using the Codex CLI `notify` hook.",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -2146,9 +2187,31 @@
           "surroundingText": "liewcf/codex-notify-macos",
           "targetUrl": "https://github.com/liewcf/codex-notify-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "RoggeOhta/awesome-codex-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "liewcf/codex-notify-macos",
+          "surroundingText": "liewcf/codex-notify-macos",
+          "targetUrl": "https://github.com/liewcf/codex-notify-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "RoggeOhta/awesome-codex-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "liewcf/codex-notify-macos",
+          "surroundingText": "liewcf/codex-notify-macos",
+          "targetUrl": "https://github.com/liewcf/codex-notify-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
-      "globalFactRefs": [],
+      "globalFactRefs": [
+        "facts:ecosyste:https://github.com/liewcf/codex-notify-macos"
+      ],
       "confidenceScore": 0.5,
       "confidenceReasons": [
         "formula:awesome-gate-bucket-v1",
@@ -2159,12 +2222,12 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
-        "summary": "Mac-native Codex CLI notify-hook setup that plays a completion sound and shows a Notification Center banner via afplay and osascript. Tiny MIT repo (guide plus setup script); useful for Codex-on-Mac users but not a general macOS app.",
-        "relevanceScore": 0.62,
-        "qualityScore": 0.55,
-        "riskScore": 0.12,
+        "summary": "Mac-native Codex CLI notify-hook guide plus a setup script using afplay and osascript. Niche, one-star, and more of a snippet than a maintained app, so it is a weak awesome-mac listing unless the directory explicitly covers Codex CLI extras.",
+        "relevanceScore": 0.48,
+        "qualityScore": 0.42,
+        "riskScore": 0.28,
         "suggestedTags": [
           "macos",
           "codex-cli",
@@ -2172,46 +2235,52 @@
           "shell"
         ],
         "evidence": [
-          "GitHub README: copy-pasteable guide for Codex CLI notify hook with sound and macOS notification.",
-          "Repo files: setup-codex-notify.sh, codex-notify-macos.md, MIT LICENSE; language Shell.",
-          "Stars 4, forks 0, issues 1 as of fetch.",
-          "Prereqs stated as macOS and working OpenAI Codex CLI."
+          "README describes setup-codex-notify.sh, notify via afplay/osascript, and ~/.codex/config.toml notify hook.",
+          "GitHub facts: MIT, not archived, 1 star, 0 forks, last push 2026-02-26.",
+          "Discovered from RoggeOhta/awesome-codex-cli, not jaywcjlove/awesome-mac."
         ],
         "uncertainty": [
-          "Cannot verify script security, notify payload handling, or whether the hook still matches current Codex CLI config.",
-          "Maintenance cadence and real-world reliability are not visible from README alone."
+          "Could not independently audit setup-codex-notify.sh beyond README claims.",
+          "Whether Codex CLI notify payload format still matches the script is unverified.",
+          "Ongoing maintenance after Feb 2026 is unknown."
         ],
         "recommendedAction": "recommend_review",
-        "reviewedAt": "2026-10-14T10:39:21.254Z",
+        "reviewedAt": "2026-12-15T10:52:19.244Z",
         "modelId": "xai-oauth/grok-4.6:low",
         "promptVersion": "1",
-        "suggestedCategory": "Tools",
-        "tagline": "Codex CLI completion sound and macOS banners",
-        "description": "Configure OpenAI Codex CLI notify hooks on macOS to play a sound and show a banner via a setup script or manual steps.",
+        "suggestedCategory": "Resources",
+        "tagline": "Sound and banner when Codex CLI tasks finish",
+        "description": "Configure Codex CLI notify hooks on macOS with afplay, osascript banners, a setup script, backups, and a manual guide.",
         "pros": [
-          "Targets macOS specifically using afplay and osascript with the Codex CLI notify hook.",
-          "Includes an interactive setup script, config.toml wiring, backup of existing scripts, and a manual troubleshooting guide.",
-          "MIT-licensed with a clear uninstall path."
+          "Targets macOS APIs (afplay and osascript) rather than a generic web wrapper.",
+          "README documents auto-setup, manual config.toml wiring, testing, and uninstall including backups.",
+          "MIT-licensed GitHub repo with a small shell setup script and markdown guide."
         ],
         "cons": [
-          "Very small project (few stars, no forks) and depends on Codex CLI already being installed.",
-          "Functionality is a short shell hook plus docs, not a maintained desktop app.",
-          "README notes payload parsing could be more robust and Linux is out of scope."
+          "One star, zero forks, and no topics; it is a tiny snippet, not a maintained Mac app.",
+          "Depends on OpenAI Codex CLI already being installed; useless as a standalone tool.",
+          "Setup writes ~/.codex/config.toml and a notify script; users must trust the shell installer."
         ],
         "pricingModel": "open-source",
         "bestFor": [
-          "solo founder",
           "agentic coding",
+          "solo founder",
           "prototyping"
         ],
         "usage": {
-          "input": 914,
-          "output": 539,
-          "cacheRead": 6784,
-          "totalTokens": 8237,
+          "input": 11398,
+          "output": 853,
+          "cacheRead": 6144,
+          "totalTokens": 18395,
           "provider": "xai-oauth",
           "model": "grok-4.6"
         }
+      },
+      "reference": {
+        "source": "readme",
+        "url": "https://github.com/liewcf/codex-notify-macos",
+        "contentHash": "9825b32bdf9825fc0b31494de00095959ef3fdbe31b38da82660f6efe6973471",
+        "excerpt": "# codex-notify-macos\n\nA small, copy-pasteable guide to make **OpenAI Codex CLI** play a **completion sound** and show a **macOS notification** using the Codex CLI `notify` hook.\n\n## What's inside\n\n- `setup-codex-notify.sh` — **Auto-setup script** (recommended)\n  - Interactive feature selection (sound / notification / both)\n  - Automatic backup of existing scripts\n- `codex-notify-macos.md` — Full step-by-step guide (manual setup + troubleshooting)\n\n## Quick start (Auto-setup)\n\nRun the setup script to automatically configure everything:\n\n```bash\nchmod +x setup-codex-notify.sh\n./setup-codex-notify.sh\n```\n\n### Prereqs\n\n- macOS\n- OpenAI Codex CLI installed and working\n\n### What it does\n\n1. **Select features** — choose which notifications to enable:\n   - Sound notification (via `afplay`)\n   - macOS notification banner (via `osascript`)\n\n2. **Backup existing** — backs up your current script before overwriting\n\n3. **Configure** — creates/updates `~/.codex/config.toml`\n\n4. **Test** — optionally"
       }
     },
     {
@@ -2880,6 +2949,26 @@
           "surroundingText": "HERE",
           "targetUrl": "https://github.com/jaywcjlove/awesome-mac",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "HERE",
+          "surroundingText": "HERE",
+          "targetUrl": "https://github.com/jaywcjlove/awesome-mac",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "HERE",
+          "surroundingText": "HERE",
+          "targetUrl": "https://github.com/jaywcjlove/awesome-mac",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -2893,7 +2982,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "This candidate is the awesome-mac curated list itself, not a Mac app or tool. The title is a scrape artifact (“HERE”), so it should not be listed as a directory entry.",
         "relevanceScore": 0.25,
@@ -3613,6 +3702,26 @@
           "surroundingText": "Awesome Swift macOS Apps",
           "targetUrl": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Awesome Swift macOS Apps",
+          "surroundingText": "Awesome Swift macOS Apps",
+          "targetUrl": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Awesome Swift macOS Apps",
+          "surroundingText": "Awesome Swift macOS Apps",
+          "targetUrl": "https://github.com/jaywcjlove/awesome-swift-macos-apps",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -3626,7 +3735,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Curated open-source list of Swift macOS apps from the awesome-mac maintainer; Mac-native discovery resource, not an app itself.",
         "relevanceScore": 0.92,
@@ -4347,6 +4456,26 @@
           "surroundingText": "Emacs",
           "targetUrl": "https://www.emacswiki.org/emacs/EmacsForMacOS",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Emacs",
+          "surroundingText": "Emacs",
+          "targetUrl": "https://www.emacswiki.org/emacs/EmacsForMacOS",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Emacs",
+          "surroundingText": "Emacs",
+          "targetUrl": "https://www.emacswiki.org/emacs/EmacsForMacOS",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -4360,7 +4489,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "EmacsWiki’s EmacsForMacOS page is a community index of ports, builds, and setup notes for GNU Emacs on macOS, not a single Mac-native product. Useful as a historical/resource link from awesome-mac, but pages like this often mix stale ports with current advice.",
         "relevanceScore": 0.62,
@@ -5082,6 +5211,26 @@
           "surroundingText": "PDF Auditor",
           "targetUrl": "https://pura-vida.in/apps/pdf-auditor?utm_source=github&utm_medium=awesome-mac",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "PDF Auditor",
+          "surroundingText": "PDF Auditor",
+          "targetUrl": "https://pura-vida.in/apps/pdf-auditor?utm_source=github&utm_medium=awesome-mac",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "PDF Auditor",
+          "surroundingText": "PDF Auditor",
+          "targetUrl": "https://pura-vida.in/apps/pdf-auditor?utm_source=github&utm_medium=awesome-mac",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -5095,7 +5244,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Native macOS PDF inspection app (App Store) covering structure, security, JS, metadata, and forensics with local processing. Freemium Pro upsell; Apple silicon and macOS 12+ only.",
         "relevanceScore": 0.82,
@@ -5817,6 +5966,26 @@
           "surroundingText": "Itsyconnect",
           "targetUrl": "https://github.com/nickustinov/itsyconnect-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Itsyconnect",
+          "surroundingText": "Itsyconnect",
+          "targetUrl": "https://github.com/nickustinov/itsyconnect-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Itsyconnect",
+          "surroundingText": "Itsyconnect",
+          "targetUrl": "https://github.com/nickustinov/itsyconnect-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -5830,7 +5999,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "MIT-licensed Electron/Next.js desktop client for App Store Connect with local SQLite, Keychain-backed credentials, and optional Docker/MCP. Useful Mac-native listing from awesome-mac; still a small project with credential-handling risk.",
         "relevanceScore": 0.86,
@@ -6555,6 +6724,26 @@
           "surroundingText": "SSH Keys Manager",
           "targetUrl": "https://github.com/stmol/ssh-keys-manager-macos-app",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "SSH Keys Manager",
+          "surroundingText": "SSH Keys Manager",
+          "targetUrl": "https://github.com/stmol/ssh-keys-manager-macos-app",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "SSH Keys Manager",
+          "surroundingText": "SSH Keys Manager",
+          "targetUrl": "https://github.com/stmol/ssh-keys-manager-macos-app",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -6568,7 +6757,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Native Swift/SwiftUI macOS utility for browsing, generating, and editing local SSH keys and config; listed on awesome-mac, but GitHub builds are unsigned/not notarized and the app touches private keys.",
         "relevanceScore": 0.86,
@@ -7294,6 +7483,26 @@
           "surroundingText": "React Native macOS",
           "targetUrl": "https://github.com/ptmt/react-native-desktop",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "React Native macOS",
+          "surroundingText": "React Native macOS",
+          "targetUrl": "https://github.com/ptmt/react-native-desktop",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "React Native macOS",
+          "surroundingText": "React Native macOS",
+          "targetUrl": "https://github.com/ptmt/react-native-desktop",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -7307,7 +7516,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Deprecated experimental React Native fork for Cocoa macOS apps; the repo itself points people to Microsoft’s React Native for Windows/macOS and Catalyst instead of continued use of this codebase.",
         "relevanceScore": 0.35,
@@ -8028,6 +8237,26 @@
           "surroundingText": "vChewing 唯音",
           "targetUrl": "https://github.com/vchewing/vchewing-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "vChewing 唯音",
+          "surroundingText": "vChewing 唯音",
+          "targetUrl": "https://github.com/vchewing/vchewing-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "vChewing 唯音",
+          "surroundingText": "vChewing 唯音",
+          "targetUrl": "https://github.com/vchewing/vchewing-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -8041,7 +8270,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Native Swift macOS IME for Zhuyin and Pinyin, already listed on awesome-mac; GitHub may lag Gitee as the canonical source.",
         "relevanceScore": 0.92,
@@ -8765,6 +8994,26 @@
           "surroundingText": "MacOSCleaner",
           "targetUrl": "https://github.com/alextkdev/macoscleaner",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "MacOSCleaner",
+          "surroundingText": "MacOSCleaner",
+          "targetUrl": "https://github.com/alextkdev/macoscleaner",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "MacOSCleaner",
+          "surroundingText": "MacOSCleaner",
+          "targetUrl": "https://github.com/alextkdev/macoscleaner",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -8778,7 +9027,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Native SwiftUI macOS cleaner and uninstaller (Apple Silicon, macOS 26+) with local scanning, Trash-based uninstall/duplicates, and GPLv3 plus Commons Clause. Fits a Mac tools directory; Intel and older macOS users are excluded.",
         "relevanceScore": 0.9,
@@ -10072,6 +10321,26 @@
           "surroundingText": "AltTab",
           "targetUrl": "https://alt-tab-macos.netlify.app",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "AltTab",
+          "surroundingText": "AltTab",
+          "targetUrl": "https://alt-tab-macos.netlify.app",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "AltTab",
+          "surroundingText": "AltTab",
+          "targetUrl": "https://alt-tab-macos.netlify.app",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -10085,7 +10354,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Native macOS window switcher that lists every window (not just apps) with previews; open-source core plus optional Pro features. Strong fit for an awesome-mac directory.",
         "relevanceScore": 0.95,
@@ -10735,6 +11004,24 @@
           "surroundingText": "OS - macOS 27 Golden Gate - Apple",
           "targetUrl": "https://www.apple.com/macos",
           "discoveredAt": "2026-12-13T09:20:00.114Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.apple.com/macos/",
+          "sectionPath": [],
+          "anchorText": "OS - macOS 27 Golden Gate - Apple",
+          "surroundingText": "OS - macOS 27 Golden Gate - Apple",
+          "targetUrl": "https://www.apple.com/macos",
+          "discoveredAt": "2026-12-14T11:10:28.658Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.apple.com/macos/",
+          "sectionPath": [],
+          "anchorText": "OS - macOS 27 Golden Gate - Apple",
+          "surroundingText": "OS - macOS 27 Golden Gate - Apple",
+          "targetUrl": "https://www.apple.com/macos",
+          "discoveredAt": "2026-12-15T09:20:00.051Z"
         }
       ],
       "globalFactRefs": [
@@ -10752,7 +11039,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:20:00.077Z",
-      "updatedAt": "2026-12-13T09:20:00.114Z",
+      "updatedAt": "2026-12-15T09:20:00.051Z",
       "aiReview": {
         "summary": "Official Apple marketing page for the Mac operating system; Mac-native and maintained, but it is the platform homepage rather than a discrete developer tool or third-party app for an awesome-style list.",
         "relevanceScore": 0.45,
@@ -11405,6 +11692,24 @@
           "surroundingText": "Learn more about developing for macOS",
           "targetUrl": "https://developer.apple.com/macos",
           "discoveredAt": "2026-12-13T09:20:00.114Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.apple.com/macos/",
+          "sectionPath": [],
+          "anchorText": "Learn more about developing for macOS",
+          "surroundingText": "Learn more about developing for macOS",
+          "targetUrl": "https://developer.apple.com/macos",
+          "discoveredAt": "2026-12-14T11:10:28.658Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.apple.com/macos/",
+          "sectionPath": [],
+          "anchorText": "Learn more about developing for macOS",
+          "surroundingText": "Learn more about developing for macOS",
+          "targetUrl": "https://developer.apple.com/macos",
+          "discoveredAt": "2026-12-15T09:20:00.051Z"
         }
       ],
       "globalFactRefs": [],
@@ -11419,7 +11724,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:20:00.077Z",
-      "updatedAt": "2026-12-13T09:20:00.114Z",
+      "updatedAt": "2026-12-15T09:20:00.051Z",
       "aiReview": {
         "summary": "Official Apple Developer hub for Mac app and game APIs, design guidance, and getting-started pathways. Appropriate as a first-party documentation resource, not a third-party tool listing.",
         "relevanceScore": 0.95,
@@ -12021,6 +12326,26 @@
           "surroundingText": "SoundCloud for macOS",
           "targetUrl": "https://github.com/jettsba/soundcloud-for-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "SoundCloud for macOS",
+          "surroundingText": "SoundCloud for macOS",
+          "targetUrl": "https://github.com/jettsba/soundcloud-for-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "SoundCloud for macOS",
+          "surroundingText": "SoundCloud for macOS",
+          "targetUrl": "https://github.com/jettsba/soundcloud-for-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -12034,7 +12359,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-24T15:18:05.553Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Unofficial Swift/AppKit WKWebView wrapper that adds Mac music-player behaviors (media keys, background play, sleep pause) around soundcloud.com. Mac-native and MIT-licensed, but very low adoption, unsigned/un-notarized binaries, and markup-fragile controls argue for human review rather than auto-approve.",
         "relevanceScore": 0.72,
@@ -12535,6 +12860,26 @@
           "surroundingText": "Bedrock Launcher",
           "targetUrl": "https://github.com/pragyaangaur/minecraft-bedrock-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Bedrock Launcher",
+          "surroundingText": "Bedrock Launcher",
+          "targetUrl": "https://github.com/pragyaangaur/minecraft-bedrock-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Bedrock Launcher",
+          "surroundingText": "Bedrock Launcher",
+          "targetUrl": "https://github.com/pragyaangaur/minecraft-bedrock-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -12548,7 +12893,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-31T09:00:00.177Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Apple Silicon launcher that rebuilds and runs a user-owned Windows Minecraft Bedrock 1.26.52 install under Wine/DXMT, fully offline. Very new (2 stars), unsigned, reverse-engineered from a memory dump, and limited to one tested version with no online features.",
         "relevanceScore": 0.62,
@@ -12921,6 +13266,26 @@
           "surroundingText": "TocaPad",
           "targetUrl": "https://github.com/getguruhat/tocapad-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "TocaPad",
+          "surroundingText": "TocaPad",
+          "targetUrl": "https://github.com/getguruhat/tocapad-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "TocaPad",
+          "surroundingText": "TocaPad",
+          "targetUrl": "https://github.com/getguruhat/tocapad-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -12934,7 +13299,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-13T09:00:00.087Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Mac-native Swift menu-bar app that maps trackpad edge slides to volume/brightness and optional corner double-taps to shortcuts. Useful and clearly macOS-specific, but very new (few stars), unnotarized, and depends on private MultitouchSupport/DisplayServices APIs that can break on OS updates.",
         "relevanceScore": 0.86,
@@ -13299,6 +13664,26 @@
           "surroundingText": "ServerHat",
           "targetUrl": "https://github.com/getguruhat/serverhat-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "ServerHat",
+          "surroundingText": "ServerHat",
+          "targetUrl": "https://github.com/getguruhat/serverhat-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "ServerHat",
+          "surroundingText": "ServerHat",
+          "targetUrl": "https://github.com/getguruhat/serverhat-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -13312,7 +13697,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-14T09:00:00.090Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z",
+      "updatedAt": "2026-12-15T09:00:02.856Z",
       "aiReview": {
         "summary": "Native Swift menu-bar app for starting/stopping local dev servers on macOS, with a localhost API and MCP tools for agents; MIT, Apple silicon only, very early GitHub traction.",
         "relevanceScore": 0.82,
@@ -13584,6 +13969,26 @@
           "surroundingText": "ClipHat",
           "targetUrl": "https://github.com/getguruhat/cliphat-macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "ClipHat",
+          "surroundingText": "ClipHat",
+          "targetUrl": "https://github.com/getguruhat/cliphat-macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "ClipHat",
+          "surroundingText": "ClipHat",
+          "targetUrl": "https://github.com/getguruhat/cliphat-macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -13597,7 +14002,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-23T09:02:24.635Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z"
+      "updatedAt": "2026-12-15T09:00:02.856Z"
     },
     {
       "id": "web:43ba7f8849c75afd",
@@ -13695,6 +14100,26 @@
           "surroundingText": "EQ",
           "targetUrl": "https://dylenq.github.io/macos-parametric-eq",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "EQ",
+          "surroundingText": "EQ",
+          "targetUrl": "https://dylenq.github.io/macos-parametric-eq",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "EQ",
+          "surroundingText": "EQ",
+          "targetUrl": "https://dylenq.github.io/macos-parametric-eq",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -13708,7 +14133,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-05T09:00:00.204Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z"
+      "updatedAt": "2026-12-15T09:00:02.856Z"
     },
     {
       "id": "web:5d720affec08d047",
@@ -13756,6 +14181,26 @@
           "surroundingText": "DetectRadarBar",
           "targetUrl": "https://detectradar.com/en/macos",
           "discoveredAt": "2026-12-13T09:00:00.151Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "DetectRadarBar",
+          "surroundingText": "DetectRadarBar",
+          "targetUrl": "https://detectradar.com/en/macos",
+          "discoveredAt": "2026-12-14T09:02:21.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "jaywcjlove/awesome-mac",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "DetectRadarBar",
+          "surroundingText": "DetectRadarBar",
+          "targetUrl": "https://detectradar.com/en/macos",
+          "discoveredAt": "2026-12-15T09:00:02.856Z"
         }
       ],
       "globalFactRefs": [],
@@ -13769,7 +14214,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-10T09:00:02.973Z",
-      "updatedAt": "2026-12-13T09:00:00.151Z"
+      "updatedAt": "2026-12-15T09:00:02.856Z"
     }
   ]
 }
