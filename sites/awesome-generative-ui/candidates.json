@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:30:00.075Z",
+  "generatedAt": "2026-12-17T10:30:00.059Z",
   "appId": "awesome-generative-ui",
   "items": [
     {
@@ -698,6 +698,16 @@
           "surroundingText": "Generative UI: LLMs are Effective UI Generators",
           "targetUrl": "https://generativeui.github.io/static/pdfs/paper.pdf",
           "discoveredAt": "2026-12-16T09:00:02.739Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "narrowin/awesome-generative-ui",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Generative UI: LLMs are Effective UI Generators",
+          "surroundingText": "Generative UI: LLMs are Effective UI Generators",
+          "targetUrl": "https://generativeui.github.io/static/pdfs/paper.pdf",
+          "discoveredAt": "2026-12-17T09:00:02.786Z"
         }
       ],
       "globalFactRefs": [],
@@ -711,7 +721,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-16T09:00:02.739Z",
+      "updatedAt": "2026-12-17T09:00:02.786Z",
       "aiReview": {
         "summary": "Google Research preprint on prompt-to-full-web-page Generative UI, with human preference results, the PAGEN expert-page dataset, and interactive demos. Useful as a primary paper, not a product or SDK you can run yourself.",
         "relevanceScore": 0.86,
@@ -1387,6 +1397,15 @@
           "surroundingText": "v0 by Vercel - Build Full-Stack Web Apps with AI",
           "targetUrl": "https://v0.app",
           "discoveredAt": "2026-12-16T09:20:00.107Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://v0.app/",
+          "sectionPath": [],
+          "anchorText": "v0 by Vercel - Build Full-Stack Web Apps with AI",
+          "surroundingText": "v0 by Vercel - Build Full-Stack Web Apps with AI",
+          "targetUrl": "https://v0.app",
+          "discoveredAt": "2026-12-17T09:20:00.106Z"
         },
         {
           "sourceType": "curated_readme",
@@ -2077,6 +2096,16 @@
           "surroundingText": "v0",
           "targetUrl": "https://v0.app",
           "discoveredAt": "2026-12-16T09:00:02.739Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "narrowin/awesome-generative-ui",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "v0",
+          "surroundingText": "v0",
+          "targetUrl": "https://v0.app",
+          "discoveredAt": "2026-12-17T09:00:02.786Z"
         }
       ],
       "globalFactRefs": [
@@ -2094,62 +2123,58 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-16T09:20:00.107Z",
+      "updatedAt": "2026-12-17T09:20:00.106Z",
       "aiReview": {
-        "summary": "Official Vercel prompt-to-app generator that produces working UIs, supports templates, GitHub sync, design mode, and one-click deploy. Strong fit for a generative-UI directory as a maintained commercial product rather than a listicle or mockup.",
-        "relevanceScore": 0.96,
-        "qualityScore": 0.9,
+        "summary": "Official Vercel prompt-to-app generator that produces deployable web UIs, templates, GitHub sync, and design-mode editing; a core generative-UI listing, not a listicle or Figma plugin.",
+        "relevanceScore": 0.98,
+        "qualityScore": 0.92,
         "riskScore": 0.12,
         "suggestedTags": [
           "prompt-to-ui",
-          "ai-codegen",
-          "templates",
           "vercel",
-          "design-mode"
+          "templates",
+          "generative-ui",
+          "deployment"
         ],
         "evidence": [
-          "canonicalUrl https://v0.app with official-web excerpt titled for AI full-stack app building.",
-          "Homepage copy: Prompt. Build. Publish.; GitHub sync; deploy to Vercel; design mode; templates; design systems; agentic by default.",
-          "Nav includes Templates, Enterprise, Pricing, iOS, Students, FAQ, Docs.",
-          "Listed in narrowin/awesome-generative-ui README; riskFlags empty."
+          "canonicalUrl https://v0.app and excerpt title/features: Prompt. Build. Publish., templates, GitHub sync, Deploy to Vercel, design mode, design systems, Agentic by default.",
+          "Rubric prefers working generators over listicles; this is Vercel’s official generator with live templates and community examples.",
+          "riskFlags empty; terms/privacy/AI policy linked on the official site."
         ],
         "uncertainty": [
-          "Exact plan prices, free-tier limits, and ChatGPT-plan coupling were not verified on /pricing.",
-          "Code quality, framework defaults, and license of generated output are not in the excerpt.",
-          "Maintenance of the iOS app and enterprise features was not independently tested."
+          "Exact free-tier quotas and ChatGPT-plan coupling not in the provided excerpt.",
+          "Code export license, generated-code quality, and production readiness not independently verified."
         ],
         "recommendedAction": "recommend_approve",
-        "reviewedAt": "2026-12-16T10:54:09.790Z",
+        "reviewedAt": "2026-12-17T10:51:15.756Z",
         "modelId": "xai-oauth/grok-4.6:low",
         "promptVersion": "1",
         "suggestedCategory": "Tools",
         "tagline": "Prompt, generate, and publish full-stack web apps",
-        "description": "Generate working web apps from prompts, start from templates, sync to GitHub, edit visually, and deploy to production.",
+        "description": "Generate working web apps from prompts, start from templates, edit visually, sync to GitHub, and deploy. Includes design systems and agentic build steps.",
         "pros": [
-          "Official site describes prompt-based generation of working applications with publish and Vercel deploy.",
-          "Offers template categories for apps, landing pages, components, and dashboards.",
-          "Supports GitHub repo sync, visual design mode, and reusable design-system tokens.",
-          "Documents agentic planning, database connections, API integration, and an iOS app.",
-          "Includes docs, FAQ, enterprise, pricing, and community links on the official domain."
+          "Homepage describes prompt-to-working-application generation with publish and one-click Vercel deploy.",
+          "Supports templates for apps, landing pages, components, and dashboards plus GitHub repo sync.",
+          "Includes visual design mode, design-system tokens, and claimed agentic planning with DB/API steps.",
+          "Official product site with docs, FAQ, pricing, enterprise, iOS, and legal/policy links."
         ],
         "cons": [
-          "Commercial hosted product with login and a pricing page, not an open-source kit.",
-          "Excerpt does not document model quality, output stack constraints, or usage limits.",
-          "Vendor lock-in to Vercel auth, deploy, and account features is implied by the product surface."
+          "Hosted commercial service; usage and limits depend on paid/account plans not fully specified in the excerpt.",
+          "Output quality and stack lock-in cannot be verified from marketing copy alone."
         ],
         "pricingModel": "freemium",
         "bestFor": [
+          "prototyping",
           "solo founder",
           "small team",
-          "prototyping",
           "agentic coding",
-          "production"
+          "learning"
         ],
         "usage": {
-          "input": 26101,
-          "output": 735,
-          "cacheRead": 1152,
-          "totalTokens": 27988,
+          "input": 21330,
+          "output": 638,
+          "cacheRead": 6144,
+          "totalTokens": 28112,
           "provider": "xai-oauth",
           "model": "grok-4.6"
         }
@@ -2157,7 +2182,7 @@
       "reference": {
         "source": "official-web",
         "url": "https://v0.app",
-        "contentHash": "bd4798e41216773033c970c85b2ac6a90868f3f603f4934481fdc4cb5398eef2",
+        "contentHash": "4afe9c32d4b777880dcb7dcef1acca2e833987ab00705cedbf30f9e51227e09a",
         "excerpt": "Title: v0 by Vercel - Build Full-Stack Web Apps with AI\n\nURL Source: https://v0.app/\n\nMarkdown Content:\n[Home](https://v0.app/)\n\n*   Templates\n*   [Enterprise](https://v0.app/enterprise)\n*   [Pricing](https://v0.app/pricing)\n*   [iOS](https://v0.app/ios)\n*   [Students](https://v0.app/students)\n*   [FAQ](https://v0.app/faq)\n\n[Log In](https://v0.app/api/auth/login?next=%2F)[Sign Up](https://v0.app/api/auth/login?next=%2F&action=signup)\n\n[Use your **ChatGPT plan** in v0](https://v0.app/api/auth/login?next=%2F)\n\n# What do you want to create?\n\nv0 Max\n\nContact Form Image Editor Mini Game Finance Calculator\n\n## Start with a template\n\n[Apps and Games](https://v0.app/templates/apps-and-games)[Landing Pages](https://v0.app/templates/landing-pages)[Components](https://v0.app/templates/components)[Dashboards](https://v0.app/templates/dashboards)[Browse all](https://v0.app/templates)\n\n[Browse all](https://v0.app/templates)\n\n### Prompt.  \nBuild. Publish.\n\nGenerate working applications in minutes wit"
       }
     },
@@ -2857,6 +2882,16 @@
           "surroundingText": "Vercel: Introducing AI SDK 3.0 with Generative UI",
           "targetUrl": "https://vercel.com/blog/ai-sdk-3-generative-ui",
           "discoveredAt": "2026-12-16T09:00:02.739Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "narrowin/awesome-generative-ui",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Vercel: Introducing AI SDK 3.0 with Generative UI",
+          "surroundingText": "Vercel: Introducing AI SDK 3.0 with Generative UI",
+          "targetUrl": "https://vercel.com/blog/ai-sdk-3-generative-ui",
+          "discoveredAt": "2026-12-17T09:00:02.786Z"
         }
       ],
       "globalFactRefs": [],
@@ -2870,7 +2905,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-16T09:00:02.739Z",
+      "updatedAt": "2026-12-17T09:00:02.786Z",
       "aiReview": {
         "summary": "Official March 2024 Vercel post announcing AI SDK 3.0 streaming of React Server Components from LLMs, with code, FAQ, and demo/docs links. Strong primary source for generative UI, but it is an announcement article rather than a living generator or kit.",
         "relevanceScore": 0.86,
@@ -3624,6 +3659,16 @@
           "surroundingText": "Generative UI: A rich, custom, visual interactive user experience for any prompt",
           "targetUrl": "https://research.google/blog/generative-ui-a-rich-custom-visual-interactive-user-experience-for-any-prompt",
           "discoveredAt": "2026-12-16T09:00:02.739Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "narrowin/awesome-generative-ui",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Generative UI: A rich, custom, visual interactive user experience for any prompt",
+          "surroundingText": "Generative UI: A rich, custom, visual interactive user experience for any prompt",
+          "targetUrl": "https://research.google/blog/generative-ui-a-rich-custom-visual-interactive-user-experience-for-any-prompt",
+          "discoveredAt": "2026-12-17T09:00:02.786Z"
         }
       ],
       "globalFactRefs": [],
@@ -3637,7 +3682,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-16T09:00:02.739Z",
+      "updatedAt": "2026-12-17T09:00:02.786Z",
       "aiReview": {
         "summary": "Primary Google Research post on prompt-to-interactive UI (HTML/CSS/JS), with paper, demos, and product experiments in Gemini and Search AI Mode. Strong source for the generative-UI space, but it is research/product documentation rather than a standalone generator or design kit.",
         "relevanceScore": 0.86,
@@ -4390,6 +4435,16 @@
           "surroundingText": "Enabling teachers to create learning interactives with generative UI",
           "targetUrl": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui",
           "discoveredAt": "2026-12-16T09:00:02.739Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "narrowin/awesome-generative-ui",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Enabling teachers to create learning interactives with generative UI",
+          "surroundingText": "Enabling teachers to create learning interactives with generative UI",
+          "targetUrl": "https://research.google/blog/the-future-of-practice-enabling-teachers-to-create-learning-interactives-with-generative-ui",
+          "discoveredAt": "2026-12-17T09:00:02.786Z"
         }
       ],
       "globalFactRefs": [],
@@ -4403,7 +4458,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-16T09:00:02.739Z",
+      "updatedAt": "2026-12-17T09:00:02.786Z",
       "aiReview": {
         "summary": "Google Research post on generating teacher-vetted STEM practice simulations with generative UI, pedagogical guardrails, a public sample library, and a classroom pilot. Strong GenUI research evidence, but it is an education experiment rather than a general-purpose generator or design-system kit.",
         "relevanceScore": 0.78,
@@ -5156,6 +5211,16 @@
           "surroundingText": "The Developer's Guide to Generative UI in 2026",
           "targetUrl": "https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026",
           "discoveredAt": "2026-12-16T09:00:02.739Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "narrowin/awesome-generative-ui",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "The Developer's Guide to Generative UI in 2026",
+          "surroundingText": "The Developer's Guide to Generative UI in 2026",
+          "targetUrl": "https://www.copilotkit.ai/blog/the-developer-s-guide-to-generative-ui-in-2026",
+          "discoveredAt": "2026-12-17T09:00:02.786Z"
         }
       ],
       "globalFactRefs": [],
@@ -5169,7 +5234,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-16T09:00:02.739Z",
+      "updatedAt": "2026-12-17T09:00:02.786Z",
       "aiReview": {
         "summary": "Vendor blog that explains three generative-UI patterns (static AG-UI, declarative A2UI/Open-JSON-UI, open-ended MCP Apps) with code and a playground repo. Useful as a concept article, not a standalone generator or kit.",
         "relevanceScore": 0.72,
