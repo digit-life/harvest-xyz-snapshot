@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:30:00.045Z",
+  "generatedAt": "2026-12-20T10:30:00.079Z",
   "appId": "awesome-gta6",
   "items": [
     {
@@ -890,6 +890,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look Coming August 27",
           "targetUrl": "https://www.youtube.com/watch?v=YmzCydc4qOk",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look Coming August 27",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look Coming August 27",
+          "targetUrl": "https://www.youtube.com/watch?v=YmzCydc4qOk",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -903,7 +912,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-24T13:11:11.102Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube teaser (25s) announcing an Extended Look premiere on Netflix and Rockstar channels on August 27, 2026. Strong official video listing; not a clone or unofficial recap.",
         "relevanceScore": 0.95,
@@ -9695,6 +9704,16 @@
           "surroundingText": "r/GTA6",
           "targetUrl": "https://reddit.com/r/GTA6",
           "discoveredAt": "2026-12-19T09:00:00.085Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "ViceForgeApp/awesome-gta6-tools",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "r/GTA6",
+          "surroundingText": "r/GTA6",
+          "targetUrl": "https://reddit.com/r/GTA6",
+          "discoveredAt": "2026-12-20T09:00:00.132Z"
         }
       ],
       "globalFactRefs": [],
@@ -9708,7 +9727,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:00:00.086Z",
-      "updatedAt": "2026-12-19T09:00:00.085Z",
+      "updatedAt": "2026-12-20T09:00:00.132Z",
       "aiReview": {
         "summary": "Large unofficial Reddit community for Grand Theft Auto VI discussion, leaks, and news; not Rockstar-affiliated and quality varies by user posts.",
         "relevanceScore": 0.92,
@@ -11034,6 +11053,16 @@
           "surroundingText": "GTA 6 Countdown",
           "targetUrl": "https://gta6countdown.com",
           "discoveredAt": "2026-12-19T09:00:00.085Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "ViceForgeApp/awesome-gta6-tools",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "GTA 6 Countdown",
+          "surroundingText": "GTA 6 Countdown",
+          "targetUrl": "https://gta6countdown.com",
+          "discoveredAt": "2026-12-20T09:00:00.132Z"
         }
       ],
       "globalFactRefs": [],
@@ -11047,7 +11076,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:00:00.086Z",
-      "updatedAt": "2026-12-19T09:00:00.085Z",
+      "updatedAt": "2026-12-20T09:00:00.132Z",
       "aiReview": {
         "summary": "Fan countdown landing page built with a Nicepage template; not official news, tooling, or a maintained resource. Reject as a typical countdown clone.",
         "relevanceScore": 0.25,
@@ -12256,6 +12285,15 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "https://fivem.net/",
+          "sectionPath": [],
+          "anchorText": "FiveM - the GTA V multiplayer modification you have dreamt of",
+          "surroundingText": "FiveM - the GTA V multiplayer modification you have dreamt of",
+          "targetUrl": "https://fivem.net",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "ViceForgeApp/awesome-gta6-tools",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -13523,6 +13561,16 @@
           "surroundingText": "FiveM",
           "targetUrl": "https://fivem.net",
           "discoveredAt": "2026-12-19T09:00:00.085Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "ViceForgeApp/awesome-gta6-tools",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "FiveM",
+          "surroundingText": "FiveM",
+          "targetUrl": "https://fivem.net",
+          "discoveredAt": "2026-12-20T09:00:00.132Z"
         }
       ],
       "globalFactRefs": [
@@ -13536,62 +13584,16 @@
         "bucket:approve"
       ],
       "riskFlags": [],
-      "recommendedAction": "recommend_reject",
+      "recommendedAction": "recommend_approve",
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:00:00.086Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
-      "aiReview": {
-        "summary": "Official Cfx/FiveM site for GTA V multiplayer mods, not GTA VI. High-quality GTA V tooling, but off-theme for a GTA 6 directory.",
-        "relevanceScore": 0.18,
-        "qualityScore": 0.86,
-        "riskScore": 0.28,
-        "suggestedTags": [
-          "mods",
-          "tools",
-          "community"
-        ],
-        "evidence": [
-          "Excerpt title and body: multiplayer modification frameworks for Grand Theft Auto V, powered by Cfx.",
-          "Requires GTA V Legacy or Enhanced; FAQ and system requirements are GTA V-specific.",
-          "Not a GitHub countdown/clone landing page; fivem.net is the project’s official web presence."
-        ],
-        "uncertainty": [
-          "Whether Cfx will ship a GTA VI equivalent; none is described on this page.",
-          "Current player-count claim (120.5k) is snapshot marketing, not independently verified."
-        ],
-        "recommendedAction": "recommend_reject",
-        "reviewedAt": "2026-12-17T10:48:53.521Z",
-        "modelId": "xai-oauth/grok-4.6:low",
-        "promptVersion": "2",
-        "suggestedCategory": "Tools",
-        "tagline": "GTA V multiplayer mod framework with custom servers",
-        "description": "Download a GTA V multiplayer mod client, browse servers, and host custom modes with Lua, C#, or JavaScript.",
-        "pros": [
-          "Live site documents a GTA V multiplayer framework with server list, docs, forum, and downloads.",
-          "Describes standalone installs that do not modify the GTA V game folder.",
-          "Lists scripting runtimes (Lua, C#, JavaScript) and server-hosting links.",
-          "Footer and terms identify Take-Two/Rockstar trademark ownership of the FiveM mark."
-        ],
-        "cons": [
-          "Content is for Grand Theft Auto V Legacy/Enhanced, not GTA VI.",
-          "Requires a licensed PC copy of GTA V and is Windows-only per the listed requirements."
-        ],
-        "pricingModel": "freemium",
-        "usage": {
-          "input": 33170,
-          "output": 706,
-          "cacheRead": 6144,
-          "totalTokens": 40020,
-          "provider": "xai-oauth",
-          "model": "grok-4.6"
-        }
-      },
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "reference": {
         "source": "official-web",
         "url": "https://fivem.net",
-        "contentHash": "cc85901277ac9f5c42738fdb384d6346e10206b47713cbc3b7951295dece31f9",
-        "excerpt": "Title: FiveM - the GTA V multiplayer modification you have dreamt of\n\nURL Source: https://fivem.net/\n\nPublished Time: Fri, 09 Oct 2026 19:49:03 GMT\n\nMarkdown Content:\n[](https://fivem.net/)\n\nmenu\n\n*   [Server List](https://servers.fivem.net/)\n*   [Support](https://support.cfx.re/)\n*   [Portal](https://portal.cfx.re/ \"Portal\")\n*   [Forum](https://forum.cfx.re/)\n*   [Marketplace](https://marketplace.cfx.re/ \"Marketplace\")\n*   [Documentation](https://docs.fivem.net/)\n\n*   [Server List](https://servers.fivem.net/)\n*   [Support](https://support.cfx.re/)\n*   [Portal](https://portal.cfx.re/ \"Portal\")\n*   [Forum](https://forum.cfx.re/)\n*   [Marketplace](https://marketplace.cfx.re/ \"Marketplace\")\n*   [Documentation](https://docs.fivem.net/)\n\nclose\n\n**End of Summer Sale**: Get 25% off server Upvotes by using the coupon code **UPVOTES25**. Offer ends September 8, 2026. Terms apply.\n\nclose\n\n**FiveM** and **FiveM for GTAV Enhanced** are multiplayer-enabled modification frameworks for Grand Theft Au"
+        "contentHash": "90c5a5fe37a602992839ca189e0f8aa8c8d3fee52f34d833f0959e1227d2e4ee",
+        "excerpt": "Title: FiveM\n\nURL Source: https://fivem.net/\n\nMarkdown Content:\n[](https://fivem.net/)\n\nmenu\n\n*   [Server List](https://servers.fivem.net/)\n*   [Support](https://support.cfx.re/)\n*   [Portal](https://portal.cfx.re/ \"Portal\")\n*   [Forum](https://forum.cfx.re/)\n*   [Marketplace](https://marketplace.cfx.re/ \"Marketplace\")\n*   [Documentation](https://docs.fivem.net/)\n\n*   [Server List](https://servers.fivem.net/)\n*   [Support](https://support.cfx.re/)\n*   [Portal](https://portal.cfx.re/ \"Portal\")\n*   [Forum](https://forum.cfx.re/)\n*   [Marketplace](https://marketplace.cfx.re/ \"Marketplace\")\n*   [Documentation](https://docs.fivem.net/)\n\nclose\n\n**End of Summer Sale**: Get 25% off server Upvotes by using the coupon code **UPVOTES25**. Offer ends September 8, 2026. Terms apply.\n\nclose\n\n**FiveM** and **FiveM for GTAV Enhanced** are multiplayer-enabled modification frameworks for Grand Theft Auto V, powered by **Cfx**.\n\nJoin the 120.5k people playing right now!\n\nDOWNLOAD FIVEM FiveM.exe\nBy downl"
       }
     },
     {
@@ -14755,6 +14757,15 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "https://www.rockstargames.com/newswire",
+          "sectionPath": [],
+          "anchorText": "Newswire - Rockstar Games",
+          "surroundingText": "Newswire - Rockstar Games",
+          "targetUrl": "https://www.rockstargames.com/newswire",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "ViceForgeApp/awesome-gta6-tools",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -16022,6 +16033,16 @@
           "surroundingText": "Rockstar Newswire",
           "targetUrl": "https://www.rockstargames.com/newswire",
           "discoveredAt": "2026-12-19T09:00:00.085Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "ViceForgeApp/awesome-gta6-tools",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Rockstar Newswire",
+          "surroundingText": "Rockstar Newswire",
+          "targetUrl": "https://www.rockstargames.com/newswire",
+          "discoveredAt": "2026-12-20T09:00:00.132Z"
         }
       ],
       "globalFactRefs": [
@@ -16039,56 +16060,12 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:00:00.086Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
-      "aiReview": {
-        "summary": "Official Rockstar Games news feed; primary source for GTA VI announcements. Cached excerpt is thin but the domain and role are well established.",
-        "relevanceScore": 0.95,
-        "qualityScore": 0.9,
-        "riskScore": 0.05,
-        "suggestedTags": [
-          "news",
-          "official",
-          "gta6"
-        ],
-        "evidence": [
-          "canonicalUrl is https://www.rockstargames.com/newswire",
-          "facts.excerpt title is Newswire - Rockstar Games with matching URL source",
-          "source official-web; buckets seed, official-web, approve; riskFlags empty"
-        ],
-        "uncertainty": [
-          "Cached snapshot warning and empty markdown body; live GTA VI post mix not verified in facts"
-        ],
-        "recommendedAction": "recommend_approve",
-        "reviewedAt": "2026-12-19T10:48:32.212Z",
-        "modelId": "xai-oauth/grok-4.6:low",
-        "promptVersion": "2",
-        "suggestedCategory": "Resources",
-        "tagline": "Official publisher news for Grand Theft Auto titles",
-        "description": "Read first-party game announcements, trailers, and updates from the studio behind Grand Theft Auto.",
-        "pros": [
-          "Hosted on rockstargames.com, the publisher’s official site.",
-          "Rubric prefers this Newswire as the canonical GTA VI news source.",
-          "Not a GitHub clone, countdown, or fake landing page."
-        ],
-        "cons": [
-          "Provided snapshot excerpt has almost no article body to verify current GTA VI posts.",
-          "Feed covers the full catalog, not GTA VI only."
-        ],
-        "pricingModel": "free",
-        "usage": {
-          "input": 37171,
-          "output": 566,
-          "cacheRead": 1152,
-          "totalTokens": 38889,
-          "provider": "xai-oauth",
-          "model": "grok-4.6"
-        }
-      },
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "reference": {
         "source": "official-web",
         "url": "https://www.rockstargames.com/newswire",
-        "contentHash": "48e9eed3d056cf0933a5b9e7496ad76dd35700897d495ec7d0c04cb622e2ef7f",
-        "excerpt": "Title: Newswire - Rockstar Games\n\nURL Source: https://www.rockstargames.com/newswire\n\nPublished Time: Wed, 13 Dec 2045 14:34:51 GMT\n\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\n\nMarkdown Content:"
+        "contentHash": "066c4c8be5565838f3feeebfec9a435aa5b2070ee08e39f793d5a812cc906661",
+        "excerpt": "Title: Newswire - Rockstar Games\n\nURL Source: https://www.rockstargames.com/newswire\n\nPublished Time: Thu, 14 Dec 2045 12:11:12 GMT\n\nWarning: This is a cached snapshot of the original page, consider retry with caching opt-out.\n\nMarkdown Content:"
       }
     },
     {
@@ -17249,6 +17226,15 @@
           "surroundingText": "awesome-gta6",
           "targetUrl": "https://www.rockstargames.com/gta-vi",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.rockstargames.com/gta-vi",
+          "sectionPath": [],
+          "anchorText": "awesome-gta6",
+          "surroundingText": "awesome-gta6",
+          "targetUrl": "https://www.rockstargames.com/gta-vi",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [],
@@ -17264,7 +17250,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "aiReview": {
         "summary": "Claimed official Rockstar GTA VI page on rockstargames.com, but this exact path returned HTTP 404, so it is not a verified live listing until the canonical URL is confirmed.",
         "relevanceScore": 0.95,
@@ -18473,6 +18459,15 @@
           "surroundingText": "Reddit",
           "targetUrl": "https://www.reddit.com/r/GTA6",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.reddit.com/r/GTA6",
+          "sectionPath": [],
+          "anchorText": "Reddit",
+          "surroundingText": "Reddit",
+          "targetUrl": "https://www.reddit.com/r/GTA6",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [
@@ -18490,7 +18485,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "aiReview": {
         "summary": "r/GTA6 is Reddit’s dedicated Grand Theft Auto VI discussion subreddit. Automated fetch returned 403, so listing quality and moderation cannot be verified from the excerpt.",
         "relevanceScore": 0.85,
@@ -19706,6 +19701,15 @@
           "surroundingText": "Reddit",
           "targetUrl": "https://www.reddit.com/r/GTA_VI",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.reddit.com/r/GTA_VI",
+          "sectionPath": [],
+          "anchorText": "Reddit",
+          "surroundingText": "Reddit",
+          "targetUrl": "https://www.reddit.com/r/GTA_VI",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [
@@ -19723,7 +19727,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "aiReview": {
         "summary": "r/GTA_VI is a large unofficial Reddit community for Grand Theft Auto VI discussion; the crawl returned a 403 login wall, so listing quality depends on the live subreddit, not the scrape.",
         "relevanceScore": 0.88,
@@ -20935,6 +20939,15 @@
           "surroundingText": "Rockstar Games",
           "targetUrl": "https://discord.gg/rockstargames",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://discord.gg/rockstargames",
+          "sectionPath": [],
+          "anchorText": "Rockstar Games",
+          "surroundingText": "Rockstar Games",
+          "targetUrl": "https://discord.gg/rockstargames",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [
@@ -20952,60 +20965,12 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
-      "aiReview": {
-        "summary": "Official Rockstar Games Discord invite (discord.gg/rockstargames) with a large public member count. Fits Community as a first-party hangout, not GTA VI-specific news, mods, or tooling.",
-        "relevanceScore": 0.82,
-        "qualityScore": 0.88,
-        "riskScore": 0.12,
-        "suggestedTags": [
-          "community",
-          "official",
-          "gta6"
-        ],
-        "evidence": [
-          "canonicalUrl https://discord.gg/rockstargames; final URL https://discord.com/invite/rockstargames",
-          "Excerpt title: Join the Rockstar Games Discord Server!",
-          "Member stats in excerpt: 1,203,206 members, 153,726 online",
-          "riskFlags empty; source bucket official-web"
-        ],
-        "uncertainty": [
-          "Whether GTA VI has dedicated channels or staff posts cannot be verified from the invite page alone.",
-          "Invite slug authenticity vs. Discord Partner verification is inferred from naming and member size, not a Rockstar.com cross-link in the excerpt."
-        ],
-        "recommendedAction": "recommend_approve",
-        "reviewedAt": "2026-12-19T10:48:42.682Z",
-        "modelId": "xai-oauth/grok-4.6:low",
-        "promptVersion": "2",
-        "suggestedCategory": "Apps",
-        "tagline": "Official publisher Discord for GTA and other titles",
-        "description": "Join the official publisher Discord for chat, announcements, and community channels across their games.",
-        "pros": [
-          "Invite resolves to discord.com/invite/rockstargames and is titled as the Rockstar Games server.",
-          "Excerpt reports over a million members and a large online count.",
-          "Page includes Discord’s official-message treatment rather than an unofficial fan clone.",
-          "Not a GitHub landing-page or countdown-site clone."
-        ],
-        "cons": [
-          "Invite page does not document GTA VI-specific channels or content.",
-          "Joining requires a Discord account and date-of-birth gate.",
-          "Coverage is studio-wide, so GTA 6 signal depends on how the server is organized."
-        ],
-        "pricingModel": "free",
-        "usage": {
-          "input": 15248,
-          "output": 543,
-          "cacheRead": 6144,
-          "totalTokens": 21935,
-          "provider": "xai-oauth",
-          "model": "grok-4.6"
-        }
-      },
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "reference": {
         "source": "official-web",
         "url": "https://discord.gg/rockstargames",
-        "contentHash": "a4398b701cf96e652f3e88a78f921dd358d0d5944909e5432c6fa2eed4fec6c1",
-        "excerpt": "Title: Join the Rockstar Games Discord Server!\n\nURL Source: https://discord.gg/rockstargames\n\nFinal URL: https://discord.com/invite/rockstargames\n\nMarkdown Content:\n[](https://discord.com/)\n\nYou've been invited to join\n\n# Rockstar Games\n\n153,726 Online\n\n1,203,206 Members\n\nDisplay Name \n\nThis is how others see you. You can use special characters and emoji.\n\nDate of Birth \n\nMonth \n\nMonth, \n\nMonth\n\nDay \n\nDay, \n\nDay\n\nYear \n\nYear, \n\nYear\n\nBy clicking “Create Account,” you agree to Discord's [Terms of Service](https://discord.com/terms) and have read the [Privacy Policy](https://discord.com/privacy)\n\nCreate Account\n\nAlready have an account? Log in\n\n,\n\n,\n\nReactions\n\nOfficial message\n\nclick to open image dialog"
+        "contentHash": "e63cb3057d3e7b90a848340ccaf347638e69225264035498a9856aacc64356be",
+        "excerpt": "Title: Join the Rockstar Games Discord Server!\n\nURL Source: https://discord.gg/rockstargames\n\nFinal URL: https://discord.com/invite/rockstargames\n\nMarkdown Content:\n[](https://discord.com/)\n\nYou've been invited to join\n\n# Rockstar Games\n\n155,336 Online\n\n1,205,075 Members\n\nDisplay Name \n\nThis is how others see you. You can use special characters and emoji.\n\nDate of Birth \n\nMonth \n\nMonth, \n\nMonth\n\nDay \n\nDay, \n\nDay\n\nYear \n\nYear, \n\nYear\n\nBy clicking “Create Account,” you agree to Discord's [Terms of Service](https://discord.com/terms) and have read the [Privacy Policy](https://discord.com/privacy)\n\nCreate Account\n\nAlready have an account? Log in\n\n,\n\n,\n\nReactions\n\nOfficial message\n\nclick to open image dialog"
       }
     },
     {
@@ -22166,6 +22131,15 @@
           "surroundingText": "OpenIV &#8211; The ultimate modding tool for GTA V, GTA IV and Max Payne 3",
           "targetUrl": "https://openiv.com",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://openiv.com/",
+          "sectionPath": [],
+          "anchorText": "OpenIV &#8211; The ultimate modding tool for GTA V, GTA IV and Max Payne 3",
+          "surroundingText": "OpenIV &#8211; The ultimate modding tool for GTA V, GTA IV and Max Payne 3",
+          "targetUrl": "https://openiv.com",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [
@@ -22179,64 +22153,16 @@
         "bucket:approve"
       ],
       "riskFlags": [],
-      "recommendedAction": "recommend_review",
+      "recommendedAction": "recommend_approve",
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
-      "aiReview": {
-        "summary": "Established PC modding tool for GTA V, GTA IV, Max Payne 3, and limited RDR2 work; it is not GTA VI tooling and is only weakly relevant to a GTA 6 directory.",
-        "relevanceScore": 0.28,
-        "qualityScore": 0.82,
-        "riskScore": 0.32,
-        "suggestedTags": [
-          "mods",
-          "tools"
-        ],
-        "evidence": [
-          "Excerpt title and posts: modding tool for GTA V, GTA IV, Max Payne 3; OpenIV 4.1 2022-01-18.",
-          "Links to docs, FAQ, bug tracker, gtaforums.com/forum/403-openiv/, Patreon, download via WebIV/guest.php.",
-          "Not a 0-star countdown/clone repo; real long-running project site."
-        ],
-        "uncertainty": [
-          "Whether the tool is still actively maintained after 2022.",
-          "Any unofficial GTA 6 claims or third-party forks.",
-          "Current installer safety beyond the official download page."
-        ],
-        "recommendedAction": "recommend_review",
-        "reviewedAt": "2026-12-19T10:48:53.887Z",
-        "modelId": "xai-oauth/grok-4.6:low",
-        "promptVersion": "2",
-        "suggestedCategory": "Tools",
-        "tagline": "PC archive editor for GTA V, IV, and related titles",
-        "description": "Browse and edit game archives for GTA V, GTA IV, and Max Payne 3, with docs, forums, and a 4.1 update after a 2021 pause.",
-        "pros": [
-          "Official site documents OpenIV 4.1 (January 2022) with changelog, bug tracker, docs, and GTAForums links.",
-          "Supports GTA V, GTA IV, and Max Payne 3, with installer/update notes and hash/XML editor improvements.",
-          "Has community localization and string databases on GitHub plus Patreon support."
-        ],
-        "cons": [
-          "Site copy does not mention GTA VI; this is prior-generation RAGE modding.",
-          "Development paused in 2021; 4.1 shipped unfinished RDR2 editing and later GTA 6 support is unverified."
-        ],
-        "pricingModel": "freemium",
-        "bestFor": [
-          "learning"
-        ],
-        "usage": {
-          "input": 19946,
-          "output": 769,
-          "cacheRead": 6144,
-          "totalTokens": 26859,
-          "provider": "xai-oauth",
-          "model": "grok-4.6"
-        }
-      },
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "reference": {
         "source": "official-web",
         "url": "https://openiv.com",
-        "contentHash": "bfa6af6123ca532b92dfd3a06ef282e0580e69b2e2e60a8be8d61f54df705658",
-        "excerpt": "Title: OpenIV - The ultimate modding tool for GTA V, GTA IV and Max Payne 3\n\nURL Source: https://openiv.com/\n\nMarkdown Content:\n[](https://openiv.com/)\n\n[](https://openiv.com/WebIV/guest.php?get=1)\n\n[Video 1](https://www.youtube.com/watch?v=eyKObXa6btE)\n\n[OpenIV on YouTube](https://youtube.com/GooDNTS)\n\n[OpenIV on Facebook](https://www.facebook.com/OpenIV)\n\n[OpenIV on Twitter](https://twitter.com/openiv)\n\n*   <\n*   [English](https://openiv.com/?cat=3 \"English version\")\n*   [Docs and Help](https://openiv.com/?category_name=docs \"Documentation and help\")\n*   [F.A.Q](https://openiv.com/?page_id=384 \"OpenIV and .black - Frequently Asked Question(s)\")\n*   [Bug tracker](https://openiv.com/bugs/ \"OpenIV Bug tracker\")\n*   [Forums](https://gtaforums.com/forum/403-openiv/ \"OpenIV Forums\")\n\n*   >\n*   [Русский](https://openiv.com/?cat=4 \"Русская версия\")\n*   [Документация](https://openiv.com/?category_name=rdocs \"Документация и поддержка\")\n*   [ЧАВО](https://openiv.com/?page_id=432 \"OpenIV and .bl"
+        "contentHash": "7bff28333968b676848690ac2411ff04b2496bfa13cdb181825f57b60fd72835",
+        "excerpt": "Title: OpenIV &#8211; The ultimate modding tool for GTA V, GTA IV and Max Payne 3\n\nURL Source: https://openiv.com/\n\nMarkdown Content:\n[](https://openiv.com/)\n\n[](https://openiv.com/WebIV/guest.php?get=1)\n\n[Video 1](https://www.youtube.com/watch?v=eyKObXa6btE)\n\n[OpenIV on YouTube](https://youtube.com/GooDNTS)\n\n[OpenIV on Facebook](https://www.facebook.com/OpenIV)\n\n[OpenIV on Twitter](https://twitter.com/openiv)[Follow @OpenIV](https://twitter.com/openiv)\n\n*   <\n*   [English](https://openiv.com/?cat=3 \"English version\")\n*   [Docs and Help](https://openiv.com/?category_name=docs \"Documentation and help\")\n*   [F.A.Q](https://openiv.com/?page_id=384 \"OpenIV and .black - Frequently Asked Question(s)\")\n*   [Bug tracker](https://openiv.com/bugs/ \"OpenIV Bug tracker\")\n*   [Forums](https://gtaforums.com/forum/403-openiv/ \"OpenIV Forums\")\n\n*   >\n*   [Русский](https://openiv.com/?cat=4 \"Русская версия\")\n*   [Документация](https://openiv.com/?category_name=rdocs \"Документация и поддержка\")\n*   [ЧАВ"
       }
     },
     {
@@ -23397,6 +23323,15 @@
           "surroundingText": "Script Hook V - AB Software Development",
           "targetUrl": "https://www.dev-c.com/gtav/scripthookv",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.dev-c.com/gtav/scripthookv",
+          "sectionPath": [],
+          "anchorText": "Script Hook V - AB Software Development",
+          "surroundingText": "Script Hook V - AB Software Development",
+          "targetUrl": "https://www.dev-c.com/gtav/scripthookv",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [
@@ -23410,60 +23345,16 @@
         "bucket:approve"
       ],
       "riskFlags": [],
-      "recommendedAction": "recommend_reject",
+      "recommendedAction": "recommend_approve",
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
-      "aiReview": {
-        "summary": "Well-known GTA V script-hook and ASI loader from Alexander Blade; it is not a GTA VI resource and does not belong in a GTA 6 directory.",
-        "relevanceScore": 0.15,
-        "qualityScore": 0.82,
-        "riskScore": 0.28,
-        "suggestedTags": [
-          "mods",
-          "tools"
-        ],
-        "evidence": [
-          "Excerpt title and URL are Script Hook V on dev-c.com/gtav/scripthookv.",
-          "Copy describes GTA V natives, GTA5.exe, and supported patches 1.0.3889.0 / 1.0.1158.13.",
-          "Not a countdown clone or fake Rockstar landing page."
-        ],
-        "uncertainty": [
-          "Whether a GTA VI script hook will exist or be hosted here.",
-          "Integrity of the zip beyond the published page text."
-        ],
-        "recommendedAction": "recommend_reject",
-        "reviewedAt": "2026-12-19T10:49:04.620Z",
-        "modelId": "xai-oauth/grok-4.6:low",
-        "promptVersion": "2",
-        "suggestedCategory": "Tools",
-        "tagline": "GTA V ASI plugins via native script functions",
-        "description": "Install a DLL so custom ASI plugins can call GTA V natives; includes ASI loader and a sample trainer, single-player only.",
-        "pros": [
-          "Official AB Software page documents ScriptHookV.dll, ASI loader, and Native Trainer for GTA V.",
-          "States it does not work in GTA Online and closes the game if the player enters multiplayer.",
-          "Lists a 2026 release, supported patches, zip download, SDK, and GTAForums support topic."
-        ],
-        "cons": [
-          "Targets GTA V only, not GTA VI.",
-          "Requires copying DLLs into the game folder, which is out of scope for a GTA 6 news/guide list."
-        ],
-        "pricingModel": "free",
-        "usage": {
-          "input": 18350,
-          "output": 707,
-          "cacheRead": 6144,
-          "totalTokens": 25201,
-          "provider": "xai-oauth",
-          "model": "grok-4.6"
-        }
-      },
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "reference": {
         "source": "official-web",
         "url": "https://www.dev-c.com/gtav/scripthookv",
-        "contentHash": "ef50a94fb7745bca573568ffca77c6e2a49d398d8544649a6689001ab9978be8",
-        "excerpt": "Title: Script Hook V - AB Software Development\n\nURL Source: https://www.dev-c.com/gtav/scripthookv\n\nMarkdown Content:\n[AB Software Development](http://www.dev-c.com/)\n*   [Blog](http://www.dev-c.com/ \"Blog\")\n*   [gta v](http://www.dev-c.com/gtav/ \"GTA V\")\n*   [gta iv](http://www.dev-c.com/gtaiv/ \"GTA IV\")\n*   [gta sa](http://www.dev-c.com/gtasa/ \"GTA San Andreas\")\n*   [skyrim](http://www.dev-c.com/skyrim/ \"Skyrim\")\n*   [Fallout](http://www.dev-c.com/fallout4/ \"Fallout 4\")\n*   [misc](http://www.dev-c.com/misc/ \"Miscellaneous tools\")\n\n# Script Hook V\n\n  \n  \n\n**Script Hook V** is the library that allows to use **GTA V** script native functions in custom *.asi plugins. Note that it doesn't work in GTA Online, script hook closes GTA V when player goes in multiplayer, see details in the readme.\n\nScript Hook V\n\nThis distrib also includes the latest **Asi Loader** and **Native Trainer**.\n\n**Installation**  \n**1**. Copy _ScriptHookV.dll_ to the game's main folder, i.e. where _GTA5.exe_ is locat"
+        "contentHash": "a160ee5e6ef0b3e31bfd9ed30edef78b48ddbc6848c461d7b0859d11532dcb02",
+        "excerpt": "Title: Script Hook V - AB Software Development\n\nURL Source: https://www.dev-c.com/gtav/scripthookv\n\nMarkdown Content:\n[AB Software Development](http://www.dev-c.com/)\n*   [Blog](http://www.dev-c.com/ \"Blog\")\n*   [gta v](http://www.dev-c.com/gtav/ \"GTA V\")\n*   [gta iv](http://www.dev-c.com/gtaiv/ \"GTA IV\")\n*   [gta sa](http://www.dev-c.com/gtasa/ \"GTA San Andreas\")\n*   [skyrim](http://www.dev-c.com/skyrim/ \"Skyrim\")\n*   [Fallout](http://www.dev-c.com/fallout4/ \"Fallout 4\")\n*   [misc](http://www.dev-c.com/misc/ \"Miscellaneous tools\")\n\nDiscover more\n\nGTA V mods\n\nAsi Loader\n\nNative Trainer\n\nGTA V plugins\n\nGTA V Enhanced\n\nGrand Theft Auto\n\nASI script plugins\n\nGTA V trainer\n\n# Script Hook V\n\n  \n  \n\n**Script Hook V** is the library that allows to use **[GTA V](https://www.dev-c.com/gtav/scripthookv#)** script native functions in custom *.[asi plugins](https://www.dev-c.com/gtav/scripthookv#). Note that it doesn't work in GTA Online, script hook closes GTA V when player goes in [multiplayer](h"
       }
     },
     {
@@ -24624,6 +24515,15 @@
           "surroundingText": "GTA5-Mods.com - Your source for the latest GTA 5 car mods, scripts, tools and more.",
           "targetUrl": "https://www.gta5-mods.com",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.gta5-mods.com/",
+          "sectionPath": [],
+          "anchorText": "GTA5-Mods.com - Your source for the latest GTA 5 car mods, scripts, tools and more.",
+          "surroundingText": "GTA5-Mods.com - Your source for the latest GTA 5 car mods, scripts, tools and more.",
+          "targetUrl": "https://www.gta5-mods.com",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [
@@ -24637,64 +24537,15 @@
         "bucket:approve"
       ],
       "riskFlags": [],
-      "recommendedAction": "recommend_reject",
+      "recommendedAction": "recommend_approve",
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
-      "aiReview": {
-        "summary": "Established GTA V PC mod catalog (vehicles, scripts, tools, maps). It is not a GTA 6 resource and is a poor fit for a GTA VI directory.",
-        "relevanceScore": 0.15,
-        "qualityScore": 0.75,
-        "riskScore": 0.35,
-        "suggestedTags": [
-          "mods",
-          "tools",
-          "community"
-        ],
-        "evidence": [
-          "canonicalUrl and title target GTA 5 car mods, scripts, and tools.",
-          "Excerpt welcome text: browse latest GTA 5 PC mods with Tools, Vehicles, Scripts, Maps.",
-          "Featured/latest listings name GTA V Legacy/Enhanced and FiveM files, not GTA VI.",
-          "Not Rockstar Newswire or official GTA VI media."
-        ],
-        "uncertainty": [
-          "Whether any GTA VI section exists beyond this homepage excerpt.",
-          "Moderation, malware scanning, and commercial vs donation model.",
-          "Long-term maintenance of individual uploads."
-        ],
-        "recommendedAction": "recommend_reject",
-        "reviewedAt": "2026-12-19T10:49:15.615Z",
-        "modelId": "xai-oauth/grok-4.6:low",
-        "promptVersion": "2",
-        "suggestedCategory": "Tools",
-        "tagline": "Community hub for GTA V PC mods, scripts, and tools",
-        "description": "Browse user-uploaded GTA V PC mods across vehicles, scripts, maps, and tools, with featured files and a Discord link.",
-        "pros": [
-          "Live catalog lists GTA 5 PC categories including tools, vehicles, scripts, maps, and player content.",
-          "Shows featured, latest, and most-liked files with authors and version labels.",
-          "Offers multilingual pages, upload/login, and a Discord invite.",
-          "Adult-content filter and dark mode are present on the homepage."
-        ],
-        "cons": [
-          "Content is GTA 5, not GTA 6.",
-          "Homepage scrape is JS-heavy and truncated, so full site health is not fully verified.",
-          "User-uploaded binaries carry typical unofficial-mod risk."
-        ],
-        "pricingModel": "free",
-        "usage": {
-          "input": 24760,
-          "output": 675,
-          "cacheRead": 6144,
-          "totalTokens": 31579,
-          "provider": "xai-oauth",
-          "model": "grok-4.6"
-        }
-      },
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "reference": {
         "source": "official-web",
         "url": "https://www.gta5-mods.com",
-        "contentHash": "70867cad7cd27f9ce16dbfa04bdeade823c58f250c3ae43b04c7b2bc6ef901d5",
+        "contentHash": "72753217b1e0cca0851c311a83e1eeab5c004cc2efdb37c47c4615627180babb",
         "excerpt": "Title: Mods.com - Your source for the latest GTA 5 car mods, scripts, tools and more.\n\nURL Source: https://www.gta5-mods.com/\n\nMarkdown Content:\nLoading...\n\n[](https://www.gta5-mods.com/)\n*   [English](https://www.gta5-mods.com/#language)\n    *   [Bahasa Indonesia](https://www.gta5-mods.com/id/)\n    *   [Bahasa Melayu](https://www.gta5-mods.com/ms/)\n    *   [Български](https://www.gta5-mods.com/bg/)\n    *   [Català](https://www.gta5-mods.com/ca/)\n    *   [Čeština](https://www.gta5-mods.com/cs/)\n    *   [Dansk](https://www.gta5-mods.com/da/)\n    *   [Deutsch](https://www.gta5-mods.com/de/)\n    *   [Ελληνικά](https://www.gta5-mods.com/el/)\n    *   [English](https://www.gta5-mods.com/)\n    *   [Español](https://www.gta5-mods.com/es/)\n    *   [Français](https://www.gta5-mods.com/fr/)\n    *   [Galego](https://www.gta5-mods.com/gl/)\n    *   [한국어](https://www.gta5-mods.com/ko/)\n    *   [हिन्दी](https://www.gta5-mods.com/hi/)\n    *   [Italiano](https://www.gta5-mods.com/it/)\n    *   [Magyar](h"
       }
     },
@@ -25856,6 +25707,15 @@
           "surroundingText": "awesome-gta6",
           "targetUrl": "https://www.nexusmods.com/gta5",
           "discoveredAt": "2026-12-19T09:20:00.113Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "https://www.nexusmods.com/gta5",
+          "sectionPath": [],
+          "anchorText": "awesome-gta6",
+          "surroundingText": "awesome-gta6",
+          "targetUrl": "https://www.nexusmods.com/gta5",
+          "discoveredAt": "2026-12-20T09:20:00.066Z"
         }
       ],
       "globalFactRefs": [],
@@ -25871,7 +25731,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-25T01:20:00.152Z",
-      "updatedAt": "2026-12-19T09:20:00.113Z",
+      "updatedAt": "2026-12-20T09:20:00.066Z",
       "aiReview": {
         "summary": "Nexus Mods’ Grand Theft Auto V hub is a large third-party mod catalog, not GTA VI content. Useful as analog tooling context, but it is off-theme for a GTA 6 directory.",
         "relevanceScore": 0.25,
@@ -29863,6 +29723,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
           "targetUrl": "https://www.youtube.com/watch?v=MJOrsRRa9GM",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "targetUrl": "https://www.youtube.com/watch?v=MJOrsRRa9GM",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -29876,7 +29745,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-28T01:50:16.113Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube upload of Grand Theft Auto VI: An Extended Look, also covered on Rockstar Newswire. Prefer this over fan reuploads.",
         "relevanceScore": 0.98,
@@ -30768,6 +30637,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
           "targetUrl": "https://www.youtube.com/watch?v=53C6gUqRpK4",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "targetUrl": "https://www.youtube.com/watch?v=53C6gUqRpK4",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -30781,7 +30659,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-28T01:50:16.113Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube clip promoting Grand Theft Auto VI: An Extended Look as now playing; short channel promo, not a full gameplay featurette.",
         "relevanceScore": 0.92,
@@ -31673,6 +31551,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
           "targetUrl": "https://www.youtube.com/watch?v=mAfR_ybf5WM",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "targetUrl": "https://www.youtube.com/watch?v=mAfR_ybf5WM",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -31686,7 +31573,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-28T01:50:16.113Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube clip titled as an extended look at Grand Theft Auto VI, sourced from the studio’s channel feed. Short promotional video (19s) with minimal description beyond GTA VI hashtags.",
         "relevanceScore": 0.95,
@@ -32576,6 +32463,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
           "targetUrl": "https://www.youtube.com/watch?v=L-9NI3mHZVo",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "targetUrl": "https://www.youtube.com/watch?v=L-9NI3mHZVo",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -32589,7 +32485,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-28T01:50:16.113Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube clip titled as an extended GTA VI look; it is authentic publisher video but only 33 seconds with almost no description.",
         "relevanceScore": 0.95,
@@ -33480,6 +33376,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
           "targetUrl": "https://www.youtube.com/watch?v=GVTE_MuInQg",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "targetUrl": "https://www.youtube.com/watch?v=GVTE_MuInQg",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -33493,7 +33398,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-28T01:50:16.113Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube video of Grand Theft Auto VI: An Extended Look, also documented on the Rockstar Newswire. Strong fit for a GTA 6 video listing.",
         "relevanceScore": 0.95,
@@ -34381,6 +34286,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
           "targetUrl": "https://www.youtube.com/watch?v=Xzxv75FjMJk",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look — Now Playing",
+          "targetUrl": "https://www.youtube.com/watch?v=Xzxv75FjMJk",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -34394,7 +34308,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-28T01:50:16.113Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube clip titled “Grand Theft Auto VI: An Extended Look — Now Playing.” Short in-world scene (44s) on the publisher channel; strong fit for a GTA 6 video list.",
         "relevanceScore": 0.95,
@@ -35527,6 +35441,15 @@
           "surroundingText": "Grand Theft Auto VI: An Extended Look",
           "targetUrl": "https://www.youtube.com/watch?v=tJbzMqJGH4k",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: An Extended Look",
+          "surroundingText": "Grand Theft Auto VI: An Extended Look",
+          "targetUrl": "https://www.youtube.com/watch?v=tJbzMqJGH4k",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -35540,7 +35463,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-08-28T01:50:16.113Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube video titled Grand Theft Auto VI: An Extended Look, also covered on Rockstar Newswire and the GTA VI site. Strong fit for a GTA 6 video listing.",
         "relevanceScore": 1,
@@ -82365,6 +82288,15 @@
           "surroundingText": "Grand Theft Auto VI Launch Trailer",
           "targetUrl": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI Launch Trailer",
+          "surroundingText": "Grand Theft Auto VI Launch Trailer",
+          "targetUrl": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -82378,7 +82310,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-16T09:30:00.089Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube launch trailer for Grand Theft Auto VI. Strong fit for a GTA 6 directory Video/official slot; not a clone or unofficial recap.",
         "relevanceScore": 0.95,
@@ -82991,6 +82923,15 @@
           "surroundingText": "Grand Theft Auto VI Launch Trailer",
           "targetUrl": "https://www.youtube.com/watch?v=icy-lhqJhMQ",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI Launch Trailer",
+          "surroundingText": "Grand Theft Auto VI Launch Trailer",
+          "targetUrl": "https://www.youtube.com/watch?v=icy-lhqJhMQ",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -83004,7 +82945,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-16T09:30:00.089Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube launch trailer for Grand Theft Auto VI (in-game PS5 capture, ~90s), posted on the studio channel and aligned with Rockstar Newswire.",
         "relevanceScore": 0.95,
@@ -102788,6 +102729,15 @@
           "surroundingText": "Grand Theft Auto VI: Pre-Load Now",
           "targetUrl": "https://www.youtube.com/watch?v=TIPlpDAsfWo",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: Pre-Load Now",
+          "surroundingText": "Grand Theft Auto VI: Pre-Load Now",
+          "targetUrl": "https://www.youtube.com/watch?v=TIPlpDAsfWo",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -102801,7 +102751,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-11T09:30:00.382Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube clip announcing that GTA VI digital (and code-in-box) pre-loads are live ahead of the Nov 19 launch.",
         "relevanceScore": 0.95,
@@ -103209,6 +103159,15 @@
           "surroundingText": "Grand Theft Auto VI: Out Now",
           "targetUrl": "https://www.youtube.com/watch?v=_yl5ELcmugI",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: Out Now",
+          "surroundingText": "Grand Theft Auto VI: Out Now",
+          "targetUrl": "https://www.youtube.com/watch?v=_yl5ELcmugI",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -103222,7 +103181,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-11T09:30:00.382Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube clip announcing GTA VI digital pre-load availability ahead of the November 19, 2026 launch.",
         "relevanceScore": 0.95,
@@ -103631,6 +103590,15 @@
           "surroundingText": "Grand Theft Auto VI: The Festival",
           "targetUrl": "https://www.youtube.com/watch?v=AvBcfBrBl60",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI: The Festival",
+          "surroundingText": "Grand Theft Auto VI: The Festival",
+          "targetUrl": "https://www.youtube.com/watch?v=AvBcfBrBl60",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -103644,7 +103612,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-11T09:30:00.382Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube short reminding viewers of the GTA VI: The Festival ticket lottery deadline and Dice signup. Suitable as a Video listing; it is promotional event content, not gameplay or a trailer.",
         "relevanceScore": 0.92,
@@ -123073,6 +123041,15 @@
           "surroundingText": "Grand Theft Auto VI Now Available",
           "targetUrl": "https://www.youtube.com/watch?v=T95WGWkx7P0",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.youtube.com/feeds/videos.xml?user=RockstarGames",
+          "sectionPath": [],
+          "anchorText": "Grand Theft Auto VI Now Available",
+          "surroundingText": "Grand Theft Auto VI Now Available",
+          "targetUrl": "https://www.youtube.com/watch?v=T95WGWkx7P0",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -123086,7 +123063,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-20T09:30:00.106Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z",
       "aiReview": {
         "summary": "Official Rockstar Games YouTube announcement that Grand Theft Auto VI is now available. Prefer this over unofficial clones; it is a primary publisher video, not a GitHub landing-page replica.",
         "relevanceScore": 0.95,
@@ -151055,6 +151032,15 @@
           "surroundingText": "GTA 6 | Rockstar pourrait-il teaser le retour de Liberty City, pour un DLC, ou pour GTA 7 ?",
           "targetUrl": "https://www.rockstarmag.fr/gta-6-rockstar-pourrait-il-teaser-le-retour-de-liberty-city-pour-un-dlc-ou-pour-gta-7",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "GTA 6 | Rockstar pourrait-il teaser le retour de Liberty City, pour un DLC, ou pour GTA 7 ?",
+          "surroundingText": "GTA 6 | Rockstar pourrait-il teaser le retour de Liberty City, pour un DLC, ou pour GTA 7 ?",
+          "targetUrl": "https://www.rockstarmag.fr/gta-6-rockstar-pourrait-il-teaser-le-retour-de-liberty-city-pour-un-dlc-ou-pour-gta-7",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -151068,7 +151054,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-08T09:30:00.573Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:9cdc281a30c41522",
@@ -151982,6 +151968,15 @@
           "surroundingText": "GTA 6 | La version PC évoquée dans un document juridique de Take Two",
           "targetUrl": "https://www.rockstarmag.fr/gta-6-la-version-pc-evoquee-dans-un-document-juridique-de-take-two",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "GTA 6 | La version PC évoquée dans un document juridique de Take Two",
+          "surroundingText": "GTA 6 | La version PC évoquée dans un document juridique de Take Two",
+          "targetUrl": "https://www.rockstarmag.fr/gta-6-la-version-pc-evoquee-dans-un-document-juridique-de-take-two",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -151995,7 +151990,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-09T09:30:00.396Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:766b10fd6d385da7",
@@ -152102,6 +152097,15 @@
           "surroundingText": "GTA 6 | Rockstar livre les archives du développements à la Bibliothèque nationale de France",
           "targetUrl": "https://www.rockstarmag.fr/gta-6-rockstar-livre-les-archives-du-developpements-a-la-bibliotheque-nationale-de-france",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "GTA 6 | Rockstar livre les archives du développements à la Bibliothèque nationale de France",
+          "surroundingText": "GTA 6 | Rockstar livre les archives du développements à la Bibliothèque nationale de France",
+          "targetUrl": "https://www.rockstarmag.fr/gta-6-rockstar-livre-les-archives-du-developpements-a-la-bibliotheque-nationale-de-france",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -152115,7 +152119,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-09T09:30:00.396Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:18598c89a69119ed",
@@ -153554,6 +153558,15 @@
           "surroundingText": "Une mystérieuse mise à jour sur Steam pourrait être liée au portage de GTA VI et un remaster de GTA IV",
           "targetUrl": "https://www.rockstarmag.fr/une-mysterieuse-mise-a-jour-sur-steam-pourrait-etre-liee-au-portage-de-gta-vi-et-un-remaster-de-gta-iv",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "Une mystérieuse mise à jour sur Steam pourrait être liée au portage de GTA VI et un remaster de GTA IV",
+          "surroundingText": "Une mystérieuse mise à jour sur Steam pourrait être liée au portage de GTA VI et un remaster de GTA IV",
+          "targetUrl": "https://www.rockstarmag.fr/une-mysterieuse-mise-a-jour-sur-steam-pourrait-etre-liee-au-portage-de-gta-vi-et-un-remaster-de-gta-iv",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -153567,7 +153580,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-10T09:30:00.476Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:a8abed8bcd1a677b",
@@ -154586,6 +154599,15 @@
           "surroundingText": "The Game Awards | GTA 6 élu jeu de l’année et repart avec 8 prix",
           "targetUrl": "https://www.rockstarmag.fr/the-game-awards-gta-6-elu-jeu-de-lannee-et-repart-avec-8-prix",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "The Game Awards | GTA 6 élu jeu de l’année et repart avec 8 prix",
+          "surroundingText": "The Game Awards | GTA 6 élu jeu de l’année et repart avec 8 prix",
+          "targetUrl": "https://www.rockstarmag.fr/the-game-awards-gta-6-elu-jeu-de-lannee-et-repart-avec-8-prix",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -154599,7 +154621,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-11T09:30:00.079Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:d3785a0e8f65c39c",
@@ -154688,6 +154710,15 @@
           "surroundingText": "GTA 6 | Un troisième protagoniste était initialement prévu",
           "targetUrl": "https://www.rockstarmag.fr/gta-6-un-troisieme-protagoniste-etait-initialement-prevu",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "GTA 6 | Un troisième protagoniste était initialement prévu",
+          "surroundingText": "GTA 6 | Un troisième protagoniste était initialement prévu",
+          "targetUrl": "https://www.rockstarmag.fr/gta-6-un-troisieme-protagoniste-etait-initialement-prevu",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -154701,7 +154732,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-11T09:30:00.079Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:56f36d473a286503",
@@ -158069,6 +158100,15 @@
           "surroundingText": "GTA 6 | Découvrez le premier aperçu de la neige",
           "targetUrl": "https://www.rockstarmag.fr/gta-6-decouvrez-le-premier-apercu-de-la-neige",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "GTA 6 | Découvrez le premier aperçu de la neige",
+          "surroundingText": "GTA 6 | Découvrez le premier aperçu de la neige",
+          "targetUrl": "https://www.rockstarmag.fr/gta-6-decouvrez-le-premier-apercu-de-la-neige",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158082,7 +158122,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-17T09:30:00.358Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:da052e7b414f822a",
@@ -158366,6 +158406,15 @@
           "surroundingText": "Florida Man Told Police He Was So Drunk He Thought He Was Still Playing GTA 6",
           "targetUrl": "https://www.gtaboom.com/florida-man-told-police-he-was-so-drunk-he-thought-he-was-still-playing-gta-6-c374",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Florida Man Told Police He Was So Drunk He Thought He Was Still Playing GTA 6",
+          "surroundingText": "Florida Man Told Police He Was So Drunk He Thought He Was Still Playing GTA 6",
+          "targetUrl": "https://www.gtaboom.com/florida-man-told-police-he-was-so-drunk-he-thought-he-was-still-playing-gta-6-c374",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158379,7 +158428,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:81f23c5a182d8a23",
@@ -158405,6 +158454,15 @@
           "surroundingText": "GTA 6 Mapper Says Possible Leonida Expansion Could Include Key West, Gloriana and a Space Center",
           "targetUrl": "https://www.gtaboom.com/gta-6-mapper-says-possible-leonida-expansion-could-include-key-west-gloriana-and-a-space-center-a7fd",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "GTA 6 Mapper Says Possible Leonida Expansion Could Include Key West, Gloriana and a Space Center",
+          "surroundingText": "GTA 6 Mapper Says Possible Leonida Expansion Could Include Key West, Gloriana and a Space Center",
+          "targetUrl": "https://www.gtaboom.com/gta-6-mapper-says-possible-leonida-expansion-could-include-key-west-gloriana-and-a-space-center-a7fd",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158418,7 +158476,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:24c028d5fe93d0fd",
@@ -158444,6 +158502,15 @@
           "surroundingText": "Why GTA 6 Is Making Real Life Feel Like a Video Game",
           "targetUrl": "https://www.gtaboom.com/why-gta-6-is-making-real-life-feel-like-a-video-game-03e0",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Why GTA 6 Is Making Real Life Feel Like a Video Game",
+          "surroundingText": "Why GTA 6 Is Making Real Life Feel Like a Video Game",
+          "targetUrl": "https://www.gtaboom.com/why-gta-6-is-making-real-life-feel-like-a-video-game-03e0",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158457,7 +158524,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:afbfbcdce751d7ae",
@@ -158483,6 +158550,15 @@
           "surroundingText": "Sideshow Is Making Official GTA 6 Sixth-Scale Figures With Rockstar Games",
           "targetUrl": "https://www.gtaboom.com/sideshow-is-making-official-gta-6-sixth-scale-figures-with-rockstar-games-dafe",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Sideshow Is Making Official GTA 6 Sixth-Scale Figures With Rockstar Games",
+          "surroundingText": "Sideshow Is Making Official GTA 6 Sixth-Scale Figures With Rockstar Games",
+          "targetUrl": "https://www.gtaboom.com/sideshow-is-making-official-gta-6-sixth-scale-figures-with-rockstar-games-dafe",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158496,7 +158572,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:f1da967fa80546b0",
@@ -158522,6 +158598,15 @@
           "surroundingText": "All 45 GTA 6 Style Magazine Locations and What They Unlock",
           "targetUrl": "https://www.gtaboom.com/gta-6-style-magazine-locations-9eb6",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "All 45 GTA 6 Style Magazine Locations and What They Unlock",
+          "surroundingText": "All 45 GTA 6 Style Magazine Locations and What They Unlock",
+          "targetUrl": "https://www.gtaboom.com/gta-6-style-magazine-locations-9eb6",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158535,7 +158620,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:55a387c9950f245c",
@@ -158561,6 +158646,15 @@
           "surroundingText": "Nexus Mods Tells GTA 6 Fans to Skip Unofficial PC Ports and Wait for the Real Thing",
           "targetUrl": "https://www.gtaboom.com/nexus-mods-tells-gta-6-fans-to-skip-unofficial-pc-ports-and-wait-for-the-real-thing-7d21",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Nexus Mods Tells GTA 6 Fans to Skip Unofficial PC Ports and Wait for the Real Thing",
+          "surroundingText": "Nexus Mods Tells GTA 6 Fans to Skip Unofficial PC Ports and Wait for the Real Thing",
+          "targetUrl": "https://www.gtaboom.com/nexus-mods-tells-gta-6-fans-to-skip-unofficial-pc-ports-and-wait-for-the-real-thing-7d21",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158574,7 +158668,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:2cc4049650c17afc",
@@ -158600,6 +158694,15 @@
           "surroundingText": "A Speedrunner Just Beat GTA 6 in Under 22 Hours",
           "targetUrl": "https://www.gtaboom.com/a-speedrunner-just-beat-gta-6-in-under-22-hours-1df9",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "A Speedrunner Just Beat GTA 6 in Under 22 Hours",
+          "surroundingText": "A Speedrunner Just Beat GTA 6 in Under 22 Hours",
+          "targetUrl": "https://www.gtaboom.com/a-speedrunner-just-beat-gta-6-in-under-22-hours-1df9",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158613,7 +158716,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:3403428d593e1c3d",
@@ -158639,6 +158742,15 @@
           "surroundingText": "Captain America Actor Anthony Mackie Says Sony Sent Him GTA 6 Months Early",
           "targetUrl": "https://www.gtaboom.com/captain-america-actor-anthony-mackie-says-sony-sent-him-gta-6-months-early-468a",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Captain America Actor Anthony Mackie Says Sony Sent Him GTA 6 Months Early",
+          "surroundingText": "Captain America Actor Anthony Mackie Says Sony Sent Him GTA 6 Months Early",
+          "targetUrl": "https://www.gtaboom.com/captain-america-actor-anthony-mackie-says-sony-sent-him-gta-6-months-early-468a",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158652,7 +158764,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:8be86782bcf855df",
@@ -158678,6 +158790,15 @@
           "surroundingText": "GTA 6 \"Saved\" the Industry for One Record-Breaking Month",
           "targetUrl": "https://www.gtaboom.com/gta-6-saved-the-industry-for-one-record-breaking-month-a46e",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "GTA 6 \"Saved\" the Industry for One Record-Breaking Month",
+          "surroundingText": "GTA 6 \"Saved\" the Industry for One Record-Breaking Month",
+          "targetUrl": "https://www.gtaboom.com/gta-6-saved-the-industry-for-one-record-breaking-month-a46e",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158691,7 +158812,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:cf6fef33a8997a1c",
@@ -158897,6 +159018,15 @@
           "surroundingText": "Red Dead Redemption 2 | Le jeu bat des records depuis l’arrivé de GTA 6",
           "targetUrl": "https://www.rockstarmag.fr/red-dead-redemption-2-le-jeu-bat-des-records-depuis-larrive-de-gta-6",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "Red Dead Redemption 2 | Le jeu bat des records depuis l’arrivé de GTA 6",
+          "surroundingText": "Red Dead Redemption 2 | Le jeu bat des records depuis l’arrivé de GTA 6",
+          "targetUrl": "https://www.rockstarmag.fr/red-dead-redemption-2-le-jeu-bat-des-records-depuis-larrive-de-gta-6",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158910,7 +159040,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:c9358763aac4165f",
@@ -158936,6 +159066,15 @@
           "surroundingText": "The first 10 GTA 6 mods we want when it comes to PC",
           "targetUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.pcgamer.com/rss",
+          "sectionPath": [],
+          "anchorText": "The first 10 GTA 6 mods we want when it comes to PC",
+          "surroundingText": "The first 10 GTA 6 mods we want when it comes to PC",
+          "targetUrl": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -158949,7 +159088,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-18T09:30:00.174Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:30b5ae1babc3254b",
@@ -159215,6 +159354,15 @@
           "surroundingText": "GTA 6 Waning Sands Serial Killer Easter Egg: Four Victims and the Maibatsu Memorial Sanchez",
           "targetUrl": "https://www.gtaboom.com/gta-6-waning-sands-serial-killer-easter-egg-397e",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "GTA 6 Waning Sands Serial Killer Easter Egg: Four Victims and the Maibatsu Memorial Sanchez",
+          "surroundingText": "GTA 6 Waning Sands Serial Killer Easter Egg: Four Victims and the Maibatsu Memorial Sanchez",
+          "targetUrl": "https://www.gtaboom.com/gta-6-waning-sands-serial-killer-easter-egg-397e",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159228,7 +159376,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:e79828b0d2ee26d3",
@@ -159245,6 +159393,15 @@
           "surroundingText": "Where to Find Dante’s Vitello on Starfish Island in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-dantes-vitello-location-9a3a",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Where to Find Dante’s Vitello on Starfish Island in GTA 6",
+          "surroundingText": "Where to Find Dante’s Vitello on Starfish Island in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-dantes-vitello-location-9a3a",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159258,7 +159415,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:76ea336dd559ce81",
@@ -159275,6 +159432,15 @@
           "surroundingText": "GTA 6 Pfister Class Act Comet Location on Starfish Island",
           "targetUrl": "https://www.gtaboom.com/gta-6-pfister-class-act-comet-location-aead",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "GTA 6 Pfister Class Act Comet Location on Starfish Island",
+          "surroundingText": "GTA 6 Pfister Class Act Comet Location on Starfish Island",
+          "targetUrl": "https://www.gtaboom.com/gta-6-pfister-class-act-comet-location-aead",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159288,7 +159454,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:296bdb87dbecfd4f",
@@ -159305,6 +159471,15 @@
           "surroundingText": "GTA 6 Classique Emancipator Stallion Location and Garage Code",
           "targetUrl": "https://www.gtaboom.com/gta-6-classique-emancipator-stallion-location-ae82",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "GTA 6 Classique Emancipator Stallion Location and Garage Code",
+          "surroundingText": "GTA 6 Classique Emancipator Stallion Location and Garage Code",
+          "targetUrl": "https://www.gtaboom.com/gta-6-classique-emancipator-stallion-location-ae82",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159318,7 +159493,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:65826eda2be137a6",
@@ -159335,6 +159510,15 @@
           "surroundingText": "Where to Find the Grotti Status RSX Tow Truck in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-grotti-status-rsx-location-914f",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Where to Find the Grotti Status RSX Tow Truck in GTA 6",
+          "surroundingText": "Where to Find the Grotti Status RSX Tow Truck in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-grotti-status-rsx-location-914f",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159348,7 +159532,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:ee56f020b3ea129b",
@@ -159365,6 +159549,15 @@
           "surroundingText": "Where to Find the Unique Albany Cotton Candy Devanity in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-albany-cotton-candy-devanity-location-fb82",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Where to Find the Unique Albany Cotton Candy Devanity in GTA 6",
+          "surroundingText": "Where to Find the Unique Albany Cotton Candy Devanity in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-albany-cotton-candy-devanity-location-fb82",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159378,7 +159571,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:1ae46192297edd6d",
@@ -159395,6 +159588,15 @@
           "surroundingText": "Where to Find the Unique Benefactor Red Queen Dubsta in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-benefactor-red-queen-dubsta-location-c287",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Where to Find the Unique Benefactor Red Queen Dubsta in GTA 6",
+          "surroundingText": "Where to Find the Unique Benefactor Red Queen Dubsta in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-benefactor-red-queen-dubsta-location-c287",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159408,7 +159610,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:8880c910e7e7b594",
@@ -159425,6 +159627,15 @@
           "surroundingText": "How to Get the Free Black Eagle Import M306 TMR Rifle in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-black-eagle-import-m306-tmr-rifle-location-d42b",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "How to Get the Free Black Eagle Import M306 TMR Rifle in GTA 6",
+          "surroundingText": "How to Get the Free Black Eagle Import M306 TMR Rifle in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-black-eagle-import-m306-tmr-rifle-location-d42b",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159438,7 +159649,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:b1633ad8d008c5ef",
@@ -159455,6 +159666,15 @@
           "surroundingText": "Where to Find the Cockroach Xtreme 556 Assault Rifle in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-cockroach-xtreme-556-assault-rifle-location-9dfc",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Where to Find the Cockroach Xtreme 556 Assault Rifle in GTA 6",
+          "surroundingText": "Where to Find the Cockroach Xtreme 556 Assault Rifle in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-cockroach-xtreme-556-assault-rifle-location-9dfc",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159468,7 +159688,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:455797f60c9b3e61",
@@ -159485,6 +159705,15 @@
           "surroundingText": "Where to Find the Convict Kalinga .50 Pistol in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-convict-kalinga-50-pistol-location-cfaf",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Where to Find the Convict Kalinga .50 Pistol in GTA 6",
+          "surroundingText": "Where to Find the Convict Kalinga .50 Pistol in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-convict-kalinga-50-pistol-location-cfaf",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159498,7 +159727,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:9f95e2ce2bc002e9",
@@ -159515,6 +159744,15 @@
           "surroundingText": "GTA 6 Soldier’s Combat Knife Location in the Rusted Tank on Bobcat Key",
           "targetUrl": "https://www.gtaboom.com/gta-6-soldiers-combat-knife-location-7b09",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "GTA 6 Soldier’s Combat Knife Location in the Rusted Tank on Bobcat Key",
+          "surroundingText": "GTA 6 Soldier’s Combat Knife Location in the Rusted Tank on Bobcat Key",
+          "targetUrl": "https://www.gtaboom.com/gta-6-soldiers-combat-knife-location-7b09",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159528,7 +159766,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:3b3063777ff83312",
@@ -159545,6 +159783,15 @@
           "surroundingText": "GTA 6 Turnt Nipper .38 Location: Free Pistol in Bobcat Bight",
           "targetUrl": "https://www.gtaboom.com/gta-6-turnt-nipper-38-location-6105",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "GTA 6 Turnt Nipper .38 Location: Free Pistol in Bobcat Bight",
+          "surroundingText": "GTA 6 Turnt Nipper .38 Location: Free Pistol in Bobcat Bight",
+          "targetUrl": "https://www.gtaboom.com/gta-6-turnt-nipper-38-location-6105",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159558,7 +159805,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:616c724053da0628",
@@ -159575,6 +159822,15 @@
           "surroundingText": "Where to Find Donnie’s Knife and Cap After Swamped in GTA 6",
           "targetUrl": "https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "Where to Find Donnie’s Knife and Cap After Swamped in GTA 6",
+          "surroundingText": "Where to Find Donnie’s Knife and Cap After Swamped in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159588,7 +159844,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:66bae97171b6b589",
@@ -159605,6 +159861,15 @@
           "surroundingText": "PlayStation Players Voted GTA 6 the Best PS5 Game of 2026",
           "targetUrl": "https://www.gtaboom.com/playstation-players-voted-gta-6-the-best-ps5-game-of-2026",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "PlayStation Players Voted GTA 6 the Best PS5 Game of 2026",
+          "surroundingText": "PlayStation Players Voted GTA 6 the Best PS5 Game of 2026",
+          "targetUrl": "https://www.gtaboom.com/playstation-players-voted-gta-6-the-best-ps5-game-of-2026",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159618,7 +159883,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:a6e2694cd0a75781",
@@ -159635,6 +159900,15 @@
           "surroundingText": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6",
           "targetUrl": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://gtaboom.com/feed.xml",
+          "sectionPath": [],
+          "anchorText": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6",
+          "surroundingText": "How to Farm Respawning Cocaine From the Swamp Car Near Cottonmouth in GTA 6",
+          "targetUrl": "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159648,7 +159922,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:3ab4cdcf9f5db984",
@@ -159665,6 +159939,15 @@
           "surroundingText": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
           "targetUrl": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.pcgamer.com/rss",
+          "sectionPath": [],
+          "anchorText": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+          "surroundingText": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+          "targetUrl": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159678,7 +159961,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:0d6ea2aee921745d",
@@ -159695,6 +159978,15 @@
           "surroundingText": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
           "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.gamesradar.com/rss",
+          "sectionPath": [],
+          "anchorText": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
+          "surroundingText": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
+          "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159708,7 +160000,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:f5c7aaa8d2204947",
@@ -159725,6 +160017,15 @@
           "surroundingText": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
           "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.gamesradar.com/rss",
+          "sectionPath": [],
+          "anchorText": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
+          "surroundingText": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
+          "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159738,7 +160039,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:3e069c26dbb45300",
@@ -159755,6 +160056,15 @@
           "surroundingText": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
           "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.gamesradar.com/rss",
+          "sectionPath": [],
+          "anchorText": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+          "surroundingText": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+          "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159768,7 +160078,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:f832c55f859b7a93",
@@ -159785,6 +160095,15 @@
           "surroundingText": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
           "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.gamesradar.com/rss",
+          "sectionPath": [],
+          "anchorText": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
+          "surroundingText": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
+          "targetUrl": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159798,7 +160117,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     },
     {
       "id": "web:23e8d6e4e0bdd0e5",
@@ -159815,6 +160134,15 @@
           "surroundingText": "Should you buy a PlayStation Portal for GTA 6?",
           "targetUrl": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6",
           "discoveredAt": "2026-12-19T09:30:00.068Z"
+        },
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://www.gamesradar.com/rss",
+          "sectionPath": [],
+          "anchorText": "Should you buy a PlayStation Portal for GTA 6?",
+          "surroundingText": "Should you buy a PlayStation Portal for GTA 6?",
+          "targetUrl": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
         }
       ],
       "globalFactRefs": [],
@@ -159828,7 +160156,37 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-19T09:30:00.068Z",
-      "updatedAt": "2026-12-19T09:30:00.068Z"
+      "updatedAt": "2026-12-20T09:30:00.085Z"
+    },
+    {
+      "id": "web:2dc132cc91f1a213",
+      "type": "web_url",
+      "canonicalUrl": "https://www.rockstarmag.fr/gta-6-i-les-premiers-mots-de-manni-l-perez-depuis-la-sortie-du-jeu",
+      "title": "GTA 6 I Les premiers mots de Manni L. Perez depuis la sortie du jeu",
+      "discoveredFrom": "github_search",
+      "sourceEvidence": [
+        {
+          "sourceType": "github_search",
+          "sourceRepo": "https://rockstarmag.fr/feed",
+          "sectionPath": [],
+          "anchorText": "GTA 6 I Les premiers mots de Manni L. Perez depuis la sortie du jeu",
+          "surroundingText": "GTA 6 I Les premiers mots de Manni L. Perez depuis la sortie du jeu",
+          "targetUrl": "https://www.rockstarmag.fr/gta-6-i-les-premiers-mots-de-manni-l-perez-depuis-la-sortie-du-jeu",
+          "discoveredAt": "2026-12-20T09:30:00.085Z"
+        }
+      ],
+      "globalFactRefs": [],
+      "confidenceScore": 0.5,
+      "confidenceReasons": [
+        "formula:awesome-gate-bucket-v1",
+        "bucket:review"
+      ],
+      "riskFlags": [],
+      "recommendedAction": "recommend_review",
+      "proposedRegistryPatch": {},
+      "status": "pending",
+      "createdAt": "2026-12-20T09:30:00.085Z",
+      "updatedAt": "2026-12-20T09:30:00.085Z"
     }
   ]
 }
