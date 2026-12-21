@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:30:00.079Z",
+  "generatedAt": "2026-12-21T10:30:17.034Z",
   "appId": "awesome-selfhosted",
   "items": [
     {
@@ -1368,6 +1368,16 @@
           "surroundingText": "Creative Commons Attribution-ShareAlike 3.0 Unported",
           "targetUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+          "surroundingText": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+          "targetUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -1382,7 +1392,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "This candidate points at the well-known awesome-selfhosted GitHub list, but the extracted title is the CC BY-SA 3.0 license string rather than the project name, so metadata needs a fix before listing.",
         "relevanceScore": 0.95,
@@ -2820,6 +2830,16 @@
           "surroundingText": "HTML version",
           "targetUrl": "https://awesome-selfhosted.net",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "HTML version",
+          "surroundingText": "HTML version",
+          "targetUrl": "https://awesome-selfhosted.net",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [
@@ -2837,7 +2857,63 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
+      "aiReview": {
+        "summary": "Official HTML catalog of Free Software network services and web apps you can host yourself, organized by category with licenses and source links. Prefer this as a discovery index, not a deployable app.",
+        "relevanceScore": 0.95,
+        "qualityScore": 0.92,
+        "riskScore": 0.08,
+        "suggestedTags": [
+          "self-hosted",
+          "awesome-list",
+          "foss",
+          "directory"
+        ],
+        "evidence": [
+          "Excerpt from https://awesome-selfhosted.net describes a list of Free Software network services and web applications for self-hosting.",
+          "Sidebar categories include Analytics, Backup, CMS, DNS, Email, VPN, Wikis, and many more.",
+          "Sample entries show licenses (MIT, AGPL-3.0, GPL-3.0) and Docker/source links.",
+          "Candidate is the official HTML version of awesome-selfhosted with empty riskFlags."
+        ],
+        "uncertainty": [
+          "Exact site license and contribution process were not fully quoted in the excerpt.",
+          "Ongoing GitHub activity was inferred from listed project dates, not from a live repo check in this pass."
+        ],
+        "recommendedAction": "recommend_approve",
+        "reviewedAt": "2026-12-21T10:56:59.273Z",
+        "modelId": "xai-oauth/grok-4.6:low",
+        "promptVersion": "1",
+        "suggestedCategory": "Resources",
+        "tagline": "Curated catalog of FOSS self-hostable network services",
+        "description": "Browse Free Software web apps and network services you can host on your own servers, grouped by category with licenses and source links.",
+        "pros": [
+          "Defines self-hosting as running apps on your own servers instead of SaaS and lists Free Software with a separate Non-Free page.",
+          "Entries include website, source, license, language/stack, and often Docker or demo links.",
+          "HTML site is the recommended view of the well-known awesome-selfhosted/awesome-selfhosted list.",
+          "Category coverage is broad, from email and DNS to CMS, backups, and software development tools."
+        ],
+        "cons": [
+          "It is a directory, not software you deploy.",
+          "Some listed projects show missing star or date metadata in the excerpt.",
+          "Quality of individual listed apps varies and must be judged separately."
+        ],
+        "pricingModel": "open-source",
+        "bestFor": [
+          "solo founder",
+          "small team",
+          "homelab",
+          "learning",
+          "prototyping"
+        ],
+        "usage": {
+          "input": 19368,
+          "output": 614,
+          "cacheRead": 6144,
+          "totalTokens": 26126,
+          "provider": "xai-oauth",
+          "model": "grok-4.6"
+        }
+      },
       "reference": {
         "source": "official-web",
         "url": "https://awesome-selfhosted.net",
@@ -2849,7 +2925,7 @@
       "id": "github:yourselfhosted/slash",
       "type": "github_repo",
       "canonicalUrl": "https://github.com/yourselfhosted/slash",
-      "title": "Website",
+      "title": "Slash",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -4211,6 +4287,16 @@
           "surroundingText": "Slash",
           "targetUrl": "https://github.com/yourselfhosted/slash",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Slash",
+          "surroundingText": "Slash",
+          "targetUrl": "https://github.com/yourselfhosted/slash",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -4225,7 +4311,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "FOSS AGPL-3.0 self-hosted short-link and bookmark manager with Docker deploy, docs, and browser extensions; listed in awesome-selfhosted.",
         "relevanceScore": 0.92,
@@ -5650,6 +5736,16 @@
           "surroundingText": "Source Code",
           "targetUrl": "https://github.com/stoatchat/self-hosted",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Source Code",
+          "surroundingText": "Source Code",
+          "targetUrl": "https://github.com/stoatchat/self-hosted",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -5664,7 +5760,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "Official Docker Compose stack for self-hosting Stoat (chat backend, web client, file server, and proxies) under AGPL-3.0, with documented domain, Caddy, and update steps.",
         "relevanceScore": 0.92,
@@ -5726,7 +5822,7 @@
       "id": "github:webtor-io/self-hosted",
       "type": "github_repo",
       "canonicalUrl": "https://github.com/webtor-io/self-hosted",
-      "title": "Website",
+      "title": "Webtor",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -7088,6 +7184,16 @@
           "surroundingText": "Webtor",
           "targetUrl": "https://github.com/webtor-io/self-hosted",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Webtor",
+          "surroundingText": "Webtor",
+          "targetUrl": "https://github.com/webtor-io/self-hosted",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -7102,7 +7208,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "MIT-licensed all-in-one Docker image for self-hosting torrent streaming, library, and related web UI, with documented env/volume setup and GHCR images for amd64/arm64.",
         "relevanceScore": 0.92,
@@ -7163,7 +7269,7 @@
       "id": "web:7db682e0660dc27a",
       "type": "web_url",
       "canonicalUrl": "https://homelabos.com",
-      "title": "Website",
+      "title": "HomelabOS",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -8525,6 +8631,16 @@
           "surroundingText": "HomelabOS",
           "targetUrl": "https://homelabos.com",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "HomelabOS",
+          "surroundingText": "HomelabOS",
+          "targetUrl": "https://homelabos.com",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -8539,7 +8655,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "Ansible/Docker toolkit to deploy many self-hosted apps on your own hardware, with docs and a public GitLab repo. Pipe-to-bash install and license file were not verified here, so treat it as a homelab stack rather than a polished product.",
         "relevanceScore": 0.82,
@@ -9962,6 +10078,16 @@
           "surroundingText": "Source Code",
           "targetUrl": "https://gitlab.com/NickBusey/HomelabOS",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Source Code",
+          "surroundingText": "Source Code",
+          "targetUrl": "https://gitlab.com/NickBusey/HomelabOS",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -9976,7 +10102,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "Ansible-and-Docker toolkit for deploying a catalog of self-hosted services on your own hardware; public GitLab project with recent activity and a clear FOSS homelab focus.",
         "relevanceScore": 0.92,
@@ -11656,6 +11782,16 @@
           "surroundingText": "/c/selfhosted on lemmy.world",
           "targetUrl": "https://lemmy.world/c/selfhosted",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "/c/selfhosted on lemmy.world",
+          "surroundingText": "/c/selfhosted on lemmy.world",
+          "targetUrl": "https://lemmy.world/c/selfhosted",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -11670,7 +11806,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "Active Lemmy community for discussing self-hosted software alternatives, already linked from awesome-selfhosted. It is a forum, not a deployable app.",
         "relevanceScore": 0.72,
@@ -13091,6 +13227,16 @@
           "surroundingText": "/r/selfhosted on reddit",
           "targetUrl": "https://old.reddit.com/r/selfhosted",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "/r/selfhosted on reddit",
+          "surroundingText": "/r/selfhosted on reddit",
+          "targetUrl": "https://old.reddit.com/r/selfhosted",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -13105,7 +13251,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "Public Reddit community for self-hosting discussion, not a deployable FOSS server app. Useful as a related resource; depends on Reddit’s hosted platform and may require an account for full participation.",
         "relevanceScore": 0.72,
@@ -14526,6 +14672,16 @@
           "surroundingText": "/r/selfhosted Matrix Channel",
           "targetUrl": "https://matrix.to",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "/r/selfhosted Matrix Channel",
+          "surroundingText": "/r/selfhosted Matrix Channel",
+          "targetUrl": "https://matrix.to",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -14540,7 +14696,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "matrix.to is an invite landing page for Matrix rooms, not a self-hosted server app. The listing is a community chat link, so it does not belong in a tools/apps directory.",
         "relevanceScore": 0.15,
@@ -15958,6 +16114,16 @@
           "surroundingText": "/r/homelab on reddit",
           "targetUrl": "https://old.reddit.com/r/homelab",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "/r/homelab on reddit",
+          "surroundingText": "/r/homelab on reddit",
+          "targetUrl": "https://old.reddit.com/r/homelab",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -15972,7 +16138,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "Public Reddit community for homelab hardware, racks, and self-hosted projects; useful as a discussion resource, not a deployable app.",
         "relevanceScore": 0.72,
@@ -16030,7 +16196,7 @@
       "id": "github:awesome-selfhosted/awesome-selfhosted-data",
       "type": "github_repo",
       "canonicalUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
-      "title": "raw data",
+      "title": "AUTHORS",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -17392,6 +17558,16 @@
           "surroundingText": "AUTHORS",
           "targetUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
           "discoveredAt": "2026-12-20T09:00:00.132Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "awesome-selfhosted/awesome-selfhosted",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "AUTHORS",
+          "surroundingText": "AUTHORS",
+          "targetUrl": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
+          "discoveredAt": "2026-12-21T09:00:40.010Z"
         }
       ],
       "globalFactRefs": [],
@@ -17406,7 +17582,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-20T09:20:00.066Z",
+      "updatedAt": "2026-12-21T09:00:40.010Z",
       "aiReview": {
         "summary": "This is the machine-readable dataset that generates awesome-selfhosted, not a deployable server app. Listing it as a directory entry is circular and a poor fit for a self-hosted software catalog.",
         "relevanceScore": 0.25,
