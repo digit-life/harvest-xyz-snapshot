@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T10:30:06.358Z",
+  "generatedAt": "2026-12-25T10:30:00.034Z",
   "appId": "awesome-antigravity",
   "items": [
     {
       "id": "web:388efda63a49203d",
       "type": "web_url",
       "canonicalUrl": "https://antigravity.google/docs/skills",
-      "title": "Skills",
+      "title": "official documentation",
       "discoveredFrom": "curated_readme",
       "sourceEvidence": [
         {
@@ -1024,6 +1024,16 @@
         },
         {
           "sourceType": "curated_readme",
+          "sourceRepo": "VoltAgent/awesome-agent-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Antigravity Skills",
+          "surroundingText": "Antigravity Skills",
+          "targetUrl": "https://antigravity.google/docs/skills",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
+        },
+        {
+          "sourceType": "curated_readme",
           "sourceRepo": "heilcheng/awesome-agent-skills",
           "sourcePath": "README.md",
           "sectionPath": [],
@@ -1791,6 +1801,16 @@
           "surroundingText": "official documentation",
           "targetUrl": "https://antigravity.google/docs/skills",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "heilcheng/awesome-agent-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "official documentation",
+          "surroundingText": "official documentation",
+          "targetUrl": "https://antigravity.google/docs/skills",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -1805,7 +1825,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:20:00.111Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Official Antigravity documentation for Agent Skills: SKILL.md layout, discovery paths, and how the agent loads workspace, global, and plugin skills.",
         "relevanceScore": 0.98,
@@ -2638,6 +2658,16 @@
           "surroundingText": "Pranav-Nexus/antigravity-skill-porter",
           "targetUrl": "https://github.com/pranav-nexus/antigravity-skill-porter",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Pranav-Nexus/antigravity-skill-porter",
+          "surroundingText": "Pranav-Nexus/antigravity-skill-porter",
+          "targetUrl": "https://github.com/pranav-nexus/antigravity-skill-porter",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [
@@ -2653,7 +2683,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Third-party MIT CLI that maps Claude/Cursor SKILL.md tools and context files into Antigravity plugins; relevant but unofficial, lightly starred, and README-heavy, so it needs a maintainer/code check before listing.",
         "relevanceScore": 0.78,
@@ -3492,6 +3522,16 @@
           "surroundingText": "Kench001/antigravity-awesome-skills",
           "targetUrl": "https://github.com/kench001/antigravity-awesome-skills",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Kench001/antigravity-awesome-skills",
+          "surroundingText": "Kench001/antigravity-awesome-skills",
+          "targetUrl": "https://github.com/kench001/antigravity-awesome-skills",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [
@@ -3509,7 +3549,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "This is a low-star fork of sickn33/agentic-awesome-skills (also branded as an Antigravity skills catalog), not official Google Antigravity docs. Prefer the upstream catalog or official skill sources over this clone.",
         "relevanceScore": 0.45,
@@ -4349,6 +4389,16 @@
           "surroundingText": "rmyndharis/antigravity-skills",
           "targetUrl": "https://github.com/rmyndharis/antigravity-skills",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "rmyndharis/antigravity-skills",
+          "surroundingText": "rmyndharis/antigravity-skills",
+          "targetUrl": "https://github.com/rmyndharis/antigravity-skills",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [
@@ -4365,7 +4415,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community-maintained vault of 300+ Google Antigravity agent skills (domain packs, personas, workflows) ported from Claude Code Agents, with an npm CLI, catalog, and targeted install guidance. Useful for Antigravity users, but it is not official Google documentation and bulk install is discouraged due to token load.",
         "relevanceScore": 0.86,
@@ -5207,6 +5257,16 @@
           "surroundingText": "amartelr/antigravity-workspace-manager",
           "targetUrl": "https://github.com/amartelr/antigravity-workspace-manager",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "amartelr/antigravity-workspace-manager",
+          "surroundingText": "amartelr/antigravity-workspace-manager",
+          "targetUrl": "https://github.com/amartelr/antigravity-workspace-manager",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [
@@ -5222,7 +5282,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community Python CLI that scaffolds workspaces and injects skills from sickn33/antigravity-awesome-skills via wizard, symlinks, and wsm commands. Useful as Antigravity-adjacent tooling, but unofficial, low-star, and installs via curl|bash.",
         "relevanceScore": 0.62,
@@ -6059,6 +6119,16 @@
           "surroundingText": "guanyang/antigravity-skills",
           "targetUrl": "https://github.com/guanyang/antigravity-skills",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "guanyang/antigravity-skills",
+          "surroundingText": "guanyang/antigravity-skills",
+          "targetUrl": "https://github.com/guanyang/antigravity-skills",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -6072,7 +6142,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community CLI and skill/agent/command pack that lists Antigravity among many assistants; not official Google Antigravity docs. Canonical URL redirects to guanyang/open-agent-hub.",
         "relevanceScore": 0.55,
@@ -6906,6 +6976,16 @@
           "surroundingText": "iradoweck/antigravity-awesome-skills",
           "targetUrl": "https://github.com/iradoweck/antigravity-awesome-skills",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "iradoweck/antigravity-awesome-skills",
+          "surroundingText": "iradoweck/antigravity-awesome-skills",
+          "targetUrl": "https://github.com/iradoweck/antigravity-awesome-skills",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [
@@ -6923,7 +7003,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community fork of sickn33/agentic-awesome-skills: a large SKILL.md catalog plus installer CLI aimed at many agent IDEs, including Antigravity. Not official Google Antigravity docs; treat as a third-party clone of a multi-tool skills library.",
         "relevanceScore": 0.42,
@@ -7763,6 +7843,16 @@
           "surroundingText": "vudovn/antigravity-kit",
           "targetUrl": "https://github.com/vudovn/antigravity-kit",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "vudovn/antigravity-kit",
+          "surroundingText": "vudovn/antigravity-kit",
+          "targetUrl": "https://github.com/vudovn/antigravity-kit",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -7776,7 +7866,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community Antigravity-first kit of rules, skills, specialist agents, workflows, and a CLI installer; popular and documented but not official Google docs.",
         "relevanceScore": 0.86,
@@ -8611,6 +8701,16 @@
           "surroundingText": "**Antigravity IDE**",
           "targetUrl": "https://www.google.com/search?q=https://antigravity.google%20%22null%22",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "ZhangYu-zjut/awesome-Antigravity",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "**Antigravity IDE**",
+          "surroundingText": "**Antigravity IDE**",
+          "targetUrl": "https://www.google.com/search?q=https://antigravity.google%20%22null%22",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -8624,7 +8724,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "This candidate is a Google Search URL wrapping antigravity.google plus the query \"null\", not official Antigravity docs, skills, or IDE tooling. It should not be listed as a directory resource.",
         "relevanceScore": 0.05,
@@ -9449,6 +9549,16 @@
           "surroundingText": "**Go to Website**",
           "targetUrl": "https://www.google.com/url?sa=E&source=gmail&q=https://awesome-antigravity.com/%20%22null%22",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "ZhangYu-zjut/awesome-Antigravity",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "**Go to Website**",
+          "surroundingText": "**Go to Website**",
+          "targetUrl": "https://www.google.com/url?sa=E&source=gmail&q=https://awesome-antigravity.com/%20%22null%22",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -9462,7 +9572,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Third-party community site of Antigravity agent personas, mission templates, and troubleshooting posts, discovered via a broken Gmail redirect titled “Go to Website.” Not official Google docs; treat as a low-trust clone/aggregator.",
         "relevanceScore": 0.42,
@@ -10290,6 +10400,16 @@
           "surroundingText": "**Back to Top**",
           "targetUrl": "https://www.google.com/search?q=%23awesome-antigravity%20%22null%22",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "ZhangYu-zjut/awesome-Antigravity",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "**Back to Top**",
+          "surroundingText": "**Back to Top**",
+          "targetUrl": "https://www.google.com/search?q=%23awesome-antigravity%20%22null%22",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -10303,7 +10423,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "This candidate is a Google Search query URL scraped from a README “Back to Top” link, not an Antigravity skill, template, or official resource.",
         "relevanceScore": 0,
@@ -11129,6 +11249,16 @@
           "surroundingText": "Antigravity Workspace Template",
           "targetUrl": "https://github.com/study8677/antigravity-workspace-template",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "internet-dot/awesome-codex-plugins",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Antigravity Workspace Template",
+          "surroundingText": "Antigravity Workspace Template",
+          "targetUrl": "https://github.com/study8677/antigravity-workspace-template",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -11142,7 +11272,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Third-party MIT Python CLI/MCP that builds a local .repobrain knowledge layer and answers codebase questions with file citations; it was renamed from Antigravity Workspace Template and is not official Google Antigravity docs or skills.",
         "relevanceScore": 0.35,
@@ -11975,6 +12105,16 @@
           "surroundingText": "Antigravity 2.0",
           "targetUrl": "https://github.com/comprono/antigravity-2-codex-plugin",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "internet-dot/awesome-codex-plugins",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Antigravity 2.0",
+          "surroundingText": "Antigravity 2.0",
+          "targetUrl": "https://github.com/comprono/antigravity-2-codex-plugin",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -11988,7 +12128,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-10T09:00:00.152Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community Windows Codex MCP plugin that bridges OpenAI Codex (including ChatGPT mobile) to a local Antigravity 2.0 desktop app via CLI, DevTools, and PowerShell helpers. Related to Antigravity workflows but unofficial, Windows-only, and low-star; not official antigravity.google docs or a maintained Google skill pack.",
         "relevanceScore": 0.42,
@@ -63217,6 +63357,16 @@
           "surroundingText": "Antigravity CLI Tips",
           "targetUrl": "https://github.com/ykdojo/antigravity-cli-tips",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Antigravity CLI Tips",
+          "surroundingText": "Antigravity CLI Tips",
+          "targetUrl": "https://github.com/ykdojo/antigravity-cli-tips",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -63230,7 +63380,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-12T00:32:00.131Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community tip sheet for Google Antigravity CLI covering aliases, statusline scripts, AGENTS.md, voice input, and MCP setup. Useful but unofficial and lightly starred compared with first-party docs.",
         "relevanceScore": 0.72,
@@ -64459,6 +64609,16 @@
           "surroundingText": "AshenJyy/antigravity-browser-bridge",
           "targetUrl": "https://github.com/ashenjyy/antigravity-browser-bridge",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "sickn33/antigravity-awesome-skills",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "AshenJyy/antigravity-browser-bridge",
+          "surroundingText": "AshenJyy/antigravity-browser-bridge",
+          "targetUrl": "https://github.com/ashenjyy/antigravity-browser-bridge",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -64472,7 +64632,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-10-15T09:00:00.102Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Third-party Antigravity plugin that drives your logged-in Chrome/Edge via a local MV3 extension, Python server, CLI, and skill. Useful for agent browser control, but it is unofficial, tiny, and attaches CDP to real sessions.",
         "relevanceScore": 0.72,
@@ -79727,6 +79887,16 @@
           "surroundingText": "Keenable",
           "targetUrl": "https://github.com/keenableai/keenable-antigravity",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Keenable",
+          "surroundingText": "Keenable",
+          "targetUrl": "https://github.com/keenableai/keenable-antigravity",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -79740,7 +79910,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-04T09:00:02.900Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Community Antigravity/Gemini CLI plugin that wires agents to Keenable’s hosted MCP for web search and markdown page fetch, plus a keenable-web skill. Useful Antigravity tooling, but it is a third-party hosted search service with a tiny GitHub footprint.",
         "relevanceScore": 0.82,
@@ -84925,6 +85095,16 @@
           "surroundingText": "Antigravity",
           "targetUrl": "https://awesome.metrix.bar/dashboards/antigravity",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "AwesomeHomelab/awesome-homelab",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Antigravity",
+          "surroundingText": "Antigravity",
+          "targetUrl": "https://awesome.metrix.bar/dashboards/antigravity",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -84938,7 +85118,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-11-21T09:00:00.121Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z",
+      "updatedAt": "2026-12-25T09:00:02.781Z",
       "aiReview": {
         "summary": "Third-party Metrix.Bar widget that tracks unofficial multi-account Antigravity CLI quotas via a local agy-acc daemon. It is not official Google Antigravity docs, skills, or IDE tooling.",
         "relevanceScore": 0.22,
@@ -86909,6 +87089,16 @@
           "surroundingText": "Gemini CLI / Antigravity CLI with a custom Gemini endpoint",
           "targetUrl": "https://ethan-cur.github.io/claude-code-custom-base-url/gemini",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Gemini CLI / Antigravity CLI with a custom Gemini endpoint",
+          "surroundingText": "Gemini CLI / Antigravity CLI with a custom Gemini endpoint",
+          "targetUrl": "https://ethan-cur.github.io/claude-code-custom-base-url/gemini",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -86922,7 +87112,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-07T09:01:52.336Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z"
+      "updatedAt": "2026-12-25T09:00:02.781Z"
     },
     {
       "id": "web:57cf8e2c9a3e9380",
@@ -98676,6 +98866,16 @@
           "surroundingText": "Mint",
           "targetUrl": "https://github.com/mintdotgg/mint-antigravity-plugin",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli-extensions",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Mint",
+          "surroundingText": "Mint",
+          "targetUrl": "https://github.com/mintdotgg/mint-antigravity-plugin",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -98689,7 +98889,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-09T09:00:37.452Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z"
+      "updatedAt": "2026-12-25T09:00:02.781Z"
     },
     {
       "id": "web:2630f56aaa4dc9ed",
@@ -99040,6 +99240,16 @@
           "surroundingText": "Antigravity Context Intelligence",
           "targetUrl": "https://github.com/souhhcong/antigravity-context-intelligence",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Antigravity Context Intelligence",
+          "surroundingText": "Antigravity Context Intelligence",
+          "targetUrl": "https://github.com/souhhcong/antigravity-context-intelligence",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -99053,7 +99263,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-10T09:00:02.973Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z"
+      "updatedAt": "2026-12-25T09:00:02.781Z"
     },
     {
       "id": "web:b21078ee6bd6926c",
@@ -102445,6 +102655,16 @@
           "surroundingText": "ClickJoy agy CLI Cheat Sheet & Antigravity Hub",
           "targetUrl": "https://clickjoy.app/agy-cli-cheatsheet",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "Piebald-AI/awesome-gemini-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "ClickJoy agy CLI Cheat Sheet & Antigravity Hub",
+          "surroundingText": "ClickJoy agy CLI Cheat Sheet & Antigravity Hub",
+          "targetUrl": "https://clickjoy.app/agy-cli-cheatsheet",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -102458,7 +102678,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-17T09:00:02.786Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z"
+      "updatedAt": "2026-12-25T09:00:02.781Z"
     },
     {
       "id": "web:01ab685ac3b9c111",
@@ -103721,6 +103941,16 @@
           "surroundingText": "Lyl101010/antigravity-codex-monitor",
           "targetUrl": "https://github.com/lyl101010/antigravity-codex-monitor",
           "discoveredAt": "2026-12-24T09:00:02.837Z"
+        },
+        {
+          "sourceType": "curated_readme",
+          "sourceRepo": "RoggeOhta/awesome-codex-cli",
+          "sourcePath": "README.md",
+          "sectionPath": [],
+          "anchorText": "Lyl101010/antigravity-codex-monitor",
+          "surroundingText": "Lyl101010/antigravity-codex-monitor",
+          "targetUrl": "https://github.com/lyl101010/antigravity-codex-monitor",
+          "discoveredAt": "2026-12-25T09:00:02.781Z"
         }
       ],
       "globalFactRefs": [],
@@ -103734,7 +103964,7 @@
       "proposedRegistryPatch": {},
       "status": "pending",
       "createdAt": "2026-12-24T09:00:02.837Z",
-      "updatedAt": "2026-12-24T09:00:02.837Z"
+      "updatedAt": "2026-12-25T09:00:02.781Z"
     },
     {
       "id": "web:ba1ebf0c1ca3e299",
